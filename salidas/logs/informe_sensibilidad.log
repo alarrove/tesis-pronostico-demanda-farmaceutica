@@ -1,0 +1,14 @@
+=== Regenerar solo el informe de sensibilidad (opcional) ===
+Inicio: 2026-11-17 20:34:14
+Comando: C:\1. Proyecto Integrador\Anonimizada_V2\.venv\Scripts\python.exe generar_informe_sensibilidad.py
+
+Listo: salidas\informe_sensibilidad.html (103 KB)
+
+Resumen:
+  Configuración definitiva   Empate           | ML  7.93% vs Prophet · agregado  7.92%
+  Si fuera por SKU           Machine Learning | ML  7.14% vs SARIMA · bottom-up  9.16%  <- cambia
+  Si se cortara en 2018      Machine Learning | ML  6.88% vs SARIMA · bottom-up  8.64%  <- cambia
+  Si fuera en pesos          Empate           | ML  7.05% vs Prophet · bottom-up  7.00%
+  Planteamiento original     Empate           | ML  6.45% vs SARIMA · bottom-up  6.57%
+
+Fin: 2026-11-17 20:34:23 | codigo 0

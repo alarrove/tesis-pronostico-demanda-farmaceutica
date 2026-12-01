@@ -1,0 +1,31 @@
+=== Verificacion del sell-in (DeltaIn) ===
+Inicio: 2026-11-17 16:04:10
+Comando: C:\1. Proyecto Integrador\Anonimizada_V2\.venv\Scripts\python.exe pipeline_deltain.py
+
+filas_origen                    : 4,962
+periodos_en_archivo             : 201
+devoluciones_filas              : 14,320
+devoluciones_valor_%            : 0.33
+subcanales_sin_equivalencia     : [53, 54, 55, 70, 71, 85, 86, 87]
+valor_sin_equivalencia_%        : 4.94
+valor_universo_comparable_%     : 95.0
+articulos_sin_marca             : 0
+cobertura_maestra_valor_%       : 100.0
+marcas                          : 39
+filas_resultado                 : 178,185
+articulos                       : 273
+meses                           : 105
+
+Periodo: 2018-01 a 2026-09
+
+Participacion por subcanal (% del valor):
+SUBCANAL_TQ
+Droguerias Cadena        38.7
+Droguerias Oper Indep    38.1
+Tradicional              16.9
+Autos Cadena              5.2
+Autos Indep               1.1
+
+Las 8 marcas principales concentran el 83.8% del valor (nombres ocultos por anonimizacion).
+
+Fin: 2026-11-17 16:04:21 | codigo 0

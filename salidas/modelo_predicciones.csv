@@ -1,0 +1,3025 @@
+escenario,ventana,estrategia,modelo,semilla,mes,horizonte,series,meses_historia,error_pct
+SKU,1,Agregado,SARIMA,,2023-08-01,1,49,103,13.46
+SKU,1,Agregado,SARIMA,,2023-09-01,2,49,103,26.26
+SKU,1,Agregado,SARIMA,,2023-10-01,3,49,103,32.55
+SKU,1,Agregado,SARIMA,,2023-11-01,4,49,103,28.15
+SKU,1,Agregado,SARIMA,,2023-12-01,5,49,103,22.93
+SKU,1,Agregado,SARIMA,,2024-01-01,6,49,103,13.12
+SKU,1,Bottom-up,SARIMA,,2023-08-01,1,49,103,-0.65
+SKU,1,Bottom-up,SARIMA,,2023-09-01,2,49,103,3.53
+SKU,1,Bottom-up,SARIMA,,2023-10-01,3,49,103,10.81
+SKU,1,Bottom-up,SARIMA,,2023-11-01,4,49,103,12.37
+SKU,1,Bottom-up,SARIMA,,2023-12-01,5,49,103,18.38
+SKU,1,Bottom-up,SARIMA,,2024-01-01,6,49,103,27.77
+SKU,1,Agregado,Prophet,,2023-08-01,1,49,103,35.05
+SKU,1,Agregado,Prophet,,2023-09-01,2,49,103,34.81
+SKU,1,Agregado,Prophet,,2023-10-01,3,49,103,42.32
+SKU,1,Agregado,Prophet,,2023-11-01,4,49,103,33.54
+SKU,1,Agregado,Prophet,,2023-12-01,5,49,103,50.03
+SKU,1,Agregado,Prophet,,2024-01-01,6,49,103,46.11
+SKU,1,Bottom-up,Prophet,,2023-08-01,1,49,103,38.33
+SKU,1,Bottom-up,Prophet,,2023-09-01,2,49,103,35.59
+SKU,1,Bottom-up,Prophet,,2023-10-01,3,49,103,42.2
+SKU,1,Bottom-up,Prophet,,2023-11-01,4,49,103,34.71
+SKU,1,Bottom-up,Prophet,,2023-12-01,5,49,103,51.0
+SKU,1,Bottom-up,Prophet,,2024-01-01,6,49,103,43.52
+SKU,1,Agregado,Holt-Winters,,2023-08-01,1,49,103,15.96
+SKU,1,Agregado,Holt-Winters,,2023-09-01,2,49,103,19.15
+SKU,1,Agregado,Holt-Winters,,2023-10-01,3,49,103,22.43
+SKU,1,Agregado,Holt-Winters,,2023-11-01,4,49,103,8.58
+SKU,1,Agregado,Holt-Winters,,2023-12-01,5,49,103,5.84
+SKU,1,Agregado,Holt-Winters,,2024-01-01,6,49,103,10.67
+SKU,1,Bottom-up,Holt-Winters,,2023-08-01,1,49,103,13.08
+SKU,1,Bottom-up,Holt-Winters,,2023-09-01,2,49,103,17.08
+SKU,1,Bottom-up,Holt-Winters,,2023-10-01,3,49,103,22.81
+SKU,1,Bottom-up,Holt-Winters,,2023-11-01,4,49,103,13.67
+SKU,1,Bottom-up,Holt-Winters,,2023-12-01,5,49,103,15.38
+SKU,1,Bottom-up,Holt-Winters,,2024-01-01,6,49,103,16.71
+SKU,1,Agregado,XGBoost,,2023-08-01,1,49,103,-4.56
+SKU,1,Agregado,XGBoost,,2023-09-01,2,49,103,9.2
+SKU,1,Agregado,XGBoost,,2023-10-01,3,49,103,21.23
+SKU,1,Agregado,XGBoost,,2023-11-01,4,49,103,22.76
+SKU,1,Agregado,XGBoost,,2023-12-01,5,49,103,8.19
+SKU,1,Agregado,XGBoost,,2024-01-01,6,49,103,-3.44
+SKU,1,Bottom-up,XGBoost,,2023-08-01,1,49,103,-1.17
+SKU,1,Bottom-up,XGBoost,,2023-09-01,2,49,103,6.91
+SKU,1,Bottom-up,XGBoost,,2023-10-01,3,49,103,13.65
+SKU,1,Bottom-up,XGBoost,,2023-11-01,4,49,103,12.42
+SKU,1,Bottom-up,XGBoost,,2023-12-01,5,49,103,9.59
+SKU,1,Bottom-up,XGBoost,,2024-01-01,6,49,103,-2.58
+SKU,1,Panel global,XGBoost,,2023-08-01,1,49,103,-5.11
+SKU,1,Panel global,XGBoost,,2023-09-01,2,49,103,2.7
+SKU,1,Panel global,XGBoost,,2023-10-01,3,49,103,8.2
+SKU,1,Panel global,XGBoost,,2023-11-01,4,49,103,12.31
+SKU,1,Panel global,XGBoost,,2023-12-01,5,49,103,13.47
+SKU,1,Panel global,XGBoost,,2024-01-01,6,49,103,-3.24
+SKU,1,Agregado,Random Forest,,2023-08-01,1,49,103,0.66
+SKU,1,Agregado,Random Forest,,2023-09-01,2,49,103,13.93
+SKU,1,Agregado,Random Forest,,2023-10-01,3,49,103,17.78
+SKU,1,Agregado,Random Forest,,2023-11-01,4,49,103,15.55
+SKU,1,Agregado,Random Forest,,2023-12-01,5,49,103,7.77
+SKU,1,Agregado,Random Forest,,2024-01-01,6,49,103,-1.82
+SKU,1,Bottom-up,Random Forest,,2023-08-01,1,49,103,2.17
+SKU,1,Bottom-up,Random Forest,,2023-09-01,2,49,103,9.93
+SKU,1,Bottom-up,Random Forest,,2023-10-01,3,49,103,14.56
+SKU,1,Bottom-up,Random Forest,,2023-11-01,4,49,103,13.79
+SKU,1,Bottom-up,Random Forest,,2023-12-01,5,49,103,8.94
+SKU,1,Bottom-up,Random Forest,,2024-01-01,6,49,103,-4.88
+SKU,1,Panel global,Random Forest,,2023-08-01,1,49,103,-2.91
+SKU,1,Panel global,Random Forest,,2023-09-01,2,49,103,7.28
+SKU,1,Panel global,Random Forest,,2023-10-01,3,49,103,10.14
+SKU,1,Panel global,Random Forest,,2023-11-01,4,49,103,11.82
+SKU,1,Panel global,Random Forest,,2023-12-01,5,49,103,11.14
+SKU,1,Panel global,Random Forest,,2024-01-01,6,49,103,-3.79
+SKU,1,Agregado,Red neuronal,0.0,2023-08-01,1,49,103,-21.13
+SKU,1,Agregado,Red neuronal,0.0,2023-09-01,2,49,103,-9.06
+SKU,1,Agregado,Red neuronal,0.0,2023-10-01,3,49,103,-18.83
+SKU,1,Agregado,Red neuronal,0.0,2023-11-01,4,49,103,-26.38
+SKU,1,Agregado,Red neuronal,0.0,2023-12-01,5,49,103,-27.56
+SKU,1,Agregado,Red neuronal,0.0,2024-01-01,6,49,103,-60.7
+SKU,1,Agregado,Red neuronal,1.0,2023-08-01,1,49,103,-27.3
+SKU,1,Agregado,Red neuronal,1.0,2023-09-01,2,49,103,-18.55
+SKU,1,Agregado,Red neuronal,1.0,2023-10-01,3,49,103,-2.36
+SKU,1,Agregado,Red neuronal,1.0,2023-11-01,4,49,103,-6.82
+SKU,1,Agregado,Red neuronal,1.0,2023-12-01,5,49,103,-8.83
+SKU,1,Agregado,Red neuronal,1.0,2024-01-01,6,49,103,-21.15
+SKU,1,Agregado,Red neuronal,2.0,2023-08-01,1,49,103,-25.42
+SKU,1,Agregado,Red neuronal,2.0,2023-09-01,2,49,103,-0.36
+SKU,1,Agregado,Red neuronal,2.0,2023-10-01,3,49,103,10.13
+SKU,1,Agregado,Red neuronal,2.0,2023-11-01,4,49,103,12.63
+SKU,1,Agregado,Red neuronal,2.0,2023-12-01,5,49,103,-21.84
+SKU,1,Agregado,Red neuronal,2.0,2024-01-01,6,49,103,-34.77
+SKU,1,Agregado,Red neuronal,3.0,2023-08-01,1,49,103,7.56
+SKU,1,Agregado,Red neuronal,3.0,2023-09-01,2,49,103,15.8
+SKU,1,Agregado,Red neuronal,3.0,2023-10-01,3,49,103,20.12
+SKU,1,Agregado,Red neuronal,3.0,2023-11-01,4,49,103,16.09
+SKU,1,Agregado,Red neuronal,3.0,2023-12-01,5,49,103,-11.13
+SKU,1,Agregado,Red neuronal,3.0,2024-01-01,6,49,103,-30.77
+SKU,1,Agregado,Red neuronal,4.0,2023-08-01,1,49,103,32.11
+SKU,1,Agregado,Red neuronal,4.0,2023-09-01,2,49,103,25.73
+SKU,1,Agregado,Red neuronal,4.0,2023-10-01,3,49,103,19.73
+SKU,1,Agregado,Red neuronal,4.0,2023-11-01,4,49,103,14.96
+SKU,1,Agregado,Red neuronal,4.0,2023-12-01,5,49,103,29.68
+SKU,1,Agregado,Red neuronal,4.0,2024-01-01,6,49,103,-39.67
+SKU,1,Agregado,Red neuronal,5.0,2023-08-01,1,49,103,-4.15
+SKU,1,Agregado,Red neuronal,5.0,2023-09-01,2,49,103,-12.04
+SKU,1,Agregado,Red neuronal,5.0,2023-10-01,3,49,103,4.4
+SKU,1,Agregado,Red neuronal,5.0,2023-11-01,4,49,103,2.0
+SKU,1,Agregado,Red neuronal,5.0,2023-12-01,5,49,103,-1.73
+SKU,1,Agregado,Red neuronal,5.0,2024-01-01,6,49,103,-7.87
+SKU,1,Agregado,Red neuronal,6.0,2023-08-01,1,49,103,-16.44
+SKU,1,Agregado,Red neuronal,6.0,2023-09-01,2,49,103,-13.47
+SKU,1,Agregado,Red neuronal,6.0,2023-10-01,3,49,103,1.57
+SKU,1,Agregado,Red neuronal,6.0,2023-11-01,4,49,103,4.57
+SKU,1,Agregado,Red neuronal,6.0,2023-12-01,5,49,103,6.0
+SKU,1,Agregado,Red neuronal,6.0,2024-01-01,6,49,103,-7.85
+SKU,1,Agregado,Red neuronal,7.0,2023-08-01,1,49,103,-38.82
+SKU,1,Agregado,Red neuronal,7.0,2023-09-01,2,49,103,22.06
+SKU,1,Agregado,Red neuronal,7.0,2023-10-01,3,49,103,17.12
+SKU,1,Agregado,Red neuronal,7.0,2023-11-01,4,49,103,21.29
+SKU,1,Agregado,Red neuronal,7.0,2023-12-01,5,49,103,1.0
+SKU,1,Agregado,Red neuronal,7.0,2024-01-01,6,49,103,-36.84
+SKU,1,Agregado,Red neuronal,8.0,2023-08-01,1,49,103,10.19
+SKU,1,Agregado,Red neuronal,8.0,2023-09-01,2,49,103,-2.69
+SKU,1,Agregado,Red neuronal,8.0,2023-10-01,3,49,103,16.78
+SKU,1,Agregado,Red neuronal,8.0,2023-11-01,4,49,103,22.05
+SKU,1,Agregado,Red neuronal,8.0,2023-12-01,5,49,103,12.26
+SKU,1,Agregado,Red neuronal,8.0,2024-01-01,6,49,103,-15.97
+SKU,1,Agregado,Red neuronal,9.0,2023-08-01,1,49,103,-1.58
+SKU,1,Agregado,Red neuronal,9.0,2023-09-01,2,49,103,6.09
+SKU,1,Agregado,Red neuronal,9.0,2023-10-01,3,49,103,11.05
+SKU,1,Agregado,Red neuronal,9.0,2023-11-01,4,49,103,11.54
+SKU,1,Agregado,Red neuronal,9.0,2023-12-01,5,49,103,7.98
+SKU,1,Agregado,Red neuronal,9.0,2024-01-01,6,49,103,-14.38
+SKU,1,Bottom-up,Red neuronal,0.0,2023-08-01,1,49,103,-15.87
+SKU,1,Bottom-up,Red neuronal,0.0,2023-09-01,2,49,103,5.28
+SKU,1,Bottom-up,Red neuronal,0.0,2023-10-01,3,49,103,9.22
+SKU,1,Bottom-up,Red neuronal,0.0,2023-11-01,4,49,103,20.32
+SKU,1,Bottom-up,Red neuronal,0.0,2023-12-01,5,49,103,39.09
+SKU,1,Bottom-up,Red neuronal,0.0,2024-01-01,6,49,103,9.77
+SKU,1,Bottom-up,Red neuronal,1.0,2023-08-01,1,49,103,-10.06
+SKU,1,Bottom-up,Red neuronal,1.0,2023-09-01,2,49,103,-4.71
+SKU,1,Bottom-up,Red neuronal,1.0,2023-10-01,3,49,103,9.57
+SKU,1,Bottom-up,Red neuronal,1.0,2023-11-01,4,49,103,10.72
+SKU,1,Bottom-up,Red neuronal,1.0,2023-12-01,5,49,103,15.05
+SKU,1,Bottom-up,Red neuronal,1.0,2024-01-01,6,49,103,-0.01
+SKU,1,Bottom-up,Red neuronal,2.0,2023-08-01,1,49,103,-33.89
+SKU,1,Bottom-up,Red neuronal,2.0,2023-09-01,2,49,103,7.81
+SKU,1,Bottom-up,Red neuronal,2.0,2023-10-01,3,49,103,5.05
+SKU,1,Bottom-up,Red neuronal,2.0,2023-11-01,4,49,103,14.04
+SKU,1,Bottom-up,Red neuronal,2.0,2023-12-01,5,49,103,-12.62
+SKU,1,Bottom-up,Red neuronal,2.0,2024-01-01,6,49,103,-31.54
+SKU,1,Bottom-up,Red neuronal,3.0,2023-08-01,1,49,103,12.53
+SKU,1,Bottom-up,Red neuronal,3.0,2023-09-01,2,49,103,21.85
+SKU,1,Bottom-up,Red neuronal,3.0,2023-10-01,3,49,103,34.2
+SKU,1,Bottom-up,Red neuronal,3.0,2023-11-01,4,49,103,43.52
+SKU,1,Bottom-up,Red neuronal,3.0,2023-12-01,5,49,103,14.6
+SKU,1,Bottom-up,Red neuronal,3.0,2024-01-01,6,49,103,-2.57
+SKU,1,Bottom-up,Red neuronal,4.0,2023-08-01,1,49,103,13.9
+SKU,1,Bottom-up,Red neuronal,4.0,2023-09-01,2,49,103,25.08
+SKU,1,Bottom-up,Red neuronal,4.0,2023-10-01,3,49,103,29.54
+SKU,1,Bottom-up,Red neuronal,4.0,2023-11-01,4,49,103,23.61
+SKU,1,Bottom-up,Red neuronal,4.0,2023-12-01,5,49,103,6.91
+SKU,1,Bottom-up,Red neuronal,4.0,2024-01-01,6,49,103,-16.51
+SKU,1,Bottom-up,Red neuronal,5.0,2023-08-01,1,49,103,-23.74
+SKU,1,Bottom-up,Red neuronal,5.0,2023-09-01,2,49,103,2.07
+SKU,1,Bottom-up,Red neuronal,5.0,2023-10-01,3,49,103,-4.88
+SKU,1,Bottom-up,Red neuronal,5.0,2023-11-01,4,49,103,15.53
+SKU,1,Bottom-up,Red neuronal,5.0,2023-12-01,5,49,103,-4.59
+SKU,1,Bottom-up,Red neuronal,5.0,2024-01-01,6,49,103,-14.56
+SKU,1,Bottom-up,Red neuronal,6.0,2023-08-01,1,49,103,-14.94
+SKU,1,Bottom-up,Red neuronal,6.0,2023-09-01,2,49,103,-9.47
+SKU,1,Bottom-up,Red neuronal,6.0,2023-10-01,3,49,103,-2.74
+SKU,1,Bottom-up,Red neuronal,6.0,2023-11-01,4,49,103,6.45
+SKU,1,Bottom-up,Red neuronal,6.0,2023-12-01,5,49,103,1.18
+SKU,1,Bottom-up,Red neuronal,6.0,2024-01-01,6,49,103,-4.66
+SKU,1,Bottom-up,Red neuronal,7.0,2023-08-01,1,49,103,-23.88
+SKU,1,Bottom-up,Red neuronal,7.0,2023-09-01,2,49,103,27.14
+SKU,1,Bottom-up,Red neuronal,7.0,2023-10-01,3,49,103,26.62
+SKU,1,Bottom-up,Red neuronal,7.0,2023-11-01,4,49,103,43.2
+SKU,1,Bottom-up,Red neuronal,7.0,2023-12-01,5,49,103,29.25
+SKU,1,Bottom-up,Red neuronal,7.0,2024-01-01,6,49,103,-6.08
+SKU,1,Bottom-up,Red neuronal,8.0,2023-08-01,1,49,103,4.1
+SKU,1,Bottom-up,Red neuronal,8.0,2023-09-01,2,49,103,-1.2
+SKU,1,Bottom-up,Red neuronal,8.0,2023-10-01,3,49,103,8.42
+SKU,1,Bottom-up,Red neuronal,8.0,2023-11-01,4,49,103,13.52
+SKU,1,Bottom-up,Red neuronal,8.0,2023-12-01,5,49,103,11.73
+SKU,1,Bottom-up,Red neuronal,8.0,2024-01-01,6,49,103,-13.31
+SKU,1,Bottom-up,Red neuronal,9.0,2023-08-01,1,49,103,-0.03
+SKU,1,Bottom-up,Red neuronal,9.0,2023-09-01,2,49,103,11.09
+SKU,1,Bottom-up,Red neuronal,9.0,2023-10-01,3,49,103,8.81
+SKU,1,Bottom-up,Red neuronal,9.0,2023-11-01,4,49,103,-0.29
+SKU,1,Bottom-up,Red neuronal,9.0,2023-12-01,5,49,103,0.19
+SKU,1,Bottom-up,Red neuronal,9.0,2024-01-01,6,49,103,-24.18
+SKU,1,Panel global,Red neuronal,0.0,2023-08-01,1,49,103,-13.03
+SKU,1,Panel global,Red neuronal,0.0,2023-09-01,2,49,103,-6.11
+SKU,1,Panel global,Red neuronal,0.0,2023-10-01,3,49,103,-0.71
+SKU,1,Panel global,Red neuronal,0.0,2023-11-01,4,49,103,1.34
+SKU,1,Panel global,Red neuronal,0.0,2023-12-01,5,49,103,1.83
+SKU,1,Panel global,Red neuronal,0.0,2024-01-01,6,49,103,-9.27
+SKU,1,Panel global,Red neuronal,1.0,2023-08-01,1,49,103,-8.4
+SKU,1,Panel global,Red neuronal,1.0,2023-09-01,2,49,103,-4.53
+SKU,1,Panel global,Red neuronal,1.0,2023-10-01,3,49,103,0.53
+SKU,1,Panel global,Red neuronal,1.0,2023-11-01,4,49,103,1.28
+SKU,1,Panel global,Red neuronal,1.0,2023-12-01,5,49,103,4.33
+SKU,1,Panel global,Red neuronal,1.0,2024-01-01,6,49,103,-9.75
+SKU,1,Panel global,Red neuronal,2.0,2023-08-01,1,49,103,-7.77
+SKU,1,Panel global,Red neuronal,2.0,2023-09-01,2,49,103,-4.69
+SKU,1,Panel global,Red neuronal,2.0,2023-10-01,3,49,103,-0.3
+SKU,1,Panel global,Red neuronal,2.0,2023-11-01,4,49,103,-4.53
+SKU,1,Panel global,Red neuronal,2.0,2023-12-01,5,49,103,8.1
+SKU,1,Panel global,Red neuronal,2.0,2024-01-01,6,49,103,-14.73
+SKU,1,Panel global,Red neuronal,3.0,2023-08-01,1,49,103,-11.24
+SKU,1,Panel global,Red neuronal,3.0,2023-09-01,2,49,103,-2.9
+SKU,1,Panel global,Red neuronal,3.0,2023-10-01,3,49,103,3.87
+SKU,1,Panel global,Red neuronal,3.0,2023-11-01,4,49,103,-0.98
+SKU,1,Panel global,Red neuronal,3.0,2023-12-01,5,49,103,4.65
+SKU,1,Panel global,Red neuronal,3.0,2024-01-01,6,49,103,-13.76
+SKU,1,Panel global,Red neuronal,4.0,2023-08-01,1,49,103,-2.31
+SKU,1,Panel global,Red neuronal,4.0,2023-09-01,2,49,103,4.01
+SKU,1,Panel global,Red neuronal,4.0,2023-10-01,3,49,103,12.89
+SKU,1,Panel global,Red neuronal,4.0,2023-11-01,4,49,103,11.66
+SKU,1,Panel global,Red neuronal,4.0,2023-12-01,5,49,103,22.29
+SKU,1,Panel global,Red neuronal,4.0,2024-01-01,6,49,103,-2.35
+SKU,1,Panel global,Red neuronal,5.0,2023-08-01,1,49,103,-7.65
+SKU,1,Panel global,Red neuronal,5.0,2023-09-01,2,49,103,-4.96
+SKU,1,Panel global,Red neuronal,5.0,2023-10-01,3,49,103,-1.28
+SKU,1,Panel global,Red neuronal,5.0,2023-11-01,4,49,103,-0.53
+SKU,1,Panel global,Red neuronal,5.0,2023-12-01,5,49,103,9.32
+SKU,1,Panel global,Red neuronal,5.0,2024-01-01,6,49,103,-12.11
+SKU,1,Panel global,Red neuronal,6.0,2023-08-01,1,49,103,-4.5
+SKU,1,Panel global,Red neuronal,6.0,2023-09-01,2,49,103,-4.69
+SKU,1,Panel global,Red neuronal,6.0,2023-10-01,3,49,103,-1.62
+SKU,1,Panel global,Red neuronal,6.0,2023-11-01,4,49,103,-2.31
+SKU,1,Panel global,Red neuronal,6.0,2023-12-01,5,49,103,-2.39
+SKU,1,Panel global,Red neuronal,6.0,2024-01-01,6,49,103,-15.52
+SKU,1,Panel global,Red neuronal,7.0,2023-08-01,1,49,103,-8.33
+SKU,1,Panel global,Red neuronal,7.0,2023-09-01,2,49,103,-6.05
+SKU,1,Panel global,Red neuronal,7.0,2023-10-01,3,49,103,0.37
+SKU,1,Panel global,Red neuronal,7.0,2023-11-01,4,49,103,2.14
+SKU,1,Panel global,Red neuronal,7.0,2023-12-01,5,49,103,7.99
+SKU,1,Panel global,Red neuronal,7.0,2024-01-01,6,49,103,-10.91
+SKU,1,Panel global,Red neuronal,8.0,2023-08-01,1,49,103,-7.95
+SKU,1,Panel global,Red neuronal,8.0,2023-09-01,2,49,103,-0.54
+SKU,1,Panel global,Red neuronal,8.0,2023-10-01,3,49,103,7.31
+SKU,1,Panel global,Red neuronal,8.0,2023-11-01,4,49,103,8.04
+SKU,1,Panel global,Red neuronal,8.0,2023-12-01,5,49,103,15.8
+SKU,1,Panel global,Red neuronal,8.0,2024-01-01,6,49,103,-7.4
+SKU,1,Panel global,Red neuronal,9.0,2023-08-01,1,49,103,-7.0
+SKU,1,Panel global,Red neuronal,9.0,2023-09-01,2,49,103,-5.96
+SKU,1,Panel global,Red neuronal,9.0,2023-10-01,3,49,103,0.46
+SKU,1,Panel global,Red neuronal,9.0,2023-11-01,4,49,103,2.36
+SKU,1,Panel global,Red neuronal,9.0,2023-12-01,5,49,103,6.31
+SKU,1,Panel global,Red neuronal,9.0,2024-01-01,6,49,103,-13.81
+SKU,2,Agregado,SARIMA,,2024-02-01,1,49,103,22.96
+SKU,2,Agregado,SARIMA,,2024-03-01,2,49,103,25.32
+SKU,2,Agregado,SARIMA,,2024-04-01,3,49,103,36.28
+SKU,2,Agregado,SARIMA,,2024-05-01,4,49,103,16.14
+SKU,2,Agregado,SARIMA,,2024-06-01,5,49,103,1.27
+SKU,2,Agregado,SARIMA,,2024-07-01,6,49,103,-2.46
+SKU,2,Bottom-up,SARIMA,,2024-02-01,1,49,103,8.59
+SKU,2,Bottom-up,SARIMA,,2024-03-01,2,49,103,6.63
+SKU,2,Bottom-up,SARIMA,,2024-04-01,3,49,103,14.72
+SKU,2,Bottom-up,SARIMA,,2024-05-01,4,49,103,1.54
+SKU,2,Bottom-up,SARIMA,,2024-06-01,5,49,103,-3.55
+SKU,2,Bottom-up,SARIMA,,2024-07-01,6,49,103,-4.26
+SKU,2,Agregado,Prophet,,2024-02-01,1,49,103,72.92
+SKU,2,Agregado,Prophet,,2024-03-01,2,49,103,60.79
+SKU,2,Agregado,Prophet,,2024-04-01,3,49,103,77.39
+SKU,2,Agregado,Prophet,,2024-05-01,4,49,103,16.87
+SKU,2,Agregado,Prophet,,2024-06-01,5,49,103,7.07
+SKU,2,Agregado,Prophet,,2024-07-01,6,49,103,28.47
+SKU,2,Bottom-up,Prophet,,2024-02-01,1,49,103,70.1
+SKU,2,Bottom-up,Prophet,,2024-03-01,2,49,103,47.86
+SKU,2,Bottom-up,Prophet,,2024-04-01,3,49,103,78.25
+SKU,2,Bottom-up,Prophet,,2024-05-01,4,49,103,20.53
+SKU,2,Bottom-up,Prophet,,2024-06-01,5,49,103,15.33
+SKU,2,Bottom-up,Prophet,,2024-07-01,6,49,103,32.58
+SKU,2,Agregado,Holt-Winters,,2024-02-01,1,49,103,10.11
+SKU,2,Agregado,Holt-Winters,,2024-03-01,2,49,103,8.18
+SKU,2,Agregado,Holt-Winters,,2024-04-01,3,49,103,12.89
+SKU,2,Agregado,Holt-Winters,,2024-05-01,4,49,103,-8.79
+SKU,2,Agregado,Holt-Winters,,2024-06-01,5,49,103,-18.92
+SKU,2,Agregado,Holt-Winters,,2024-07-01,6,49,103,-24.88
+SKU,2,Bottom-up,Holt-Winters,,2024-02-01,1,49,103,13.19
+SKU,2,Bottom-up,Holt-Winters,,2024-03-01,2,49,103,15.54
+SKU,2,Bottom-up,Holt-Winters,,2024-04-01,3,49,103,24.2
+SKU,2,Bottom-up,Holt-Winters,,2024-05-01,4,49,103,4.2
+SKU,2,Bottom-up,Holt-Winters,,2024-06-01,5,49,103,-6.33
+SKU,2,Bottom-up,Holt-Winters,,2024-07-01,6,49,103,-8.4
+SKU,2,Agregado,XGBoost,,2024-02-01,1,49,103,27.36
+SKU,2,Agregado,XGBoost,,2024-03-01,2,49,103,22.32
+SKU,2,Agregado,XGBoost,,2024-04-01,3,49,103,27.08
+SKU,2,Agregado,XGBoost,,2024-05-01,4,49,103,10.51
+SKU,2,Agregado,XGBoost,,2024-06-01,5,49,103,-3.16
+SKU,2,Agregado,XGBoost,,2024-07-01,6,49,103,-1.18
+SKU,2,Bottom-up,XGBoost,,2024-02-01,1,49,103,18.35
+SKU,2,Bottom-up,XGBoost,,2024-03-01,2,49,103,16.24
+SKU,2,Bottom-up,XGBoost,,2024-04-01,3,49,103,25.28
+SKU,2,Bottom-up,XGBoost,,2024-05-01,4,49,103,10.87
+SKU,2,Bottom-up,XGBoost,,2024-06-01,5,49,103,-2.4
+SKU,2,Bottom-up,XGBoost,,2024-07-01,6,49,103,-7.6
+SKU,2,Panel global,XGBoost,,2024-02-01,1,49,103,9.43
+SKU,2,Panel global,XGBoost,,2024-03-01,2,49,103,6.14
+SKU,2,Panel global,XGBoost,,2024-04-01,3,49,103,16.63
+SKU,2,Panel global,XGBoost,,2024-05-01,4,49,103,1.4
+SKU,2,Panel global,XGBoost,,2024-06-01,5,49,103,-7.7
+SKU,2,Panel global,XGBoost,,2024-07-01,6,49,103,-11.42
+SKU,2,Agregado,Random Forest,,2024-02-01,1,49,103,30.09
+SKU,2,Agregado,Random Forest,,2024-03-01,2,49,103,16.91
+SKU,2,Agregado,Random Forest,,2024-04-01,3,49,103,28.09
+SKU,2,Agregado,Random Forest,,2024-05-01,4,49,103,12.46
+SKU,2,Agregado,Random Forest,,2024-06-01,5,49,103,-0.82
+SKU,2,Agregado,Random Forest,,2024-07-01,6,49,103,-6.62
+SKU,2,Bottom-up,Random Forest,,2024-02-01,1,49,103,23.88
+SKU,2,Bottom-up,Random Forest,,2024-03-01,2,49,103,20.75
+SKU,2,Bottom-up,Random Forest,,2024-04-01,3,49,103,32.45
+SKU,2,Bottom-up,Random Forest,,2024-05-01,4,49,103,16.4
+SKU,2,Bottom-up,Random Forest,,2024-06-01,5,49,103,-0.61
+SKU,2,Bottom-up,Random Forest,,2024-07-01,6,49,103,-7.1
+SKU,2,Panel global,Random Forest,,2024-02-01,1,49,103,18.57
+SKU,2,Panel global,Random Forest,,2024-03-01,2,49,103,15.28
+SKU,2,Panel global,Random Forest,,2024-04-01,3,49,103,27.14
+SKU,2,Panel global,Random Forest,,2024-05-01,4,49,103,14.87
+SKU,2,Panel global,Random Forest,,2024-06-01,5,49,103,0.61
+SKU,2,Panel global,Random Forest,,2024-07-01,6,49,103,-4.78
+SKU,2,Agregado,Red neuronal,0.0,2024-02-01,1,49,103,-30.97
+SKU,2,Agregado,Red neuronal,0.0,2024-03-01,2,49,103,-44.89
+SKU,2,Agregado,Red neuronal,0.0,2024-04-01,3,49,103,-25.16
+SKU,2,Agregado,Red neuronal,0.0,2024-05-01,4,49,103,-3.17
+SKU,2,Agregado,Red neuronal,0.0,2024-06-01,5,49,103,-28.65
+SKU,2,Agregado,Red neuronal,0.0,2024-07-01,6,49,103,-45.21
+SKU,2,Agregado,Red neuronal,1.0,2024-02-01,1,49,103,-3.61
+SKU,2,Agregado,Red neuronal,1.0,2024-03-01,2,49,103,-3.92
+SKU,2,Agregado,Red neuronal,1.0,2024-04-01,3,49,103,17.27
+SKU,2,Agregado,Red neuronal,1.0,2024-05-01,4,49,103,-19.92
+SKU,2,Agregado,Red neuronal,1.0,2024-06-01,5,49,103,-16.72
+SKU,2,Agregado,Red neuronal,1.0,2024-07-01,6,49,103,-10.66
+SKU,2,Agregado,Red neuronal,2.0,2024-02-01,1,49,103,4.72
+SKU,2,Agregado,Red neuronal,2.0,2024-03-01,2,49,103,15.41
+SKU,2,Agregado,Red neuronal,2.0,2024-04-01,3,49,103,38.44
+SKU,2,Agregado,Red neuronal,2.0,2024-05-01,4,49,103,-6.05
+SKU,2,Agregado,Red neuronal,2.0,2024-06-01,5,49,103,-12.4
+SKU,2,Agregado,Red neuronal,2.0,2024-07-01,6,49,103,-32.07
+SKU,2,Agregado,Red neuronal,3.0,2024-02-01,1,49,103,14.04
+SKU,2,Agregado,Red neuronal,3.0,2024-03-01,2,49,103,18.19
+SKU,2,Agregado,Red neuronal,3.0,2024-04-01,3,49,103,25.45
+SKU,2,Agregado,Red neuronal,3.0,2024-05-01,4,49,103,8.24
+SKU,2,Agregado,Red neuronal,3.0,2024-06-01,5,49,103,-3.6
+SKU,2,Agregado,Red neuronal,3.0,2024-07-01,6,49,103,-22.45
+SKU,2,Agregado,Red neuronal,4.0,2024-02-01,1,49,103,-5.48
+SKU,2,Agregado,Red neuronal,4.0,2024-03-01,2,49,103,-6.8
+SKU,2,Agregado,Red neuronal,4.0,2024-04-01,3,49,103,30.77
+SKU,2,Agregado,Red neuronal,4.0,2024-05-01,4,49,103,29.45
+SKU,2,Agregado,Red neuronal,4.0,2024-06-01,5,49,103,-43.16
+SKU,2,Agregado,Red neuronal,4.0,2024-07-01,6,49,103,-55.24
+SKU,2,Agregado,Red neuronal,5.0,2024-02-01,1,49,103,13.75
+SKU,2,Agregado,Red neuronal,5.0,2024-03-01,2,49,103,22.45
+SKU,2,Agregado,Red neuronal,5.0,2024-04-01,3,49,103,0.51
+SKU,2,Agregado,Red neuronal,5.0,2024-05-01,4,49,103,-7.8
+SKU,2,Agregado,Red neuronal,5.0,2024-06-01,5,49,103,1.84
+SKU,2,Agregado,Red neuronal,5.0,2024-07-01,6,49,103,-8.89
+SKU,2,Agregado,Red neuronal,6.0,2024-02-01,1,49,103,2.96
+SKU,2,Agregado,Red neuronal,6.0,2024-03-01,2,49,103,-2.62
+SKU,2,Agregado,Red neuronal,6.0,2024-04-01,3,49,103,8.65
+SKU,2,Agregado,Red neuronal,6.0,2024-05-01,4,49,103,9.78
+SKU,2,Agregado,Red neuronal,6.0,2024-06-01,5,49,103,-7.67
+SKU,2,Agregado,Red neuronal,6.0,2024-07-01,6,49,103,-14.74
+SKU,2,Agregado,Red neuronal,7.0,2024-02-01,1,49,103,5.73
+SKU,2,Agregado,Red neuronal,7.0,2024-03-01,2,49,103,-22.1
+SKU,2,Agregado,Red neuronal,7.0,2024-04-01,3,49,103,12.41
+SKU,2,Agregado,Red neuronal,7.0,2024-05-01,4,49,103,-5.51
+SKU,2,Agregado,Red neuronal,7.0,2024-06-01,5,49,103,-21.96
+SKU,2,Agregado,Red neuronal,7.0,2024-07-01,6,49,103,-13.78
+SKU,2,Agregado,Red neuronal,8.0,2024-02-01,1,49,103,-4.17
+SKU,2,Agregado,Red neuronal,8.0,2024-03-01,2,49,103,5.3
+SKU,2,Agregado,Red neuronal,8.0,2024-04-01,3,49,103,-25.96
+SKU,2,Agregado,Red neuronal,8.0,2024-05-01,4,49,103,-12.92
+SKU,2,Agregado,Red neuronal,8.0,2024-06-01,5,49,103,-69.39
+SKU,2,Agregado,Red neuronal,8.0,2024-07-01,6,49,103,-74.46
+SKU,2,Agregado,Red neuronal,9.0,2024-02-01,1,49,103,5.45
+SKU,2,Agregado,Red neuronal,9.0,2024-03-01,2,49,103,1.72
+SKU,2,Agregado,Red neuronal,9.0,2024-04-01,3,49,103,4.46
+SKU,2,Agregado,Red neuronal,9.0,2024-05-01,4,49,103,-8.14
+SKU,2,Agregado,Red neuronal,9.0,2024-06-01,5,49,103,-13.51
+SKU,2,Agregado,Red neuronal,9.0,2024-07-01,6,49,103,-27.43
+SKU,2,Bottom-up,Red neuronal,0.0,2024-02-01,1,49,103,-25.68
+SKU,2,Bottom-up,Red neuronal,0.0,2024-03-01,2,49,103,-26.44
+SKU,2,Bottom-up,Red neuronal,0.0,2024-04-01,3,49,103,-12.85
+SKU,2,Bottom-up,Red neuronal,0.0,2024-05-01,4,49,103,-8.55
+SKU,2,Bottom-up,Red neuronal,0.0,2024-06-01,5,49,103,-24.7
+SKU,2,Bottom-up,Red neuronal,0.0,2024-07-01,6,49,103,-40.16
+SKU,2,Bottom-up,Red neuronal,1.0,2024-02-01,1,49,103,12.3
+SKU,2,Bottom-up,Red neuronal,1.0,2024-03-01,2,49,103,18.98
+SKU,2,Bottom-up,Red neuronal,1.0,2024-04-01,3,49,103,38.55
+SKU,2,Bottom-up,Red neuronal,1.0,2024-05-01,4,49,103,8.41
+SKU,2,Bottom-up,Red neuronal,1.0,2024-06-01,5,49,103,-12.84
+SKU,2,Bottom-up,Red neuronal,1.0,2024-07-01,6,49,103,-4.5
+SKU,2,Bottom-up,Red neuronal,2.0,2024-02-01,1,49,103,-0.03
+SKU,2,Bottom-up,Red neuronal,2.0,2024-03-01,2,49,103,20.73
+SKU,2,Bottom-up,Red neuronal,2.0,2024-04-01,3,49,103,36.56
+SKU,2,Bottom-up,Red neuronal,2.0,2024-05-01,4,49,103,11.48
+SKU,2,Bottom-up,Red neuronal,2.0,2024-06-01,5,49,103,-4.28
+SKU,2,Bottom-up,Red neuronal,2.0,2024-07-01,6,49,103,-17.57
+SKU,2,Bottom-up,Red neuronal,3.0,2024-02-01,1,49,103,5.39
+SKU,2,Bottom-up,Red neuronal,3.0,2024-03-01,2,49,103,17.18
+SKU,2,Bottom-up,Red neuronal,3.0,2024-04-01,3,49,103,27.76
+SKU,2,Bottom-up,Red neuronal,3.0,2024-05-01,4,49,103,14.3
+SKU,2,Bottom-up,Red neuronal,3.0,2024-06-01,5,49,103,-5.11
+SKU,2,Bottom-up,Red neuronal,3.0,2024-07-01,6,49,103,-23.18
+SKU,2,Bottom-up,Red neuronal,4.0,2024-02-01,1,49,103,2.27
+SKU,2,Bottom-up,Red neuronal,4.0,2024-03-01,2,49,103,3.49
+SKU,2,Bottom-up,Red neuronal,4.0,2024-04-01,3,49,103,29.52
+SKU,2,Bottom-up,Red neuronal,4.0,2024-05-01,4,49,103,18.51
+SKU,2,Bottom-up,Red neuronal,4.0,2024-06-01,5,49,103,-52.45
+SKU,2,Bottom-up,Red neuronal,4.0,2024-07-01,6,49,103,-43.11
+SKU,2,Bottom-up,Red neuronal,5.0,2024-02-01,1,49,103,8.03
+SKU,2,Bottom-up,Red neuronal,5.0,2024-03-01,2,49,103,18.57
+SKU,2,Bottom-up,Red neuronal,5.0,2024-04-01,3,49,103,14.16
+SKU,2,Bottom-up,Red neuronal,5.0,2024-05-01,4,49,103,-2.59
+SKU,2,Bottom-up,Red neuronal,5.0,2024-06-01,5,49,103,-16.61
+SKU,2,Bottom-up,Red neuronal,5.0,2024-07-01,6,49,103,-11.09
+SKU,2,Bottom-up,Red neuronal,6.0,2024-02-01,1,49,103,-0.74
+SKU,2,Bottom-up,Red neuronal,6.0,2024-03-01,2,49,103,2.47
+SKU,2,Bottom-up,Red neuronal,6.0,2024-04-01,3,49,103,4.13
+SKU,2,Bottom-up,Red neuronal,6.0,2024-05-01,4,49,103,-7.28
+SKU,2,Bottom-up,Red neuronal,6.0,2024-06-01,5,49,103,-20.77
+SKU,2,Bottom-up,Red neuronal,6.0,2024-07-01,6,49,103,-28.7
+SKU,2,Bottom-up,Red neuronal,7.0,2024-02-01,1,49,103,10.63
+SKU,2,Bottom-up,Red neuronal,7.0,2024-03-01,2,49,103,-0.17
+SKU,2,Bottom-up,Red neuronal,7.0,2024-04-01,3,49,103,18.51
+SKU,2,Bottom-up,Red neuronal,7.0,2024-05-01,4,49,103,-12.62
+SKU,2,Bottom-up,Red neuronal,7.0,2024-06-01,5,49,103,-14.24
+SKU,2,Bottom-up,Red neuronal,7.0,2024-07-01,6,49,103,-11.98
+SKU,2,Bottom-up,Red neuronal,8.0,2024-02-01,1,49,103,5.24
+SKU,2,Bottom-up,Red neuronal,8.0,2024-03-01,2,49,103,2.05
+SKU,2,Bottom-up,Red neuronal,8.0,2024-04-01,3,49,103,-0.43
+SKU,2,Bottom-up,Red neuronal,8.0,2024-05-01,4,49,103,1.11
+SKU,2,Bottom-up,Red neuronal,8.0,2024-06-01,5,49,103,-35.35
+SKU,2,Bottom-up,Red neuronal,8.0,2024-07-01,6,49,103,-41.04
+SKU,2,Bottom-up,Red neuronal,9.0,2024-02-01,1,49,103,-4.78
+SKU,2,Bottom-up,Red neuronal,9.0,2024-03-01,2,49,103,-9.76
+SKU,2,Bottom-up,Red neuronal,9.0,2024-04-01,3,49,103,-3.9
+SKU,2,Bottom-up,Red neuronal,9.0,2024-05-01,4,49,103,3.28
+SKU,2,Bottom-up,Red neuronal,9.0,2024-06-01,5,49,103,3.99
+SKU,2,Bottom-up,Red neuronal,9.0,2024-07-01,6,49,103,16.62
+SKU,2,Panel global,Red neuronal,0.0,2024-02-01,1,49,103,7.82
+SKU,2,Panel global,Red neuronal,0.0,2024-03-01,2,49,103,23.47
+SKU,2,Panel global,Red neuronal,0.0,2024-04-01,3,49,103,37.36
+SKU,2,Panel global,Red neuronal,0.0,2024-05-01,4,49,103,22.31
+SKU,2,Panel global,Red neuronal,0.0,2024-06-01,5,49,103,8.84
+SKU,2,Panel global,Red neuronal,0.0,2024-07-01,6,49,103,-3.54
+SKU,2,Panel global,Red neuronal,1.0,2024-02-01,1,49,103,2.92
+SKU,2,Panel global,Red neuronal,1.0,2024-03-01,2,49,103,11.39
+SKU,2,Panel global,Red neuronal,1.0,2024-04-01,3,49,103,17.61
+SKU,2,Panel global,Red neuronal,1.0,2024-05-01,4,49,103,4.46
+SKU,2,Panel global,Red neuronal,1.0,2024-06-01,5,49,103,-11.31
+SKU,2,Panel global,Red neuronal,1.0,2024-07-01,6,49,103,-16.97
+SKU,2,Panel global,Red neuronal,2.0,2024-02-01,1,49,103,5.57
+SKU,2,Panel global,Red neuronal,2.0,2024-03-01,2,49,103,14.75
+SKU,2,Panel global,Red neuronal,2.0,2024-04-01,3,49,103,23.97
+SKU,2,Panel global,Red neuronal,2.0,2024-05-01,4,49,103,6.66
+SKU,2,Panel global,Red neuronal,2.0,2024-06-01,5,49,103,-3.13
+SKU,2,Panel global,Red neuronal,2.0,2024-07-01,6,49,103,-9.38
+SKU,2,Panel global,Red neuronal,3.0,2024-02-01,1,49,103,4.51
+SKU,2,Panel global,Red neuronal,3.0,2024-03-01,2,49,103,8.91
+SKU,2,Panel global,Red neuronal,3.0,2024-04-01,3,49,103,21.6
+SKU,2,Panel global,Red neuronal,3.0,2024-05-01,4,49,103,7.08
+SKU,2,Panel global,Red neuronal,3.0,2024-06-01,5,49,103,-9.49
+SKU,2,Panel global,Red neuronal,3.0,2024-07-01,6,49,103,-20.25
+SKU,2,Panel global,Red neuronal,4.0,2024-02-01,1,49,103,2.02
+SKU,2,Panel global,Red neuronal,4.0,2024-03-01,2,49,103,7.2
+SKU,2,Panel global,Red neuronal,4.0,2024-04-01,3,49,103,21.5
+SKU,2,Panel global,Red neuronal,4.0,2024-05-01,4,49,103,9.51
+SKU,2,Panel global,Red neuronal,4.0,2024-06-01,5,49,103,-3.94
+SKU,2,Panel global,Red neuronal,4.0,2024-07-01,6,49,103,-9.96
+SKU,2,Panel global,Red neuronal,5.0,2024-02-01,1,49,103,3.07
+SKU,2,Panel global,Red neuronal,5.0,2024-03-01,2,49,103,13.39
+SKU,2,Panel global,Red neuronal,5.0,2024-04-01,3,49,103,24.32
+SKU,2,Panel global,Red neuronal,5.0,2024-05-01,4,49,103,14.15
+SKU,2,Panel global,Red neuronal,5.0,2024-06-01,5,49,103,0.21
+SKU,2,Panel global,Red neuronal,5.0,2024-07-01,6,49,103,-9.32
+SKU,2,Panel global,Red neuronal,6.0,2024-02-01,1,49,103,-1.29
+SKU,2,Panel global,Red neuronal,6.0,2024-03-01,2,49,103,11.93
+SKU,2,Panel global,Red neuronal,6.0,2024-04-01,3,49,103,24.7
+SKU,2,Panel global,Red neuronal,6.0,2024-05-01,4,49,103,15.67
+SKU,2,Panel global,Red neuronal,6.0,2024-06-01,5,49,103,-3.3
+SKU,2,Panel global,Red neuronal,6.0,2024-07-01,6,49,103,-6.03
+SKU,2,Panel global,Red neuronal,7.0,2024-02-01,1,49,103,2.18
+SKU,2,Panel global,Red neuronal,7.0,2024-03-01,2,49,103,7.44
+SKU,2,Panel global,Red neuronal,7.0,2024-04-01,3,49,103,20.69
+SKU,2,Panel global,Red neuronal,7.0,2024-05-01,4,49,103,8.8
+SKU,2,Panel global,Red neuronal,7.0,2024-06-01,5,49,103,-6.27
+SKU,2,Panel global,Red neuronal,7.0,2024-07-01,6,49,103,-10.78
+SKU,2,Panel global,Red neuronal,8.0,2024-02-01,1,49,103,4.8
+SKU,2,Panel global,Red neuronal,8.0,2024-03-01,2,49,103,10.75
+SKU,2,Panel global,Red neuronal,8.0,2024-04-01,3,49,103,20.3
+SKU,2,Panel global,Red neuronal,8.0,2024-05-01,4,49,103,6.96
+SKU,2,Panel global,Red neuronal,8.0,2024-06-01,5,49,103,-2.69
+SKU,2,Panel global,Red neuronal,8.0,2024-07-01,6,49,103,-11.42
+SKU,2,Panel global,Red neuronal,9.0,2024-02-01,1,49,103,6.8
+SKU,2,Panel global,Red neuronal,9.0,2024-03-01,2,49,103,10.0
+SKU,2,Panel global,Red neuronal,9.0,2024-04-01,3,49,103,15.0
+SKU,2,Panel global,Red neuronal,9.0,2024-05-01,4,49,103,1.02
+SKU,2,Panel global,Red neuronal,9.0,2024-06-01,5,49,103,-10.09
+SKU,2,Panel global,Red neuronal,9.0,2024-07-01,6,49,103,-22.0
+SKU,3,Agregado,SARIMA,,2024-08-01,1,49,103,13.27
+SKU,3,Agregado,SARIMA,,2024-09-01,2,49,103,23.05
+SKU,3,Agregado,SARIMA,,2024-10-01,3,49,103,22.48
+SKU,3,Agregado,SARIMA,,2024-11-01,4,49,103,19.45
+SKU,3,Agregado,SARIMA,,2024-12-01,5,49,103,11.29
+SKU,3,Agregado,SARIMA,,2025-01-01,6,49,103,21.47
+SKU,3,Bottom-up,SARIMA,,2024-08-01,1,49,103,8.65
+SKU,3,Bottom-up,SARIMA,,2024-09-01,2,49,103,15.69
+SKU,3,Bottom-up,SARIMA,,2024-10-01,3,49,103,15.14
+SKU,3,Bottom-up,SARIMA,,2024-11-01,4,49,103,15.8
+SKU,3,Bottom-up,SARIMA,,2024-12-01,5,49,103,12.0
+SKU,3,Bottom-up,SARIMA,,2025-01-01,6,49,103,15.48
+SKU,3,Agregado,Prophet,,2024-08-01,1,49,103,31.88
+SKU,3,Agregado,Prophet,,2024-09-01,2,49,103,31.57
+SKU,3,Agregado,Prophet,,2024-10-01,3,49,103,23.66
+SKU,3,Agregado,Prophet,,2024-11-01,4,49,103,18.28
+SKU,3,Agregado,Prophet,,2024-12-01,5,49,103,12.4
+SKU,3,Agregado,Prophet,,2025-01-01,6,49,103,41.42
+SKU,3,Bottom-up,Prophet,,2024-08-01,1,49,103,63.61
+SKU,3,Bottom-up,Prophet,,2024-09-01,2,49,103,51.13
+SKU,3,Bottom-up,Prophet,,2024-10-01,3,49,103,32.78
+SKU,3,Bottom-up,Prophet,,2024-11-01,4,49,103,27.52
+SKU,3,Bottom-up,Prophet,,2024-12-01,5,49,103,29.67
+SKU,3,Bottom-up,Prophet,,2025-01-01,6,49,103,60.62
+SKU,3,Agregado,Holt-Winters,,2024-08-01,1,49,103,30.63
+SKU,3,Agregado,Holt-Winters,,2024-09-01,2,49,103,49.11
+SKU,3,Agregado,Holt-Winters,,2024-10-01,3,49,103,49.61
+SKU,3,Agregado,Holt-Winters,,2024-11-01,4,49,103,38.72
+SKU,3,Agregado,Holt-Winters,,2024-12-01,5,49,103,24.62
+SKU,3,Agregado,Holt-Winters,,2025-01-01,6,49,103,36.9
+SKU,3,Bottom-up,Holt-Winters,,2024-08-01,1,49,103,30.22
+SKU,3,Bottom-up,Holt-Winters,,2024-09-01,2,49,103,46.74
+SKU,3,Bottom-up,Holt-Winters,,2024-10-01,3,49,103,47.05
+SKU,3,Bottom-up,Holt-Winters,,2024-11-01,4,49,103,36.45
+SKU,3,Bottom-up,Holt-Winters,,2024-12-01,5,49,103,23.32
+SKU,3,Bottom-up,Holt-Winters,,2025-01-01,6,49,103,38.72
+SKU,3,Agregado,XGBoost,,2024-08-01,1,49,103,3.27
+SKU,3,Agregado,XGBoost,,2024-09-01,2,49,103,7.96
+SKU,3,Agregado,XGBoost,,2024-10-01,3,49,103,4.09
+SKU,3,Agregado,XGBoost,,2024-11-01,4,49,103,2.57
+SKU,3,Agregado,XGBoost,,2024-12-01,5,49,103,-2.03
+SKU,3,Agregado,XGBoost,,2025-01-01,6,49,103,15.6
+SKU,3,Bottom-up,XGBoost,,2024-08-01,1,49,103,-1.88
+SKU,3,Bottom-up,XGBoost,,2024-09-01,2,49,103,5.08
+SKU,3,Bottom-up,XGBoost,,2024-10-01,3,49,103,1.49
+SKU,3,Bottom-up,XGBoost,,2024-11-01,4,49,103,4.99
+SKU,3,Bottom-up,XGBoost,,2024-12-01,5,49,103,-0.35
+SKU,3,Bottom-up,XGBoost,,2025-01-01,6,49,103,9.98
+SKU,3,Panel global,XGBoost,,2024-08-01,1,49,103,3.41
+SKU,3,Panel global,XGBoost,,2024-09-01,2,49,103,13.32
+SKU,3,Panel global,XGBoost,,2024-10-01,3,49,103,12.14
+SKU,3,Panel global,XGBoost,,2024-11-01,4,49,103,15.14
+SKU,3,Panel global,XGBoost,,2024-12-01,5,49,103,7.55
+SKU,3,Panel global,XGBoost,,2025-01-01,6,49,103,8.76
+SKU,3,Agregado,Random Forest,,2024-08-01,1,49,103,3.55
+SKU,3,Agregado,Random Forest,,2024-09-01,2,49,103,11.78
+SKU,3,Agregado,Random Forest,,2024-10-01,3,49,103,6.76
+SKU,3,Agregado,Random Forest,,2024-11-01,4,49,103,6.82
+SKU,3,Agregado,Random Forest,,2024-12-01,5,49,103,0.2
+SKU,3,Agregado,Random Forest,,2025-01-01,6,49,103,12.54
+SKU,3,Bottom-up,Random Forest,,2024-08-01,1,49,103,0.37
+SKU,3,Bottom-up,Random Forest,,2024-09-01,2,49,103,13.6
+SKU,3,Bottom-up,Random Forest,,2024-10-01,3,49,103,9.13
+SKU,3,Bottom-up,Random Forest,,2024-11-01,4,49,103,10.18
+SKU,3,Bottom-up,Random Forest,,2024-12-01,5,49,103,-0.48
+SKU,3,Bottom-up,Random Forest,,2025-01-01,6,49,103,1.0
+SKU,3,Panel global,Random Forest,,2024-08-01,1,49,103,2.59
+SKU,3,Panel global,Random Forest,,2024-09-01,2,49,103,13.51
+SKU,3,Panel global,Random Forest,,2024-10-01,3,49,103,11.33
+SKU,3,Panel global,Random Forest,,2024-11-01,4,49,103,13.22
+SKU,3,Panel global,Random Forest,,2024-12-01,5,49,103,4.29
+SKU,3,Panel global,Random Forest,,2025-01-01,6,49,103,5.21
+SKU,3,Agregado,Red neuronal,0.0,2024-08-01,1,49,103,-2.28
+SKU,3,Agregado,Red neuronal,0.0,2024-09-01,2,49,103,-13.92
+SKU,3,Agregado,Red neuronal,0.0,2024-10-01,3,49,103,-10.65
+SKU,3,Agregado,Red neuronal,0.0,2024-11-01,4,49,103,6.39
+SKU,3,Agregado,Red neuronal,0.0,2024-12-01,5,49,103,-18.53
+SKU,3,Agregado,Red neuronal,0.0,2025-01-01,6,49,103,-18.94
+SKU,3,Agregado,Red neuronal,1.0,2024-08-01,1,49,103,-6.28
+SKU,3,Agregado,Red neuronal,1.0,2024-09-01,2,49,103,3.34
+SKU,3,Agregado,Red neuronal,1.0,2024-10-01,3,49,103,25.23
+SKU,3,Agregado,Red neuronal,1.0,2024-11-01,4,49,103,19.63
+SKU,3,Agregado,Red neuronal,1.0,2024-12-01,5,49,103,-17.65
+SKU,3,Agregado,Red neuronal,1.0,2025-01-01,6,49,103,4.07
+SKU,3,Agregado,Red neuronal,2.0,2024-08-01,1,49,103,-15.79
+SKU,3,Agregado,Red neuronal,2.0,2024-09-01,2,49,103,15.93
+SKU,3,Agregado,Red neuronal,2.0,2024-10-01,3,49,103,11.14
+SKU,3,Agregado,Red neuronal,2.0,2024-11-01,4,49,103,19.44
+SKU,3,Agregado,Red neuronal,2.0,2024-12-01,5,49,103,-2.8
+SKU,3,Agregado,Red neuronal,2.0,2025-01-01,6,49,103,-30.57
+SKU,3,Agregado,Red neuronal,3.0,2024-08-01,1,49,103,-7.0
+SKU,3,Agregado,Red neuronal,3.0,2024-09-01,2,49,103,-10.43
+SKU,3,Agregado,Red neuronal,3.0,2024-10-01,3,49,103,20.13
+SKU,3,Agregado,Red neuronal,3.0,2024-11-01,4,49,103,35.63
+SKU,3,Agregado,Red neuronal,3.0,2024-12-01,5,49,103,-8.46
+SKU,3,Agregado,Red neuronal,3.0,2025-01-01,6,49,103,-1.72
+SKU,3,Agregado,Red neuronal,4.0,2024-08-01,1,49,103,19.66
+SKU,3,Agregado,Red neuronal,4.0,2024-09-01,2,49,103,0.88
+SKU,3,Agregado,Red neuronal,4.0,2024-10-01,3,49,103,-6.97
+SKU,3,Agregado,Red neuronal,4.0,2024-11-01,4,49,103,9.3
+SKU,3,Agregado,Red neuronal,4.0,2024-12-01,5,49,103,8.24
+SKU,3,Agregado,Red neuronal,4.0,2025-01-01,6,49,103,-11.68
+SKU,3,Agregado,Red neuronal,5.0,2024-08-01,1,49,103,-1.22
+SKU,3,Agregado,Red neuronal,5.0,2024-09-01,2,49,103,4.14
+SKU,3,Agregado,Red neuronal,5.0,2024-10-01,3,49,103,7.33
+SKU,3,Agregado,Red neuronal,5.0,2024-11-01,4,49,103,20.67
+SKU,3,Agregado,Red neuronal,5.0,2024-12-01,5,49,103,7.83
+SKU,3,Agregado,Red neuronal,5.0,2025-01-01,6,49,103,7.16
+SKU,3,Agregado,Red neuronal,6.0,2024-08-01,1,49,103,-3.44
+SKU,3,Agregado,Red neuronal,6.0,2024-09-01,2,49,103,3.11
+SKU,3,Agregado,Red neuronal,6.0,2024-10-01,3,49,103,7.92
+SKU,3,Agregado,Red neuronal,6.0,2024-11-01,4,49,103,7.85
+SKU,3,Agregado,Red neuronal,6.0,2024-12-01,5,49,103,9.29
+SKU,3,Agregado,Red neuronal,6.0,2025-01-01,6,49,103,6.04
+SKU,3,Agregado,Red neuronal,7.0,2024-08-01,1,49,103,-9.33
+SKU,3,Agregado,Red neuronal,7.0,2024-09-01,2,49,103,-3.68
+SKU,3,Agregado,Red neuronal,7.0,2024-10-01,3,49,103,-18.01
+SKU,3,Agregado,Red neuronal,7.0,2024-11-01,4,49,103,8.36
+SKU,3,Agregado,Red neuronal,7.0,2024-12-01,5,49,103,-30.87
+SKU,3,Agregado,Red neuronal,7.0,2025-01-01,6,49,103,-21.73
+SKU,3,Agregado,Red neuronal,8.0,2024-08-01,1,49,103,-23.6
+SKU,3,Agregado,Red neuronal,8.0,2024-09-01,2,49,103,2.59
+SKU,3,Agregado,Red neuronal,8.0,2024-10-01,3,49,103,-11.54
+SKU,3,Agregado,Red neuronal,8.0,2024-11-01,4,49,103,15.05
+SKU,3,Agregado,Red neuronal,8.0,2024-12-01,5,49,103,-15.2
+SKU,3,Agregado,Red neuronal,8.0,2025-01-01,6,49,103,-0.34
+SKU,3,Agregado,Red neuronal,9.0,2024-08-01,1,49,103,1.28
+SKU,3,Agregado,Red neuronal,9.0,2024-09-01,2,49,103,7.75
+SKU,3,Agregado,Red neuronal,9.0,2024-10-01,3,49,103,4.26
+SKU,3,Agregado,Red neuronal,9.0,2024-11-01,4,49,103,2.92
+SKU,3,Agregado,Red neuronal,9.0,2024-12-01,5,49,103,3.33
+SKU,3,Agregado,Red neuronal,9.0,2025-01-01,6,49,103,-1.02
+SKU,3,Bottom-up,Red neuronal,0.0,2024-08-01,1,49,103,-21.89
+SKU,3,Bottom-up,Red neuronal,0.0,2024-09-01,2,49,103,-10.07
+SKU,3,Bottom-up,Red neuronal,0.0,2024-10-01,3,49,103,5.49
+SKU,3,Bottom-up,Red neuronal,0.0,2024-11-01,4,49,103,14.88
+SKU,3,Bottom-up,Red neuronal,0.0,2024-12-01,5,49,103,4.88
+SKU,3,Bottom-up,Red neuronal,0.0,2025-01-01,6,49,103,4.06
+SKU,3,Bottom-up,Red neuronal,1.0,2024-08-01,1,49,103,-4.5
+SKU,3,Bottom-up,Red neuronal,1.0,2024-09-01,2,49,103,9.42
+SKU,3,Bottom-up,Red neuronal,1.0,2024-10-01,3,49,103,26.34
+SKU,3,Bottom-up,Red neuronal,1.0,2024-11-01,4,49,103,16.26
+SKU,3,Bottom-up,Red neuronal,1.0,2024-12-01,5,49,103,-14.94
+SKU,3,Bottom-up,Red neuronal,1.0,2025-01-01,6,49,103,13.93
+SKU,3,Bottom-up,Red neuronal,2.0,2024-08-01,1,49,103,-12.1
+SKU,3,Bottom-up,Red neuronal,2.0,2024-09-01,2,49,103,16.99
+SKU,3,Bottom-up,Red neuronal,2.0,2024-10-01,3,49,103,11.81
+SKU,3,Bottom-up,Red neuronal,2.0,2024-11-01,4,49,103,21.13
+SKU,3,Bottom-up,Red neuronal,2.0,2024-12-01,5,49,103,2.89
+SKU,3,Bottom-up,Red neuronal,2.0,2025-01-01,6,49,103,-14.73
+SKU,3,Bottom-up,Red neuronal,3.0,2024-08-01,1,49,103,-9.14
+SKU,3,Bottom-up,Red neuronal,3.0,2024-09-01,2,49,103,-11.98
+SKU,3,Bottom-up,Red neuronal,3.0,2024-10-01,3,49,103,14.11
+SKU,3,Bottom-up,Red neuronal,3.0,2024-11-01,4,49,103,24.86
+SKU,3,Bottom-up,Red neuronal,3.0,2024-12-01,5,49,103,-4.86
+SKU,3,Bottom-up,Red neuronal,3.0,2025-01-01,6,49,103,9.17
+SKU,3,Bottom-up,Red neuronal,4.0,2024-08-01,1,49,103,-8.57
+SKU,3,Bottom-up,Red neuronal,4.0,2024-09-01,2,49,103,12.26
+SKU,3,Bottom-up,Red neuronal,4.0,2024-10-01,3,49,103,12.68
+SKU,3,Bottom-up,Red neuronal,4.0,2024-11-01,4,49,103,3.25
+SKU,3,Bottom-up,Red neuronal,4.0,2024-12-01,5,49,103,-9.63
+SKU,3,Bottom-up,Red neuronal,4.0,2025-01-01,6,49,103,-1.22
+SKU,3,Bottom-up,Red neuronal,5.0,2024-08-01,1,49,103,-13.65
+SKU,3,Bottom-up,Red neuronal,5.0,2024-09-01,2,49,103,13.9
+SKU,3,Bottom-up,Red neuronal,5.0,2024-10-01,3,49,103,-6.1
+SKU,3,Bottom-up,Red neuronal,5.0,2024-11-01,4,49,103,0.94
+SKU,3,Bottom-up,Red neuronal,5.0,2024-12-01,5,49,103,-15.84
+SKU,3,Bottom-up,Red neuronal,5.0,2025-01-01,6,49,103,1.24
+SKU,3,Bottom-up,Red neuronal,6.0,2024-08-01,1,49,103,-21.27
+SKU,3,Bottom-up,Red neuronal,6.0,2024-09-01,2,49,103,-7.19
+SKU,3,Bottom-up,Red neuronal,6.0,2024-10-01,3,49,103,-20.61
+SKU,3,Bottom-up,Red neuronal,6.0,2024-11-01,4,49,103,-2.12
+SKU,3,Bottom-up,Red neuronal,6.0,2024-12-01,5,49,103,-15.78
+SKU,3,Bottom-up,Red neuronal,6.0,2025-01-01,6,49,103,3.51
+SKU,3,Bottom-up,Red neuronal,7.0,2024-08-01,1,49,103,-15.19
+SKU,3,Bottom-up,Red neuronal,7.0,2024-09-01,2,49,103,9.33
+SKU,3,Bottom-up,Red neuronal,7.0,2024-10-01,3,49,103,11.15
+SKU,3,Bottom-up,Red neuronal,7.0,2024-11-01,4,49,103,36.59
+SKU,3,Bottom-up,Red neuronal,7.0,2024-12-01,5,49,103,20.93
+SKU,3,Bottom-up,Red neuronal,7.0,2025-01-01,6,49,103,50.09
+SKU,3,Bottom-up,Red neuronal,8.0,2024-08-01,1,49,103,-16.25
+SKU,3,Bottom-up,Red neuronal,8.0,2024-09-01,2,49,103,-0.06
+SKU,3,Bottom-up,Red neuronal,8.0,2024-10-01,3,49,103,-3.09
+SKU,3,Bottom-up,Red neuronal,8.0,2024-11-01,4,49,103,15.39
+SKU,3,Bottom-up,Red neuronal,8.0,2024-12-01,5,49,103,2.65
+SKU,3,Bottom-up,Red neuronal,8.0,2025-01-01,6,49,103,2.49
+SKU,3,Bottom-up,Red neuronal,9.0,2024-08-01,1,49,103,7.76
+SKU,3,Bottom-up,Red neuronal,9.0,2024-09-01,2,49,103,14.21
+SKU,3,Bottom-up,Red neuronal,9.0,2024-10-01,3,49,103,6.04
+SKU,3,Bottom-up,Red neuronal,9.0,2024-11-01,4,49,103,-0.99
+SKU,3,Bottom-up,Red neuronal,9.0,2024-12-01,5,49,103,3.36
+SKU,3,Bottom-up,Red neuronal,9.0,2025-01-01,6,49,103,19.12
+SKU,3,Panel global,Red neuronal,0.0,2024-08-01,1,49,103,8.33
+SKU,3,Panel global,Red neuronal,0.0,2024-09-01,2,49,103,10.62
+SKU,3,Panel global,Red neuronal,0.0,2024-10-01,3,49,103,10.98
+SKU,3,Panel global,Red neuronal,0.0,2024-11-01,4,49,103,13.18
+SKU,3,Panel global,Red neuronal,0.0,2024-12-01,5,49,103,7.73
+SKU,3,Panel global,Red neuronal,0.0,2025-01-01,6,49,103,6.98
+SKU,3,Panel global,Red neuronal,1.0,2024-08-01,1,49,103,3.3
+SKU,3,Panel global,Red neuronal,1.0,2024-09-01,2,49,103,9.25
+SKU,3,Panel global,Red neuronal,1.0,2024-10-01,3,49,103,6.11
+SKU,3,Panel global,Red neuronal,1.0,2024-11-01,4,49,103,7.29
+SKU,3,Panel global,Red neuronal,1.0,2024-12-01,5,49,103,4.41
+SKU,3,Panel global,Red neuronal,1.0,2025-01-01,6,49,103,3.24
+SKU,3,Panel global,Red neuronal,2.0,2024-08-01,1,49,103,1.99
+SKU,3,Panel global,Red neuronal,2.0,2024-09-01,2,49,103,11.64
+SKU,3,Panel global,Red neuronal,2.0,2024-10-01,3,49,103,9.65
+SKU,3,Panel global,Red neuronal,2.0,2024-11-01,4,49,103,12.62
+SKU,3,Panel global,Red neuronal,2.0,2024-12-01,5,49,103,10.61
+SKU,3,Panel global,Red neuronal,2.0,2025-01-01,6,49,103,5.11
+SKU,3,Panel global,Red neuronal,3.0,2024-08-01,1,49,103,3.62
+SKU,3,Panel global,Red neuronal,3.0,2024-09-01,2,49,103,9.43
+SKU,3,Panel global,Red neuronal,3.0,2024-10-01,3,49,103,6.79
+SKU,3,Panel global,Red neuronal,3.0,2024-11-01,4,49,103,10.4
+SKU,3,Panel global,Red neuronal,3.0,2024-12-01,5,49,103,6.29
+SKU,3,Panel global,Red neuronal,3.0,2025-01-01,6,49,103,2.65
+SKU,3,Panel global,Red neuronal,4.0,2024-08-01,1,49,103,2.83
+SKU,3,Panel global,Red neuronal,4.0,2024-09-01,2,49,103,9.35
+SKU,3,Panel global,Red neuronal,4.0,2024-10-01,3,49,103,12.9
+SKU,3,Panel global,Red neuronal,4.0,2024-11-01,4,49,103,13.32
+SKU,3,Panel global,Red neuronal,4.0,2024-12-01,5,49,103,9.88
+SKU,3,Panel global,Red neuronal,4.0,2025-01-01,6,49,103,8.08
+SKU,3,Panel global,Red neuronal,5.0,2024-08-01,1,49,103,3.22
+SKU,3,Panel global,Red neuronal,5.0,2024-09-01,2,49,103,7.66
+SKU,3,Panel global,Red neuronal,5.0,2024-10-01,3,49,103,4.89
+SKU,3,Panel global,Red neuronal,5.0,2024-11-01,4,49,103,6.59
+SKU,3,Panel global,Red neuronal,5.0,2024-12-01,5,49,103,1.71
+SKU,3,Panel global,Red neuronal,5.0,2025-01-01,6,49,103,0.49
+SKU,3,Panel global,Red neuronal,6.0,2024-08-01,1,49,103,4.79
+SKU,3,Panel global,Red neuronal,6.0,2024-09-01,2,49,103,11.51
+SKU,3,Panel global,Red neuronal,6.0,2024-10-01,3,49,103,13.63
+SKU,3,Panel global,Red neuronal,6.0,2024-11-01,4,49,103,16.57
+SKU,3,Panel global,Red neuronal,6.0,2024-12-01,5,49,103,13.49
+SKU,3,Panel global,Red neuronal,6.0,2025-01-01,6,49,103,12.11
+SKU,3,Panel global,Red neuronal,7.0,2024-08-01,1,49,103,4.63
+SKU,3,Panel global,Red neuronal,7.0,2024-09-01,2,49,103,10.66
+SKU,3,Panel global,Red neuronal,7.0,2024-10-01,3,49,103,14.86
+SKU,3,Panel global,Red neuronal,7.0,2024-11-01,4,49,103,17.18
+SKU,3,Panel global,Red neuronal,7.0,2024-12-01,5,49,103,11.02
+SKU,3,Panel global,Red neuronal,7.0,2025-01-01,6,49,103,7.6
+SKU,3,Panel global,Red neuronal,8.0,2024-08-01,1,49,103,8.98
+SKU,3,Panel global,Red neuronal,8.0,2024-09-01,2,49,103,14.98
+SKU,3,Panel global,Red neuronal,8.0,2024-10-01,3,49,103,13.3
+SKU,3,Panel global,Red neuronal,8.0,2024-11-01,4,49,103,13.33
+SKU,3,Panel global,Red neuronal,8.0,2024-12-01,5,49,103,8.26
+SKU,3,Panel global,Red neuronal,8.0,2025-01-01,6,49,103,7.01
+SKU,3,Panel global,Red neuronal,9.0,2024-08-01,1,49,103,10.44
+SKU,3,Panel global,Red neuronal,9.0,2024-09-01,2,49,103,15.79
+SKU,3,Panel global,Red neuronal,9.0,2024-10-01,3,49,103,12.54
+SKU,3,Panel global,Red neuronal,9.0,2024-11-01,4,49,103,15.07
+SKU,3,Panel global,Red neuronal,9.0,2024-12-01,5,49,103,11.02
+SKU,3,Panel global,Red neuronal,9.0,2025-01-01,6,49,103,6.55
+SKU,4,Agregado,SARIMA,,2025-02-01,1,49,103,-2.85
+SKU,4,Agregado,SARIMA,,2025-03-01,2,49,103,-22.59
+SKU,4,Agregado,SARIMA,,2025-04-01,3,49,103,-15.86
+SKU,4,Agregado,SARIMA,,2025-05-01,4,49,103,-3.79
+SKU,4,Agregado,SARIMA,,2025-06-01,5,49,103,2.61
+SKU,4,Agregado,SARIMA,,2025-07-01,6,49,103,9.49
+SKU,4,Bottom-up,SARIMA,,2025-02-01,1,49,103,-4.92
+SKU,4,Bottom-up,SARIMA,,2025-03-01,2,49,103,-23.54
+SKU,4,Bottom-up,SARIMA,,2025-04-01,3,49,103,-17.96
+SKU,4,Bottom-up,SARIMA,,2025-05-01,4,49,103,-8.14
+SKU,4,Bottom-up,SARIMA,,2025-06-01,5,49,103,-2.82
+SKU,4,Bottom-up,SARIMA,,2025-07-01,6,49,103,3.31
+SKU,4,Agregado,Prophet,,2025-02-01,1,49,103,23.74
+SKU,4,Agregado,Prophet,,2025-03-01,2,49,103,-13.48
+SKU,4,Agregado,Prophet,,2025-04-01,3,49,103,-6.54
+SKU,4,Agregado,Prophet,,2025-05-01,4,49,103,-2.81
+SKU,4,Agregado,Prophet,,2025-06-01,5,49,103,3.88
+SKU,4,Agregado,Prophet,,2025-07-01,6,49,103,17.69
+SKU,4,Bottom-up,Prophet,,2025-02-01,1,49,103,52.6
+SKU,4,Bottom-up,Prophet,,2025-03-01,2,49,103,-1.08
+SKU,4,Bottom-up,Prophet,,2025-04-01,3,49,103,7.3
+SKU,4,Bottom-up,Prophet,,2025-05-01,4,49,103,14.51
+SKU,4,Bottom-up,Prophet,,2025-06-01,5,49,103,23.02
+SKU,4,Bottom-up,Prophet,,2025-07-01,6,49,103,38.9
+SKU,4,Agregado,Holt-Winters,,2025-02-01,1,49,103,-1.37
+SKU,4,Agregado,Holt-Winters,,2025-03-01,2,49,103,-25.71
+SKU,4,Agregado,Holt-Winters,,2025-04-01,3,49,103,-21.11
+SKU,4,Agregado,Holt-Winters,,2025-05-01,4,49,103,-23.0
+SKU,4,Agregado,Holt-Winters,,2025-06-01,5,49,103,-21.67
+SKU,4,Agregado,Holt-Winters,,2025-07-01,6,49,103,-22.05
+SKU,4,Bottom-up,Holt-Winters,,2025-02-01,1,49,103,2.33
+SKU,4,Bottom-up,Holt-Winters,,2025-03-01,2,49,103,-19.31
+SKU,4,Bottom-up,Holt-Winters,,2025-04-01,3,49,103,-12.04
+SKU,4,Bottom-up,Holt-Winters,,2025-05-01,4,49,103,-8.57
+SKU,4,Bottom-up,Holt-Winters,,2025-06-01,5,49,103,-6.12
+SKU,4,Bottom-up,Holt-Winters,,2025-07-01,6,49,103,3.3
+SKU,4,Agregado,XGBoost,,2025-02-01,1,49,103,20.36
+SKU,4,Agregado,XGBoost,,2025-03-01,2,49,103,-15.05
+SKU,4,Agregado,XGBoost,,2025-04-01,3,49,103,-8.64
+SKU,4,Agregado,XGBoost,,2025-05-01,4,49,103,-4.73
+SKU,4,Agregado,XGBoost,,2025-06-01,5,49,103,-0.27
+SKU,4,Agregado,XGBoost,,2025-07-01,6,49,103,7.81
+SKU,4,Bottom-up,XGBoost,,2025-02-01,1,49,103,6.24
+SKU,4,Bottom-up,XGBoost,,2025-03-01,2,49,103,-23.21
+SKU,4,Bottom-up,XGBoost,,2025-04-01,3,49,103,-14.67
+SKU,4,Bottom-up,XGBoost,,2025-05-01,4,49,103,-2.73
+SKU,4,Bottom-up,XGBoost,,2025-06-01,5,49,103,0.96
+SKU,4,Bottom-up,XGBoost,,2025-07-01,6,49,103,6.78
+SKU,4,Panel global,XGBoost,,2025-02-01,1,49,103,-0.25
+SKU,4,Panel global,XGBoost,,2025-03-01,2,49,103,-22.7
+SKU,4,Panel global,XGBoost,,2025-04-01,3,49,103,-15.07
+SKU,4,Panel global,XGBoost,,2025-05-01,4,49,103,-5.62
+SKU,4,Panel global,XGBoost,,2025-06-01,5,49,103,-1.01
+SKU,4,Panel global,XGBoost,,2025-07-01,6,49,103,6.73
+SKU,4,Agregado,Random Forest,,2025-02-01,1,49,103,20.62
+SKU,4,Agregado,Random Forest,,2025-03-01,2,49,103,-17.1
+SKU,4,Agregado,Random Forest,,2025-04-01,3,49,103,-7.57
+SKU,4,Agregado,Random Forest,,2025-05-01,4,49,103,0.49
+SKU,4,Agregado,Random Forest,,2025-06-01,5,49,103,6.99
+SKU,4,Agregado,Random Forest,,2025-07-01,6,49,103,13.42
+SKU,4,Bottom-up,Random Forest,,2025-02-01,1,49,103,11.15
+SKU,4,Bottom-up,Random Forest,,2025-03-01,2,49,103,-20.16
+SKU,4,Bottom-up,Random Forest,,2025-04-01,3,49,103,-10.87
+SKU,4,Bottom-up,Random Forest,,2025-05-01,4,49,103,-1.44
+SKU,4,Bottom-up,Random Forest,,2025-06-01,5,49,103,1.87
+SKU,4,Bottom-up,Random Forest,,2025-07-01,6,49,103,6.15
+SKU,4,Panel global,Random Forest,,2025-02-01,1,49,103,5.54
+SKU,4,Panel global,Random Forest,,2025-03-01,2,49,103,-20.25
+SKU,4,Panel global,Random Forest,,2025-04-01,3,49,103,-11.31
+SKU,4,Panel global,Random Forest,,2025-05-01,4,49,103,-1.02
+SKU,4,Panel global,Random Forest,,2025-06-01,5,49,103,1.94
+SKU,4,Panel global,Random Forest,,2025-07-01,6,49,103,8.57
+SKU,4,Agregado,Red neuronal,0.0,2025-02-01,1,49,103,-7.99
+SKU,4,Agregado,Red neuronal,0.0,2025-03-01,2,49,103,-22.01
+SKU,4,Agregado,Red neuronal,0.0,2025-04-01,3,49,103,-5.86
+SKU,4,Agregado,Red neuronal,0.0,2025-05-01,4,49,103,3.33
+SKU,4,Agregado,Red neuronal,0.0,2025-06-01,5,49,103,3.61
+SKU,4,Agregado,Red neuronal,0.0,2025-07-01,6,49,103,4.26
+SKU,4,Agregado,Red neuronal,1.0,2025-02-01,1,49,103,-24.22
+SKU,4,Agregado,Red neuronal,1.0,2025-03-01,2,49,103,-19.74
+SKU,4,Agregado,Red neuronal,1.0,2025-04-01,3,49,103,0.47
+SKU,4,Agregado,Red neuronal,1.0,2025-05-01,4,49,103,-21.49
+SKU,4,Agregado,Red neuronal,1.0,2025-06-01,5,49,103,9.93
+SKU,4,Agregado,Red neuronal,1.0,2025-07-01,6,49,103,13.72
+SKU,4,Agregado,Red neuronal,2.0,2025-02-01,1,49,103,10.16
+SKU,4,Agregado,Red neuronal,2.0,2025-03-01,2,49,103,-23.39
+SKU,4,Agregado,Red neuronal,2.0,2025-04-01,3,49,103,-2.06
+SKU,4,Agregado,Red neuronal,2.0,2025-05-01,4,49,103,-5.04
+SKU,4,Agregado,Red neuronal,2.0,2025-06-01,5,49,103,5.6
+SKU,4,Agregado,Red neuronal,2.0,2025-07-01,6,49,103,-6.37
+SKU,4,Agregado,Red neuronal,3.0,2025-02-01,1,49,103,-4.46
+SKU,4,Agregado,Red neuronal,3.0,2025-03-01,2,49,103,-27.49
+SKU,4,Agregado,Red neuronal,3.0,2025-04-01,3,49,103,-22.11
+SKU,4,Agregado,Red neuronal,3.0,2025-05-01,4,49,103,3.88
+SKU,4,Agregado,Red neuronal,3.0,2025-06-01,5,49,103,12.03
+SKU,4,Agregado,Red neuronal,3.0,2025-07-01,6,49,103,9.42
+SKU,4,Agregado,Red neuronal,4.0,2025-02-01,1,49,103,57.03
+SKU,4,Agregado,Red neuronal,4.0,2025-03-01,2,49,103,25.56
+SKU,4,Agregado,Red neuronal,4.0,2025-04-01,3,49,103,52.29
+SKU,4,Agregado,Red neuronal,4.0,2025-05-01,4,49,103,45.87
+SKU,4,Agregado,Red neuronal,4.0,2025-06-01,5,49,103,-20.18
+SKU,4,Agregado,Red neuronal,4.0,2025-07-01,6,49,103,-25.71
+SKU,4,Agregado,Red neuronal,5.0,2025-02-01,1,49,103,-2.49
+SKU,4,Agregado,Red neuronal,5.0,2025-03-01,2,49,103,-26.01
+SKU,4,Agregado,Red neuronal,5.0,2025-04-01,3,49,103,-6.35
+SKU,4,Agregado,Red neuronal,5.0,2025-05-01,4,49,103,2.63
+SKU,4,Agregado,Red neuronal,5.0,2025-06-01,5,49,103,0.01
+SKU,4,Agregado,Red neuronal,5.0,2025-07-01,6,49,103,2.19
+SKU,4,Agregado,Red neuronal,6.0,2025-02-01,1,49,103,-0.23
+SKU,4,Agregado,Red neuronal,6.0,2025-03-01,2,49,103,-11.49
+SKU,4,Agregado,Red neuronal,6.0,2025-04-01,3,49,103,-17.3
+SKU,4,Agregado,Red neuronal,6.0,2025-05-01,4,49,103,6.31
+SKU,4,Agregado,Red neuronal,6.0,2025-06-01,5,49,103,-4.77
+SKU,4,Agregado,Red neuronal,6.0,2025-07-01,6,49,103,11.26
+SKU,4,Agregado,Red neuronal,7.0,2025-02-01,1,49,103,-5.96
+SKU,4,Agregado,Red neuronal,7.0,2025-03-01,2,49,103,-15.36
+SKU,4,Agregado,Red neuronal,7.0,2025-04-01,3,49,103,-8.79
+SKU,4,Agregado,Red neuronal,7.0,2025-05-01,4,49,103,-7.87
+SKU,4,Agregado,Red neuronal,7.0,2025-06-01,5,49,103,1.27
+SKU,4,Agregado,Red neuronal,7.0,2025-07-01,6,49,103,28.64
+SKU,4,Agregado,Red neuronal,8.0,2025-02-01,1,49,103,-9.93
+SKU,4,Agregado,Red neuronal,8.0,2025-03-01,2,49,103,-21.94
+SKU,4,Agregado,Red neuronal,8.0,2025-04-01,3,49,103,-26.4
+SKU,4,Agregado,Red neuronal,8.0,2025-05-01,4,49,103,21.76
+SKU,4,Agregado,Red neuronal,8.0,2025-06-01,5,49,103,-17.99
+SKU,4,Agregado,Red neuronal,8.0,2025-07-01,6,49,103,9.39
+SKU,4,Agregado,Red neuronal,9.0,2025-02-01,1,49,103,-4.69
+SKU,4,Agregado,Red neuronal,9.0,2025-03-01,2,49,103,-47.07
+SKU,4,Agregado,Red neuronal,9.0,2025-04-01,3,49,103,-41.46
+SKU,4,Agregado,Red neuronal,9.0,2025-05-01,4,49,103,-4.49
+SKU,4,Agregado,Red neuronal,9.0,2025-06-01,5,49,103,28.04
+SKU,4,Agregado,Red neuronal,9.0,2025-07-01,6,49,103,27.85
+SKU,4,Bottom-up,Red neuronal,0.0,2025-02-01,1,49,103,-12.17
+SKU,4,Bottom-up,Red neuronal,0.0,2025-03-01,2,49,103,-26.51
+SKU,4,Bottom-up,Red neuronal,0.0,2025-04-01,3,49,103,-16.95
+SKU,4,Bottom-up,Red neuronal,0.0,2025-05-01,4,49,103,-6.91
+SKU,4,Bottom-up,Red neuronal,0.0,2025-06-01,5,49,103,-0.27
+SKU,4,Bottom-up,Red neuronal,0.0,2025-07-01,6,49,103,6.64
+SKU,4,Bottom-up,Red neuronal,1.0,2025-02-01,1,49,103,2.17
+SKU,4,Bottom-up,Red neuronal,1.0,2025-03-01,2,49,103,-15.4
+SKU,4,Bottom-up,Red neuronal,1.0,2025-04-01,3,49,103,-0.52
+SKU,4,Bottom-up,Red neuronal,1.0,2025-05-01,4,49,103,-15.28
+SKU,4,Bottom-up,Red neuronal,1.0,2025-06-01,5,49,103,-4.38
+SKU,4,Bottom-up,Red neuronal,1.0,2025-07-01,6,49,103,3.01
+SKU,4,Bottom-up,Red neuronal,2.0,2025-02-01,1,49,103,-2.34
+SKU,4,Bottom-up,Red neuronal,2.0,2025-03-01,2,49,103,-19.97
+SKU,4,Bottom-up,Red neuronal,2.0,2025-04-01,3,49,103,-8.89
+SKU,4,Bottom-up,Red neuronal,2.0,2025-05-01,4,49,103,-7.16
+SKU,4,Bottom-up,Red neuronal,2.0,2025-06-01,5,49,103,-2.97
+SKU,4,Bottom-up,Red neuronal,2.0,2025-07-01,6,49,103,-9.26
+SKU,4,Bottom-up,Red neuronal,3.0,2025-02-01,1,49,103,-0.67
+SKU,4,Bottom-up,Red neuronal,3.0,2025-03-01,2,49,103,-29.34
+SKU,4,Bottom-up,Red neuronal,3.0,2025-04-01,3,49,103,-22.5
+SKU,4,Bottom-up,Red neuronal,3.0,2025-05-01,4,49,103,4.44
+SKU,4,Bottom-up,Red neuronal,3.0,2025-06-01,5,49,103,6.44
+SKU,4,Bottom-up,Red neuronal,3.0,2025-07-01,6,49,103,9.12
+SKU,4,Bottom-up,Red neuronal,4.0,2025-02-01,1,49,103,24.68
+SKU,4,Bottom-up,Red neuronal,4.0,2025-03-01,2,49,103,-8.69
+SKU,4,Bottom-up,Red neuronal,4.0,2025-04-01,3,49,103,12.11
+SKU,4,Bottom-up,Red neuronal,4.0,2025-05-01,4,49,103,25.12
+SKU,4,Bottom-up,Red neuronal,4.0,2025-06-01,5,49,103,13.18
+SKU,4,Bottom-up,Red neuronal,4.0,2025-07-01,6,49,103,23.02
+SKU,4,Bottom-up,Red neuronal,5.0,2025-02-01,1,49,103,-5.22
+SKU,4,Bottom-up,Red neuronal,5.0,2025-03-01,2,49,103,-29.33
+SKU,4,Bottom-up,Red neuronal,5.0,2025-04-01,3,49,103,-15.91
+SKU,4,Bottom-up,Red neuronal,5.0,2025-05-01,4,49,103,-5.07
+SKU,4,Bottom-up,Red neuronal,5.0,2025-06-01,5,49,103,-4.98
+SKU,4,Bottom-up,Red neuronal,5.0,2025-07-01,6,49,103,2.47
+SKU,4,Bottom-up,Red neuronal,6.0,2025-02-01,1,49,103,3.14
+SKU,4,Bottom-up,Red neuronal,6.0,2025-03-01,2,49,103,-12.78
+SKU,4,Bottom-up,Red neuronal,6.0,2025-04-01,3,49,103,-17.18
+SKU,4,Bottom-up,Red neuronal,6.0,2025-05-01,4,49,103,0.75
+SKU,4,Bottom-up,Red neuronal,6.0,2025-06-01,5,49,103,-11.13
+SKU,4,Bottom-up,Red neuronal,6.0,2025-07-01,6,49,103,4.87
+SKU,4,Bottom-up,Red neuronal,7.0,2025-02-01,1,49,103,-2.1
+SKU,4,Bottom-up,Red neuronal,7.0,2025-03-01,2,49,103,-21.15
+SKU,4,Bottom-up,Red neuronal,7.0,2025-04-01,3,49,103,-11.93
+SKU,4,Bottom-up,Red neuronal,7.0,2025-05-01,4,49,103,-11.15
+SKU,4,Bottom-up,Red neuronal,7.0,2025-06-01,5,49,103,1.44
+SKU,4,Bottom-up,Red neuronal,7.0,2025-07-01,6,49,103,20.9
+SKU,4,Bottom-up,Red neuronal,8.0,2025-02-01,1,49,103,5.6
+SKU,4,Bottom-up,Red neuronal,8.0,2025-03-01,2,49,103,-17.94
+SKU,4,Bottom-up,Red neuronal,8.0,2025-04-01,3,49,103,-14.55
+SKU,4,Bottom-up,Red neuronal,8.0,2025-05-01,4,49,103,4.74
+SKU,4,Bottom-up,Red neuronal,8.0,2025-06-01,5,49,103,-3.15
+SKU,4,Bottom-up,Red neuronal,8.0,2025-07-01,6,49,103,5.35
+SKU,4,Bottom-up,Red neuronal,9.0,2025-02-01,1,49,103,-4.81
+SKU,4,Bottom-up,Red neuronal,9.0,2025-03-01,2,49,103,-30.94
+SKU,4,Bottom-up,Red neuronal,9.0,2025-04-01,3,49,103,-20.58
+SKU,4,Bottom-up,Red neuronal,9.0,2025-05-01,4,49,103,0.74
+SKU,4,Bottom-up,Red neuronal,9.0,2025-06-01,5,49,103,6.95
+SKU,4,Bottom-up,Red neuronal,9.0,2025-07-01,6,49,103,12.29
+SKU,4,Panel global,Red neuronal,0.0,2025-02-01,1,49,103,-4.61
+SKU,4,Panel global,Red neuronal,0.0,2025-03-01,2,49,103,-19.12
+SKU,4,Panel global,Red neuronal,0.0,2025-04-01,3,49,103,-15.49
+SKU,4,Panel global,Red neuronal,0.0,2025-05-01,4,49,103,-2.74
+SKU,4,Panel global,Red neuronal,0.0,2025-06-01,5,49,103,1.71
+SKU,4,Panel global,Red neuronal,0.0,2025-07-01,6,49,103,6.14
+SKU,4,Panel global,Red neuronal,1.0,2025-02-01,1,49,103,-5.57
+SKU,4,Panel global,Red neuronal,1.0,2025-03-01,2,49,103,-18.19
+SKU,4,Panel global,Red neuronal,1.0,2025-04-01,3,49,103,-10.97
+SKU,4,Panel global,Red neuronal,1.0,2025-05-01,4,49,103,-3.0
+SKU,4,Panel global,Red neuronal,1.0,2025-06-01,5,49,103,-4.23
+SKU,4,Panel global,Red neuronal,1.0,2025-07-01,6,49,103,-3.69
+SKU,4,Panel global,Red neuronal,2.0,2025-02-01,1,49,103,-4.71
+SKU,4,Panel global,Red neuronal,2.0,2025-03-01,2,49,103,-17.58
+SKU,4,Panel global,Red neuronal,2.0,2025-04-01,3,49,103,-11.92
+SKU,4,Panel global,Red neuronal,2.0,2025-05-01,4,49,103,6.28
+SKU,4,Panel global,Red neuronal,2.0,2025-06-01,5,49,103,8.52
+SKU,4,Panel global,Red neuronal,2.0,2025-07-01,6,49,103,12.41
+SKU,4,Panel global,Red neuronal,3.0,2025-02-01,1,49,103,-2.39
+SKU,4,Panel global,Red neuronal,3.0,2025-03-01,2,49,103,-17.58
+SKU,4,Panel global,Red neuronal,3.0,2025-04-01,3,49,103,-13.42
+SKU,4,Panel global,Red neuronal,3.0,2025-05-01,4,49,103,3.91
+SKU,4,Panel global,Red neuronal,3.0,2025-06-01,5,49,103,6.06
+SKU,4,Panel global,Red neuronal,3.0,2025-07-01,6,49,103,6.04
+SKU,4,Panel global,Red neuronal,4.0,2025-02-01,1,49,103,-3.08
+SKU,4,Panel global,Red neuronal,4.0,2025-03-01,2,49,103,-20.53
+SKU,4,Panel global,Red neuronal,4.0,2025-04-01,3,49,103,-12.61
+SKU,4,Panel global,Red neuronal,4.0,2025-05-01,4,49,103,-0.1
+SKU,4,Panel global,Red neuronal,4.0,2025-06-01,5,49,103,4.69
+SKU,4,Panel global,Red neuronal,4.0,2025-07-01,6,49,103,11.42
+SKU,4,Panel global,Red neuronal,5.0,2025-02-01,1,49,103,-4.09
+SKU,4,Panel global,Red neuronal,5.0,2025-03-01,2,49,103,-19.18
+SKU,4,Panel global,Red neuronal,5.0,2025-04-01,3,49,103,-9.71
+SKU,4,Panel global,Red neuronal,5.0,2025-05-01,4,49,103,4.44
+SKU,4,Panel global,Red neuronal,5.0,2025-06-01,5,49,103,7.23
+SKU,4,Panel global,Red neuronal,5.0,2025-07-01,6,49,103,13.98
+SKU,4,Panel global,Red neuronal,6.0,2025-02-01,1,49,103,-3.84
+SKU,4,Panel global,Red neuronal,6.0,2025-03-01,2,49,103,-17.82
+SKU,4,Panel global,Red neuronal,6.0,2025-04-01,3,49,103,-8.5
+SKU,4,Panel global,Red neuronal,6.0,2025-05-01,4,49,103,6.53
+SKU,4,Panel global,Red neuronal,6.0,2025-06-01,5,49,103,10.46
+SKU,4,Panel global,Red neuronal,6.0,2025-07-01,6,49,103,14.78
+SKU,4,Panel global,Red neuronal,7.0,2025-02-01,1,49,103,-5.11
+SKU,4,Panel global,Red neuronal,7.0,2025-03-01,2,49,103,-18.26
+SKU,4,Panel global,Red neuronal,7.0,2025-04-01,3,49,103,-12.73
+SKU,4,Panel global,Red neuronal,7.0,2025-05-01,4,49,103,0.62
+SKU,4,Panel global,Red neuronal,7.0,2025-06-01,5,49,103,2.06
+SKU,4,Panel global,Red neuronal,7.0,2025-07-01,6,49,103,3.09
+SKU,4,Panel global,Red neuronal,8.0,2025-02-01,1,49,103,-6.98
+SKU,4,Panel global,Red neuronal,8.0,2025-03-01,2,49,103,-20.02
+SKU,4,Panel global,Red neuronal,8.0,2025-04-01,3,49,103,-10.28
+SKU,4,Panel global,Red neuronal,8.0,2025-05-01,4,49,103,3.81
+SKU,4,Panel global,Red neuronal,8.0,2025-06-01,5,49,103,9.61
+SKU,4,Panel global,Red neuronal,8.0,2025-07-01,6,49,103,12.11
+SKU,4,Panel global,Red neuronal,9.0,2025-02-01,1,49,103,-4.28
+SKU,4,Panel global,Red neuronal,9.0,2025-03-01,2,49,103,-19.61
+SKU,4,Panel global,Red neuronal,9.0,2025-04-01,3,49,103,-12.06
+SKU,4,Panel global,Red neuronal,9.0,2025-05-01,4,49,103,1.38
+SKU,4,Panel global,Red neuronal,9.0,2025-06-01,5,49,103,3.0
+SKU,4,Panel global,Red neuronal,9.0,2025-07-01,6,49,103,7.2
+SKU,5,Agregado,SARIMA,,2025-08-01,1,49,103,-3.34
+SKU,5,Agregado,SARIMA,,2025-09-01,2,49,103,-9.59
+SKU,5,Agregado,SARIMA,,2025-10-01,3,49,103,-5.85
+SKU,5,Agregado,SARIMA,,2025-11-01,4,49,103,-0.31
+SKU,5,Agregado,SARIMA,,2025-12-01,5,49,103,0.82
+SKU,5,Agregado,SARIMA,,2026-01-01,6,49,103,7.73
+SKU,5,Bottom-up,SARIMA,,2025-08-01,1,49,103,-1.55
+SKU,5,Bottom-up,SARIMA,,2025-09-01,2,49,103,-8.49
+SKU,5,Bottom-up,SARIMA,,2025-10-01,3,49,103,-5.79
+SKU,5,Bottom-up,SARIMA,,2025-11-01,4,49,103,-0.14
+SKU,5,Bottom-up,SARIMA,,2025-12-01,5,49,103,1.0
+SKU,5,Bottom-up,SARIMA,,2026-01-01,6,49,103,7.05
+SKU,5,Agregado,Prophet,,2025-08-01,1,49,103,11.03
+SKU,5,Agregado,Prophet,,2025-09-01,2,49,103,1.24
+SKU,5,Agregado,Prophet,,2025-10-01,3,49,103,4.43
+SKU,5,Agregado,Prophet,,2025-11-01,4,49,103,6.71
+SKU,5,Agregado,Prophet,,2025-12-01,5,49,103,6.4
+SKU,5,Agregado,Prophet,,2026-01-01,6,49,103,18.83
+SKU,5,Bottom-up,Prophet,,2025-08-01,1,49,103,26.84
+SKU,5,Bottom-up,Prophet,,2025-09-01,2,49,103,15.67
+SKU,5,Bottom-up,Prophet,,2025-10-01,3,49,103,19.6
+SKU,5,Bottom-up,Prophet,,2025-11-01,4,49,103,22.47
+SKU,5,Bottom-up,Prophet,,2025-12-01,5,49,103,23.08
+SKU,5,Bottom-up,Prophet,,2026-01-01,6,49,103,32.97
+SKU,5,Agregado,Holt-Winters,,2025-08-01,1,49,103,12.73
+SKU,5,Agregado,Holt-Winters,,2025-09-01,2,49,103,10.86
+SKU,5,Agregado,Holt-Winters,,2025-10-01,3,49,103,15.28
+SKU,5,Agregado,Holt-Winters,,2025-11-01,4,49,103,8.21
+SKU,5,Agregado,Holt-Winters,,2025-12-01,5,49,103,-0.44
+SKU,5,Agregado,Holt-Winters,,2026-01-01,6,49,103,14.48
+SKU,5,Bottom-up,Holt-Winters,,2025-08-01,1,49,103,8.76
+SKU,5,Bottom-up,Holt-Winters,,2025-09-01,2,49,103,3.59
+SKU,5,Bottom-up,Holt-Winters,,2025-10-01,3,49,103,7.34
+SKU,5,Bottom-up,Holt-Winters,,2025-11-01,4,49,103,4.68
+SKU,5,Bottom-up,Holt-Winters,,2025-12-01,5,49,103,1.59
+SKU,5,Bottom-up,Holt-Winters,,2026-01-01,6,49,103,12.9
+SKU,5,Agregado,XGBoost,,2025-08-01,1,49,103,-1.28
+SKU,5,Agregado,XGBoost,,2025-09-01,2,49,103,3.8
+SKU,5,Agregado,XGBoost,,2025-10-01,3,49,103,-2.72
+SKU,5,Agregado,XGBoost,,2025-11-01,4,49,103,1.71
+SKU,5,Agregado,XGBoost,,2025-12-01,5,49,103,-0.14
+SKU,5,Agregado,XGBoost,,2026-01-01,6,49,103,8.16
+SKU,5,Bottom-up,XGBoost,,2025-08-01,1,49,103,-2.06
+SKU,5,Bottom-up,XGBoost,,2025-09-01,2,49,103,-0.82
+SKU,5,Bottom-up,XGBoost,,2025-10-01,3,49,103,1.01
+SKU,5,Bottom-up,XGBoost,,2025-11-01,4,49,103,4.79
+SKU,5,Bottom-up,XGBoost,,2025-12-01,5,49,103,-2.55
+SKU,5,Bottom-up,XGBoost,,2026-01-01,6,49,103,-0.05
+SKU,5,Panel global,XGBoost,,2025-08-01,1,49,103,-2.99
+SKU,5,Panel global,XGBoost,,2025-09-01,2,49,103,-4.89
+SKU,5,Panel global,XGBoost,,2025-10-01,3,49,103,-0.77
+SKU,5,Panel global,XGBoost,,2025-11-01,4,49,103,5.7
+SKU,5,Panel global,XGBoost,,2025-12-01,5,49,103,1.11
+SKU,5,Panel global,XGBoost,,2026-01-01,6,49,103,2.63
+SKU,5,Agregado,Random Forest,,2025-08-01,1,49,103,-2.24
+SKU,5,Agregado,Random Forest,,2025-09-01,2,49,103,6.85
+SKU,5,Agregado,Random Forest,,2025-10-01,3,49,103,2.07
+SKU,5,Agregado,Random Forest,,2025-11-01,4,49,103,5.45
+SKU,5,Agregado,Random Forest,,2025-12-01,5,49,103,-3.22
+SKU,5,Agregado,Random Forest,,2026-01-01,6,49,103,0.89
+SKU,5,Bottom-up,Random Forest,,2025-08-01,1,49,103,-1.66
+SKU,5,Bottom-up,Random Forest,,2025-09-01,2,49,103,1.64
+SKU,5,Bottom-up,Random Forest,,2025-10-01,3,49,103,0.57
+SKU,5,Bottom-up,Random Forest,,2025-11-01,4,49,103,3.82
+SKU,5,Bottom-up,Random Forest,,2025-12-01,5,49,103,-4.22
+SKU,5,Bottom-up,Random Forest,,2026-01-01,6,49,103,-2.97
+SKU,5,Panel global,Random Forest,,2025-08-01,1,49,103,-1.26
+SKU,5,Panel global,Random Forest,,2025-09-01,2,49,103,2.64
+SKU,5,Panel global,Random Forest,,2025-10-01,3,49,103,3.23
+SKU,5,Panel global,Random Forest,,2025-11-01,4,49,103,7.65
+SKU,5,Panel global,Random Forest,,2025-12-01,5,49,103,0.49
+SKU,5,Panel global,Random Forest,,2026-01-01,6,49,103,1.98
+SKU,5,Agregado,Red neuronal,0.0,2025-08-01,1,49,103,-51.5
+SKU,5,Agregado,Red neuronal,0.0,2025-09-01,2,49,103,-51.15
+SKU,5,Agregado,Red neuronal,0.0,2025-10-01,3,49,103,-25.64
+SKU,5,Agregado,Red neuronal,0.0,2025-11-01,4,49,103,0.44
+SKU,5,Agregado,Red neuronal,0.0,2025-12-01,5,49,103,-2.46
+SKU,5,Agregado,Red neuronal,0.0,2026-01-01,6,49,103,-33.15
+SKU,5,Agregado,Red neuronal,1.0,2025-08-01,1,49,103,-11.24
+SKU,5,Agregado,Red neuronal,1.0,2025-09-01,2,49,103,-1.61
+SKU,5,Agregado,Red neuronal,1.0,2025-10-01,3,49,103,3.77
+SKU,5,Agregado,Red neuronal,1.0,2025-11-01,4,49,103,5.77
+SKU,5,Agregado,Red neuronal,1.0,2025-12-01,5,49,103,-4.5
+SKU,5,Agregado,Red neuronal,1.0,2026-01-01,6,49,103,2.14
+SKU,5,Agregado,Red neuronal,2.0,2025-08-01,1,49,103,-16.49
+SKU,5,Agregado,Red neuronal,2.0,2025-09-01,2,49,103,2.73
+SKU,5,Agregado,Red neuronal,2.0,2025-10-01,3,49,103,-8.66
+SKU,5,Agregado,Red neuronal,2.0,2025-11-01,4,49,103,6.65
+SKU,5,Agregado,Red neuronal,2.0,2025-12-01,5,49,103,-1.27
+SKU,5,Agregado,Red neuronal,2.0,2026-01-01,6,49,103,-11.02
+SKU,5,Agregado,Red neuronal,3.0,2025-08-01,1,49,103,-2.16
+SKU,5,Agregado,Red neuronal,3.0,2025-09-01,2,49,103,-6.45
+SKU,5,Agregado,Red neuronal,3.0,2025-10-01,3,49,103,-0.86
+SKU,5,Agregado,Red neuronal,3.0,2025-11-01,4,49,103,-1.55
+SKU,5,Agregado,Red neuronal,3.0,2025-12-01,5,49,103,-5.11
+SKU,5,Agregado,Red neuronal,3.0,2026-01-01,6,49,103,-3.05
+SKU,5,Agregado,Red neuronal,4.0,2025-08-01,1,49,103,-17.15
+SKU,5,Agregado,Red neuronal,4.0,2025-09-01,2,49,103,-17.56
+SKU,5,Agregado,Red neuronal,4.0,2025-10-01,3,49,103,7.55
+SKU,5,Agregado,Red neuronal,4.0,2025-11-01,4,49,103,12.61
+SKU,5,Agregado,Red neuronal,4.0,2025-12-01,5,49,103,-10.6
+SKU,5,Agregado,Red neuronal,4.0,2026-01-01,6,49,103,28.17
+SKU,5,Agregado,Red neuronal,5.0,2025-08-01,1,49,103,2.55
+SKU,5,Agregado,Red neuronal,5.0,2025-09-01,2,49,103,-3.14
+SKU,5,Agregado,Red neuronal,5.0,2025-10-01,3,49,103,-1.2
+SKU,5,Agregado,Red neuronal,5.0,2025-11-01,4,49,103,1.32
+SKU,5,Agregado,Red neuronal,5.0,2025-12-01,5,49,103,-13.2
+SKU,5,Agregado,Red neuronal,5.0,2026-01-01,6,49,103,3.35
+SKU,5,Agregado,Red neuronal,6.0,2025-08-01,1,49,103,-2.55
+SKU,5,Agregado,Red neuronal,6.0,2025-09-01,2,49,103,-1.54
+SKU,5,Agregado,Red neuronal,6.0,2025-10-01,3,49,103,-0.08
+SKU,5,Agregado,Red neuronal,6.0,2025-11-01,4,49,103,9.8
+SKU,5,Agregado,Red neuronal,6.0,2025-12-01,5,49,103,5.4
+SKU,5,Agregado,Red neuronal,6.0,2026-01-01,6,49,103,5.96
+SKU,5,Agregado,Red neuronal,7.0,2025-08-01,1,49,103,-10.9
+SKU,5,Agregado,Red neuronal,7.0,2025-09-01,2,49,103,3.52
+SKU,5,Agregado,Red neuronal,7.0,2025-10-01,3,49,103,18.22
+SKU,5,Agregado,Red neuronal,7.0,2025-11-01,4,49,103,22.04
+SKU,5,Agregado,Red neuronal,7.0,2025-12-01,5,49,103,-0.03
+SKU,5,Agregado,Red neuronal,7.0,2026-01-01,6,49,103,1.61
+SKU,5,Agregado,Red neuronal,8.0,2025-08-01,1,49,103,-8.78
+SKU,5,Agregado,Red neuronal,8.0,2025-09-01,2,49,103,-4.55
+SKU,5,Agregado,Red neuronal,8.0,2025-10-01,3,49,103,-10.71
+SKU,5,Agregado,Red neuronal,8.0,2025-11-01,4,49,103,3.85
+SKU,5,Agregado,Red neuronal,8.0,2025-12-01,5,49,103,-12.76
+SKU,5,Agregado,Red neuronal,8.0,2026-01-01,6,49,103,11.06
+SKU,5,Agregado,Red neuronal,9.0,2025-08-01,1,49,103,-11.49
+SKU,5,Agregado,Red neuronal,9.0,2025-09-01,2,49,103,-19.07
+SKU,5,Agregado,Red neuronal,9.0,2025-10-01,3,49,103,-8.05
+SKU,5,Agregado,Red neuronal,9.0,2025-11-01,4,49,103,-14.94
+SKU,5,Agregado,Red neuronal,9.0,2025-12-01,5,49,103,3.08
+SKU,5,Agregado,Red neuronal,9.0,2026-01-01,6,49,103,13.25
+SKU,5,Bottom-up,Red neuronal,0.0,2025-08-01,1,49,103,-26.18
+SKU,5,Bottom-up,Red neuronal,0.0,2025-09-01,2,49,103,-11.08
+SKU,5,Bottom-up,Red neuronal,0.0,2025-10-01,3,49,103,0.03
+SKU,5,Bottom-up,Red neuronal,0.0,2025-11-01,4,49,103,5.62
+SKU,5,Bottom-up,Red neuronal,0.0,2025-12-01,5,49,103,12.41
+SKU,5,Bottom-up,Red neuronal,0.0,2026-01-01,6,49,103,18.22
+SKU,5,Bottom-up,Red neuronal,1.0,2025-08-01,1,49,103,-8.14
+SKU,5,Bottom-up,Red neuronal,1.0,2025-09-01,2,49,103,-4.81
+SKU,5,Bottom-up,Red neuronal,1.0,2025-10-01,3,49,103,-1.15
+SKU,5,Bottom-up,Red neuronal,1.0,2025-11-01,4,49,103,-0.33
+SKU,5,Bottom-up,Red neuronal,1.0,2025-12-01,5,49,103,-2.23
+SKU,5,Bottom-up,Red neuronal,1.0,2026-01-01,6,49,103,5.28
+SKU,5,Bottom-up,Red neuronal,2.0,2025-08-01,1,49,103,-14.81
+SKU,5,Bottom-up,Red neuronal,2.0,2025-09-01,2,49,103,-5.06
+SKU,5,Bottom-up,Red neuronal,2.0,2025-10-01,3,49,103,-11.99
+SKU,5,Bottom-up,Red neuronal,2.0,2025-11-01,4,49,103,-0.82
+SKU,5,Bottom-up,Red neuronal,2.0,2025-12-01,5,49,103,-1.45
+SKU,5,Bottom-up,Red neuronal,2.0,2026-01-01,6,49,103,-6.71
+SKU,5,Bottom-up,Red neuronal,3.0,2025-08-01,1,49,103,0.91
+SKU,5,Bottom-up,Red neuronal,3.0,2025-09-01,2,49,103,-5.27
+SKU,5,Bottom-up,Red neuronal,3.0,2025-10-01,3,49,103,1.63
+SKU,5,Bottom-up,Red neuronal,3.0,2025-11-01,4,49,103,10.36
+SKU,5,Bottom-up,Red neuronal,3.0,2025-12-01,5,49,103,4.58
+SKU,5,Bottom-up,Red neuronal,3.0,2026-01-01,6,49,103,16.85
+SKU,5,Bottom-up,Red neuronal,4.0,2025-08-01,1,49,103,-5.72
+SKU,5,Bottom-up,Red neuronal,4.0,2025-09-01,2,49,103,5.71
+SKU,5,Bottom-up,Red neuronal,4.0,2025-10-01,3,49,103,9.53
+SKU,5,Bottom-up,Red neuronal,4.0,2025-11-01,4,49,103,10.33
+SKU,5,Bottom-up,Red neuronal,4.0,2025-12-01,5,49,103,-5.32
+SKU,5,Bottom-up,Red neuronal,4.0,2026-01-01,6,49,103,9.59
+SKU,5,Bottom-up,Red neuronal,5.0,2025-08-01,1,49,103,-6.22
+SKU,5,Bottom-up,Red neuronal,5.0,2025-09-01,2,49,103,-10.08
+SKU,5,Bottom-up,Red neuronal,5.0,2025-10-01,3,49,103,-4.27
+SKU,5,Bottom-up,Red neuronal,5.0,2025-11-01,4,49,103,-7.38
+SKU,5,Bottom-up,Red neuronal,5.0,2025-12-01,5,49,103,-11.73
+SKU,5,Bottom-up,Red neuronal,5.0,2026-01-01,6,49,103,-0.66
+SKU,5,Bottom-up,Red neuronal,6.0,2025-08-01,1,49,103,-6.08
+SKU,5,Bottom-up,Red neuronal,6.0,2025-09-01,2,49,103,-6.31
+SKU,5,Bottom-up,Red neuronal,6.0,2025-10-01,3,49,103,-7.95
+SKU,5,Bottom-up,Red neuronal,6.0,2025-11-01,4,49,103,0.64
+SKU,5,Bottom-up,Red neuronal,6.0,2025-12-01,5,49,103,-5.24
+SKU,5,Bottom-up,Red neuronal,6.0,2026-01-01,6,49,103,8.5
+SKU,5,Bottom-up,Red neuronal,7.0,2025-08-01,1,49,103,-23.82
+SKU,5,Bottom-up,Red neuronal,7.0,2025-09-01,2,49,103,3.44
+SKU,5,Bottom-up,Red neuronal,7.0,2025-10-01,3,49,103,10.21
+SKU,5,Bottom-up,Red neuronal,7.0,2025-11-01,4,49,103,22.09
+SKU,5,Bottom-up,Red neuronal,7.0,2025-12-01,5,49,103,8.39
+SKU,5,Bottom-up,Red neuronal,7.0,2026-01-01,6,49,103,27.2
+SKU,5,Bottom-up,Red neuronal,8.0,2025-08-01,1,49,103,1.05
+SKU,5,Bottom-up,Red neuronal,8.0,2025-09-01,2,49,103,-5.98
+SKU,5,Bottom-up,Red neuronal,8.0,2025-10-01,3,49,103,-1.74
+SKU,5,Bottom-up,Red neuronal,8.0,2025-11-01,4,49,103,7.24
+SKU,5,Bottom-up,Red neuronal,8.0,2025-12-01,5,49,103,6.5
+SKU,5,Bottom-up,Red neuronal,8.0,2026-01-01,6,49,103,13.14
+SKU,5,Bottom-up,Red neuronal,9.0,2025-08-01,1,49,103,-2.15
+SKU,5,Bottom-up,Red neuronal,9.0,2025-09-01,2,49,103,-1.99
+SKU,5,Bottom-up,Red neuronal,9.0,2025-10-01,3,49,103,-0.3
+SKU,5,Bottom-up,Red neuronal,9.0,2025-11-01,4,49,103,-7.8
+SKU,5,Bottom-up,Red neuronal,9.0,2025-12-01,5,49,103,-2.45
+SKU,5,Bottom-up,Red neuronal,9.0,2026-01-01,6,49,103,0.73
+SKU,5,Panel global,Red neuronal,0.0,2025-08-01,1,49,103,-4.65
+SKU,5,Panel global,Red neuronal,0.0,2025-09-01,2,49,103,-11.9
+SKU,5,Panel global,Red neuronal,0.0,2025-10-01,3,49,103,-9.02
+SKU,5,Panel global,Red neuronal,0.0,2025-11-01,4,49,103,-4.43
+SKU,5,Panel global,Red neuronal,0.0,2025-12-01,5,49,103,-4.94
+SKU,5,Panel global,Red neuronal,0.0,2026-01-01,6,49,103,-1.06
+SKU,5,Panel global,Red neuronal,1.0,2025-08-01,1,49,103,-4.05
+SKU,5,Panel global,Red neuronal,1.0,2025-09-01,2,49,103,-11.93
+SKU,5,Panel global,Red neuronal,1.0,2025-10-01,3,49,103,-9.69
+SKU,5,Panel global,Red neuronal,1.0,2025-11-01,4,49,103,-7.51
+SKU,5,Panel global,Red neuronal,1.0,2025-12-01,5,49,103,-12.39
+SKU,5,Panel global,Red neuronal,1.0,2026-01-01,6,49,103,-11.14
+SKU,5,Panel global,Red neuronal,2.0,2025-08-01,1,49,103,-2.02
+SKU,5,Panel global,Red neuronal,2.0,2025-09-01,2,49,103,-5.13
+SKU,5,Panel global,Red neuronal,2.0,2025-10-01,3,49,103,-3.34
+SKU,5,Panel global,Red neuronal,2.0,2025-11-01,4,49,103,0.22
+SKU,5,Panel global,Red neuronal,2.0,2025-12-01,5,49,103,3.04
+SKU,5,Panel global,Red neuronal,2.0,2026-01-01,6,49,103,3.83
+SKU,5,Panel global,Red neuronal,3.0,2025-08-01,1,49,103,-0.67
+SKU,5,Panel global,Red neuronal,3.0,2025-09-01,2,49,103,-9.85
+SKU,5,Panel global,Red neuronal,3.0,2025-10-01,3,49,103,-5.92
+SKU,5,Panel global,Red neuronal,3.0,2025-11-01,4,49,103,-1.07
+SKU,5,Panel global,Red neuronal,3.0,2025-12-01,5,49,103,-1.16
+SKU,5,Panel global,Red neuronal,3.0,2026-01-01,6,49,103,3.56
+SKU,5,Panel global,Red neuronal,4.0,2025-08-01,1,49,103,-3.59
+SKU,5,Panel global,Red neuronal,4.0,2025-09-01,2,49,103,-9.72
+SKU,5,Panel global,Red neuronal,4.0,2025-10-01,3,49,103,-6.93
+SKU,5,Panel global,Red neuronal,4.0,2025-11-01,4,49,103,-3.42
+SKU,5,Panel global,Red neuronal,4.0,2025-12-01,5,49,103,-2.88
+SKU,5,Panel global,Red neuronal,4.0,2026-01-01,6,49,103,-1.69
+SKU,5,Panel global,Red neuronal,5.0,2025-08-01,1,49,103,-1.91
+SKU,5,Panel global,Red neuronal,5.0,2025-09-01,2,49,103,-7.86
+SKU,5,Panel global,Red neuronal,5.0,2025-10-01,3,49,103,-3.78
+SKU,5,Panel global,Red neuronal,5.0,2025-11-01,4,49,103,-1.48
+SKU,5,Panel global,Red neuronal,5.0,2025-12-01,5,49,103,-3.57
+SKU,5,Panel global,Red neuronal,5.0,2026-01-01,6,49,103,-2.75
+SKU,5,Panel global,Red neuronal,6.0,2025-08-01,1,49,103,-0.18
+SKU,5,Panel global,Red neuronal,6.0,2025-09-01,2,49,103,-5.04
+SKU,5,Panel global,Red neuronal,6.0,2025-10-01,3,49,103,-3.62
+SKU,5,Panel global,Red neuronal,6.0,2025-11-01,4,49,103,2.33
+SKU,5,Panel global,Red neuronal,6.0,2025-12-01,5,49,103,2.05
+SKU,5,Panel global,Red neuronal,6.0,2026-01-01,6,49,103,1.98
+SKU,5,Panel global,Red neuronal,7.0,2025-08-01,1,49,103,-2.41
+SKU,5,Panel global,Red neuronal,7.0,2025-09-01,2,49,103,-6.1
+SKU,5,Panel global,Red neuronal,7.0,2025-10-01,3,49,103,-1.84
+SKU,5,Panel global,Red neuronal,7.0,2025-11-01,4,49,103,1.82
+SKU,5,Panel global,Red neuronal,7.0,2025-12-01,5,49,103,-3.08
+SKU,5,Panel global,Red neuronal,7.0,2026-01-01,6,49,103,-0.32
+SKU,5,Panel global,Red neuronal,8.0,2025-08-01,1,49,103,1.22
+SKU,5,Panel global,Red neuronal,8.0,2025-09-01,2,49,103,-0.45
+SKU,5,Panel global,Red neuronal,8.0,2025-10-01,3,49,103,4.12
+SKU,5,Panel global,Red neuronal,8.0,2025-11-01,4,49,103,9.77
+SKU,5,Panel global,Red neuronal,8.0,2025-12-01,5,49,103,10.26
+SKU,5,Panel global,Red neuronal,8.0,2026-01-01,6,49,103,15.04
+SKU,5,Panel global,Red neuronal,9.0,2025-08-01,1,49,103,-5.21
+SKU,5,Panel global,Red neuronal,9.0,2025-09-01,2,49,103,-12.06
+SKU,5,Panel global,Red neuronal,9.0,2025-10-01,3,49,103,-8.5
+SKU,5,Panel global,Red neuronal,9.0,2025-11-01,4,49,103,-1.98
+SKU,5,Panel global,Red neuronal,9.0,2025-12-01,5,49,103,-3.1
+SKU,5,Panel global,Red neuronal,9.0,2026-01-01,6,49,103,0.99
+SKU,6,Agregado,SARIMA,,2026-02-01,1,49,103,-8.37
+SKU,6,Agregado,SARIMA,,2026-03-01,2,49,103,-11.33
+SKU,6,Agregado,SARIMA,,2026-04-01,3,49,103,-2.93
+SKU,6,Agregado,SARIMA,,2026-05-01,4,49,103,-4.23
+SKU,6,Agregado,SARIMA,,2026-06-01,5,49,103,8.74
+SKU,6,Agregado,SARIMA,,2026-07-01,6,49,103,13.71
+SKU,6,Bottom-up,SARIMA,,2026-02-01,1,49,103,-8.39
+SKU,6,Bottom-up,SARIMA,,2026-03-01,2,49,103,-11.17
+SKU,6,Bottom-up,SARIMA,,2026-04-01,3,49,103,-2.51
+SKU,6,Bottom-up,SARIMA,,2026-05-01,4,49,103,-4.96
+SKU,6,Bottom-up,SARIMA,,2026-06-01,5,49,103,7.98
+SKU,6,Bottom-up,SARIMA,,2026-07-01,6,49,103,14.51
+SKU,6,Agregado,Prophet,,2026-02-01,1,49,103,4.23
+SKU,6,Agregado,Prophet,,2026-03-01,2,49,103,-6.9
+SKU,6,Agregado,Prophet,,2026-04-01,3,49,103,2.85
+SKU,6,Agregado,Prophet,,2026-05-01,4,49,103,-2.12
+SKU,6,Agregado,Prophet,,2026-06-01,5,49,103,7.31
+SKU,6,Agregado,Prophet,,2026-07-01,6,49,103,10.96
+SKU,6,Bottom-up,Prophet,,2026-02-01,1,49,103,16.35
+SKU,6,Bottom-up,Prophet,,2026-03-01,2,49,103,5.68
+SKU,6,Bottom-up,Prophet,,2026-04-01,3,49,103,17.72
+SKU,6,Bottom-up,Prophet,,2026-05-01,4,49,103,11.97
+SKU,6,Bottom-up,Prophet,,2026-06-01,5,49,103,23.64
+SKU,6,Bottom-up,Prophet,,2026-07-01,6,49,103,26.73
+SKU,6,Agregado,Holt-Winters,,2026-02-01,1,49,103,-3.96
+SKU,6,Agregado,Holt-Winters,,2026-03-01,2,49,103,-13.88
+SKU,6,Agregado,Holt-Winters,,2026-04-01,3,49,103,-5.89
+SKU,6,Agregado,Holt-Winters,,2026-05-01,4,49,103,-17.38
+SKU,6,Agregado,Holt-Winters,,2026-06-01,5,49,103,-11.17
+SKU,6,Agregado,Holt-Winters,,2026-07-01,6,49,103,-11.77
+SKU,6,Bottom-up,Holt-Winters,,2026-02-01,1,49,103,-4.58
+SKU,6,Bottom-up,Holt-Winters,,2026-03-01,2,49,103,-12.16
+SKU,6,Bottom-up,Holt-Winters,,2026-04-01,3,49,103,-1.22
+SKU,6,Bottom-up,Holt-Winters,,2026-05-01,4,49,103,-10.63
+SKU,6,Bottom-up,Holt-Winters,,2026-06-01,5,49,103,-2.39
+SKU,6,Bottom-up,Holt-Winters,,2026-07-01,6,49,103,4.25
+SKU,6,Agregado,XGBoost,,2026-02-01,1,49,103,0.01
+SKU,6,Agregado,XGBoost,,2026-03-01,2,49,103,-6.23
+SKU,6,Agregado,XGBoost,,2026-04-01,3,49,103,3.34
+SKU,6,Agregado,XGBoost,,2026-05-01,4,49,103,-1.53
+SKU,6,Agregado,XGBoost,,2026-06-01,5,49,103,12.21
+SKU,6,Agregado,XGBoost,,2026-07-01,6,49,103,14.58
+SKU,6,Bottom-up,XGBoost,,2026-02-01,1,49,103,4.27
+SKU,6,Bottom-up,XGBoost,,2026-03-01,2,49,103,-3.03
+SKU,6,Bottom-up,XGBoost,,2026-04-01,3,49,103,10.83
+SKU,6,Bottom-up,XGBoost,,2026-05-01,4,49,103,4.59
+SKU,6,Bottom-up,XGBoost,,2026-06-01,5,49,103,8.38
+SKU,6,Bottom-up,XGBoost,,2026-07-01,6,49,103,9.25
+SKU,6,Panel global,XGBoost,,2026-02-01,1,49,103,-2.67
+SKU,6,Panel global,XGBoost,,2026-03-01,2,49,103,-7.14
+SKU,6,Panel global,XGBoost,,2026-04-01,3,49,103,4.01
+SKU,6,Panel global,XGBoost,,2026-05-01,4,49,103,-1.38
+SKU,6,Panel global,XGBoost,,2026-06-01,5,49,103,6.93
+SKU,6,Panel global,XGBoost,,2026-07-01,6,49,103,9.77
+SKU,6,Agregado,Random Forest,,2026-02-01,1,49,103,6.39
+SKU,6,Agregado,Random Forest,,2026-03-01,2,49,103,-4.61
+SKU,6,Agregado,Random Forest,,2026-04-01,3,49,103,9.56
+SKU,6,Agregado,Random Forest,,2026-05-01,4,49,103,2.54
+SKU,6,Agregado,Random Forest,,2026-06-01,5,49,103,9.2
+SKU,6,Agregado,Random Forest,,2026-07-01,6,49,103,12.46
+SKU,6,Bottom-up,Random Forest,,2026-02-01,1,49,103,11.28
+SKU,6,Bottom-up,Random Forest,,2026-03-01,2,49,103,-0.09
+SKU,6,Bottom-up,Random Forest,,2026-04-01,3,49,103,15.62
+SKU,6,Bottom-up,Random Forest,,2026-05-01,4,49,103,7.2
+SKU,6,Bottom-up,Random Forest,,2026-06-01,5,49,103,8.24
+SKU,6,Bottom-up,Random Forest,,2026-07-01,6,49,103,8.64
+SKU,6,Panel global,Random Forest,,2026-02-01,1,49,103,4.5
+SKU,6,Panel global,Random Forest,,2026-03-01,2,49,103,-4.0
+SKU,6,Panel global,Random Forest,,2026-04-01,3,49,103,11.55
+SKU,6,Panel global,Random Forest,,2026-05-01,4,49,103,5.36
+SKU,6,Panel global,Random Forest,,2026-06-01,5,49,103,11.53
+SKU,6,Panel global,Random Forest,,2026-07-01,6,49,103,15.01
+SKU,6,Agregado,Red neuronal,0.0,2026-02-01,1,49,103,1.36
+SKU,6,Agregado,Red neuronal,0.0,2026-03-01,2,49,103,-26.18
+SKU,6,Agregado,Red neuronal,0.0,2026-04-01,3,49,103,2.91
+SKU,6,Agregado,Red neuronal,0.0,2026-05-01,4,49,103,-3.36
+SKU,6,Agregado,Red neuronal,0.0,2026-06-01,5,49,103,2.95
+SKU,6,Agregado,Red neuronal,0.0,2026-07-01,6,49,103,14.2
+SKU,6,Agregado,Red neuronal,1.0,2026-02-01,1,49,103,-11.68
+SKU,6,Agregado,Red neuronal,1.0,2026-03-01,2,49,103,-14.24
+SKU,6,Agregado,Red neuronal,1.0,2026-04-01,3,49,103,10.52
+SKU,6,Agregado,Red neuronal,1.0,2026-05-01,4,49,103,-22.06
+SKU,6,Agregado,Red neuronal,1.0,2026-06-01,5,49,103,6.13
+SKU,6,Agregado,Red neuronal,1.0,2026-07-01,6,49,103,18.31
+SKU,6,Agregado,Red neuronal,2.0,2026-02-01,1,49,103,5.83
+SKU,6,Agregado,Red neuronal,2.0,2026-03-01,2,49,103,-10.48
+SKU,6,Agregado,Red neuronal,2.0,2026-04-01,3,49,103,14.5
+SKU,6,Agregado,Red neuronal,2.0,2026-05-01,4,49,103,-2.31
+SKU,6,Agregado,Red neuronal,2.0,2026-06-01,5,49,103,17.45
+SKU,6,Agregado,Red neuronal,2.0,2026-07-01,6,49,103,-6.08
+SKU,6,Agregado,Red neuronal,3.0,2026-02-01,1,49,103,-12.23
+SKU,6,Agregado,Red neuronal,3.0,2026-03-01,2,49,103,2.65
+SKU,6,Agregado,Red neuronal,3.0,2026-04-01,3,49,103,-6.85
+SKU,6,Agregado,Red neuronal,3.0,2026-05-01,4,49,103,-12.04
+SKU,6,Agregado,Red neuronal,3.0,2026-06-01,5,49,103,-35.78
+SKU,6,Agregado,Red neuronal,3.0,2026-07-01,6,49,103,-57.99
+SKU,6,Agregado,Red neuronal,4.0,2026-02-01,1,49,103,8.0
+SKU,6,Agregado,Red neuronal,4.0,2026-03-01,2,49,103,-10.86
+SKU,6,Agregado,Red neuronal,4.0,2026-04-01,3,49,103,2.71
+SKU,6,Agregado,Red neuronal,4.0,2026-05-01,4,49,103,7.5
+SKU,6,Agregado,Red neuronal,4.0,2026-06-01,5,49,103,-39.6
+SKU,6,Agregado,Red neuronal,4.0,2026-07-01,6,49,103,-1.28
+SKU,6,Agregado,Red neuronal,5.0,2026-02-01,1,49,103,-6.13
+SKU,6,Agregado,Red neuronal,5.0,2026-03-01,2,49,103,-14.52
+SKU,6,Agregado,Red neuronal,5.0,2026-04-01,3,49,103,0.8
+SKU,6,Agregado,Red neuronal,5.0,2026-05-01,4,49,103,5.93
+SKU,6,Agregado,Red neuronal,5.0,2026-06-01,5,49,103,16.37
+SKU,6,Agregado,Red neuronal,5.0,2026-07-01,6,49,103,20.19
+SKU,6,Agregado,Red neuronal,6.0,2026-02-01,1,49,103,1.35
+SKU,6,Agregado,Red neuronal,6.0,2026-03-01,2,49,103,-8.63
+SKU,6,Agregado,Red neuronal,6.0,2026-04-01,3,49,103,-3.18
+SKU,6,Agregado,Red neuronal,6.0,2026-05-01,4,49,103,-1.68
+SKU,6,Agregado,Red neuronal,6.0,2026-06-01,5,49,103,8.32
+SKU,6,Agregado,Red neuronal,6.0,2026-07-01,6,49,103,11.63
+SKU,6,Agregado,Red neuronal,7.0,2026-02-01,1,49,103,-1.51
+SKU,6,Agregado,Red neuronal,7.0,2026-03-01,2,49,103,9.23
+SKU,6,Agregado,Red neuronal,7.0,2026-04-01,3,49,103,-0.26
+SKU,6,Agregado,Red neuronal,7.0,2026-05-01,4,49,103,-46.42
+SKU,6,Agregado,Red neuronal,7.0,2026-06-01,5,49,103,0.55
+SKU,6,Agregado,Red neuronal,7.0,2026-07-01,6,49,103,4.41
+SKU,6,Agregado,Red neuronal,8.0,2026-02-01,1,49,103,-13.04
+SKU,6,Agregado,Red neuronal,8.0,2026-03-01,2,49,103,-14.23
+SKU,6,Agregado,Red neuronal,8.0,2026-04-01,3,49,103,-10.98
+SKU,6,Agregado,Red neuronal,8.0,2026-05-01,4,49,103,18.36
+SKU,6,Agregado,Red neuronal,8.0,2026-06-01,5,49,103,-9.37
+SKU,6,Agregado,Red neuronal,8.0,2026-07-01,6,49,103,13.2
+SKU,6,Agregado,Red neuronal,9.0,2026-02-01,1,49,103,-4.05
+SKU,6,Agregado,Red neuronal,9.0,2026-03-01,2,49,103,-17.53
+SKU,6,Agregado,Red neuronal,9.0,2026-04-01,3,49,103,-10.93
+SKU,6,Agregado,Red neuronal,9.0,2026-05-01,4,49,103,-4.81
+SKU,6,Agregado,Red neuronal,9.0,2026-06-01,5,49,103,15.33
+SKU,6,Agregado,Red neuronal,9.0,2026-07-01,6,49,103,21.62
+SKU,6,Bottom-up,Red neuronal,0.0,2026-02-01,1,49,103,1.96
+SKU,6,Bottom-up,Red neuronal,0.0,2026-03-01,2,49,103,-12.93
+SKU,6,Bottom-up,Red neuronal,0.0,2026-04-01,3,49,103,1.14
+SKU,6,Bottom-up,Red neuronal,0.0,2026-05-01,4,49,103,1.74
+SKU,6,Bottom-up,Red neuronal,0.0,2026-06-01,5,49,103,19.57
+SKU,6,Bottom-up,Red neuronal,0.0,2026-07-01,6,49,103,28.1
+SKU,6,Bottom-up,Red neuronal,1.0,2026-02-01,1,49,103,9.9
+SKU,6,Bottom-up,Red neuronal,1.0,2026-03-01,2,49,103,2.8
+SKU,6,Bottom-up,Red neuronal,1.0,2026-04-01,3,49,103,20.59
+SKU,6,Bottom-up,Red neuronal,1.0,2026-05-01,4,49,103,1.06
+SKU,6,Bottom-up,Red neuronal,1.0,2026-06-01,5,49,103,8.72
+SKU,6,Bottom-up,Red neuronal,1.0,2026-07-01,6,49,103,29.69
+SKU,6,Bottom-up,Red neuronal,2.0,2026-02-01,1,49,103,6.36
+SKU,6,Bottom-up,Red neuronal,2.0,2026-03-01,2,49,103,2.14
+SKU,6,Bottom-up,Red neuronal,2.0,2026-04-01,3,49,103,19.7
+SKU,6,Bottom-up,Red neuronal,2.0,2026-05-01,4,49,103,7.28
+SKU,6,Bottom-up,Red neuronal,2.0,2026-06-01,5,49,103,13.53
+SKU,6,Bottom-up,Red neuronal,2.0,2026-07-01,6,49,103,3.74
+SKU,6,Bottom-up,Red neuronal,3.0,2026-02-01,1,49,103,8.86
+SKU,6,Bottom-up,Red neuronal,3.0,2026-03-01,2,49,103,11.61
+SKU,6,Bottom-up,Red neuronal,3.0,2026-04-01,3,49,103,19.25
+SKU,6,Bottom-up,Red neuronal,3.0,2026-05-01,4,49,103,15.96
+SKU,6,Bottom-up,Red neuronal,3.0,2026-06-01,5,49,103,13.66
+SKU,6,Bottom-up,Red neuronal,3.0,2026-07-01,6,49,103,18.31
+SKU,6,Bottom-up,Red neuronal,4.0,2026-02-01,1,49,103,7.66
+SKU,6,Bottom-up,Red neuronal,4.0,2026-03-01,2,49,103,3.76
+SKU,6,Bottom-up,Red neuronal,4.0,2026-04-01,3,49,103,31.18
+SKU,6,Bottom-up,Red neuronal,4.0,2026-05-01,4,49,103,12.62
+SKU,6,Bottom-up,Red neuronal,4.0,2026-06-01,5,49,103,0.64
+SKU,6,Bottom-up,Red neuronal,4.0,2026-07-01,6,49,103,7.07
+SKU,6,Bottom-up,Red neuronal,5.0,2026-02-01,1,49,103,1.05
+SKU,6,Bottom-up,Red neuronal,5.0,2026-03-01,2,49,103,1.02
+SKU,6,Bottom-up,Red neuronal,5.0,2026-04-01,3,49,103,15.92
+SKU,6,Bottom-up,Red neuronal,5.0,2026-05-01,4,49,103,4.48
+SKU,6,Bottom-up,Red neuronal,5.0,2026-06-01,5,49,103,21.1
+SKU,6,Bottom-up,Red neuronal,5.0,2026-07-01,6,49,103,33.61
+SKU,6,Bottom-up,Red neuronal,6.0,2026-02-01,1,49,103,4.01
+SKU,6,Bottom-up,Red neuronal,6.0,2026-03-01,2,49,103,0.52
+SKU,6,Bottom-up,Red neuronal,6.0,2026-04-01,3,49,103,6.0
+SKU,6,Bottom-up,Red neuronal,6.0,2026-05-01,4,49,103,4.01
+SKU,6,Bottom-up,Red neuronal,6.0,2026-06-01,5,49,103,6.91
+SKU,6,Bottom-up,Red neuronal,6.0,2026-07-01,6,49,103,17.82
+SKU,6,Bottom-up,Red neuronal,7.0,2026-02-01,1,49,103,8.4
+SKU,6,Bottom-up,Red neuronal,7.0,2026-03-01,2,49,103,13.09
+SKU,6,Bottom-up,Red neuronal,7.0,2026-04-01,3,49,103,17.83
+SKU,6,Bottom-up,Red neuronal,7.0,2026-05-01,4,49,103,-5.13
+SKU,6,Bottom-up,Red neuronal,7.0,2026-06-01,5,49,103,9.28
+SKU,6,Bottom-up,Red neuronal,7.0,2026-07-01,6,49,103,19.21
+SKU,6,Bottom-up,Red neuronal,8.0,2026-02-01,1,49,103,4.21
+SKU,6,Bottom-up,Red neuronal,8.0,2026-03-01,2,49,103,-2.22
+SKU,6,Bottom-up,Red neuronal,8.0,2026-04-01,3,49,103,4.97
+SKU,6,Bottom-up,Red neuronal,8.0,2026-05-01,4,49,103,13.4
+SKU,6,Bottom-up,Red neuronal,8.0,2026-06-01,5,49,103,4.48
+SKU,6,Bottom-up,Red neuronal,8.0,2026-07-01,6,49,103,16.18
+SKU,6,Bottom-up,Red neuronal,9.0,2026-02-01,1,49,103,-0.25
+SKU,6,Bottom-up,Red neuronal,9.0,2026-03-01,2,49,103,-11.53
+SKU,6,Bottom-up,Red neuronal,9.0,2026-04-01,3,49,103,8.15
+SKU,6,Bottom-up,Red neuronal,9.0,2026-05-01,4,49,103,15.99
+SKU,6,Bottom-up,Red neuronal,9.0,2026-06-01,5,49,103,39.63
+SKU,6,Bottom-up,Red neuronal,9.0,2026-07-01,6,49,103,53.43
+SKU,6,Panel global,Red neuronal,0.0,2026-02-01,1,49,103,-6.4
+SKU,6,Panel global,Red neuronal,0.0,2026-03-01,2,49,103,-9.8
+SKU,6,Panel global,Red neuronal,0.0,2026-04-01,3,49,103,-0.13
+SKU,6,Panel global,Red neuronal,0.0,2026-05-01,4,49,103,-4.03
+SKU,6,Panel global,Red neuronal,0.0,2026-06-01,5,49,103,5.64
+SKU,6,Panel global,Red neuronal,0.0,2026-07-01,6,49,103,13.85
+SKU,6,Panel global,Red neuronal,1.0,2026-02-01,1,49,103,-5.47
+SKU,6,Panel global,Red neuronal,1.0,2026-03-01,2,49,103,-7.86
+SKU,6,Panel global,Red neuronal,1.0,2026-04-01,3,49,103,0.7
+SKU,6,Panel global,Red neuronal,1.0,2026-05-01,4,49,103,-3.76
+SKU,6,Panel global,Red neuronal,1.0,2026-06-01,5,49,103,6.68
+SKU,6,Panel global,Red neuronal,1.0,2026-07-01,6,49,103,11.45
+SKU,6,Panel global,Red neuronal,2.0,2026-02-01,1,49,103,-5.86
+SKU,6,Panel global,Red neuronal,2.0,2026-03-01,2,49,103,-8.15
+SKU,6,Panel global,Red neuronal,2.0,2026-04-01,3,49,103,2.05
+SKU,6,Panel global,Red neuronal,2.0,2026-05-01,4,49,103,-1.57
+SKU,6,Panel global,Red neuronal,2.0,2026-06-01,5,49,103,7.39
+SKU,6,Panel global,Red neuronal,2.0,2026-07-01,6,49,103,8.44
+SKU,6,Panel global,Red neuronal,3.0,2026-02-01,1,49,103,-5.25
+SKU,6,Panel global,Red neuronal,3.0,2026-03-01,2,49,103,-3.35
+SKU,6,Panel global,Red neuronal,3.0,2026-04-01,3,49,103,4.21
+SKU,6,Panel global,Red neuronal,3.0,2026-05-01,4,49,103,-0.99
+SKU,6,Panel global,Red neuronal,3.0,2026-06-01,5,49,103,7.88
+SKU,6,Panel global,Red neuronal,3.0,2026-07-01,6,49,103,7.6
+SKU,6,Panel global,Red neuronal,4.0,2026-02-01,1,49,103,-5.28
+SKU,6,Panel global,Red neuronal,4.0,2026-03-01,2,49,103,-7.54
+SKU,6,Panel global,Red neuronal,4.0,2026-04-01,3,49,103,2.91
+SKU,6,Panel global,Red neuronal,4.0,2026-05-01,4,49,103,-0.54
+SKU,6,Panel global,Red neuronal,4.0,2026-06-01,5,49,103,8.49
+SKU,6,Panel global,Red neuronal,4.0,2026-07-01,6,49,103,13.75
+SKU,6,Panel global,Red neuronal,5.0,2026-02-01,1,49,103,-3.43
+SKU,6,Panel global,Red neuronal,5.0,2026-03-01,2,49,103,-7.57
+SKU,6,Panel global,Red neuronal,5.0,2026-04-01,3,49,103,4.67
+SKU,6,Panel global,Red neuronal,5.0,2026-05-01,4,49,103,0.65
+SKU,6,Panel global,Red neuronal,5.0,2026-06-01,5,49,103,12.08
+SKU,6,Panel global,Red neuronal,5.0,2026-07-01,6,49,103,15.58
+SKU,6,Panel global,Red neuronal,6.0,2026-02-01,1,49,103,-8.13
+SKU,6,Panel global,Red neuronal,6.0,2026-03-01,2,49,103,-8.43
+SKU,6,Panel global,Red neuronal,6.0,2026-04-01,3,49,103,2.28
+SKU,6,Panel global,Red neuronal,6.0,2026-05-01,4,49,103,0.02
+SKU,6,Panel global,Red neuronal,6.0,2026-06-01,5,49,103,11.89
+SKU,6,Panel global,Red neuronal,6.0,2026-07-01,6,49,103,12.04
+SKU,6,Panel global,Red neuronal,7.0,2026-02-01,1,49,103,-6.36
+SKU,6,Panel global,Red neuronal,7.0,2026-03-01,2,49,103,-8.11
+SKU,6,Panel global,Red neuronal,7.0,2026-04-01,3,49,103,2.15
+SKU,6,Panel global,Red neuronal,7.0,2026-05-01,4,49,103,-2.53
+SKU,6,Panel global,Red neuronal,7.0,2026-06-01,5,49,103,8.56
+SKU,6,Panel global,Red neuronal,7.0,2026-07-01,6,49,103,12.03
+SKU,6,Panel global,Red neuronal,8.0,2026-02-01,1,49,103,-3.51
+SKU,6,Panel global,Red neuronal,8.0,2026-03-01,2,49,103,-4.45
+SKU,6,Panel global,Red neuronal,8.0,2026-04-01,3,49,103,6.33
+SKU,6,Panel global,Red neuronal,8.0,2026-05-01,4,49,103,4.6
+SKU,6,Panel global,Red neuronal,8.0,2026-06-01,5,49,103,15.84
+SKU,6,Panel global,Red neuronal,8.0,2026-07-01,6,49,103,19.92
+SKU,6,Panel global,Red neuronal,9.0,2026-02-01,1,49,103,-6.58
+SKU,6,Panel global,Red neuronal,9.0,2026-03-01,2,49,103,-9.07
+SKU,6,Panel global,Red neuronal,9.0,2026-04-01,3,49,103,0.16
+SKU,6,Panel global,Red neuronal,9.0,2026-05-01,4,49,103,-4.82
+SKU,6,Panel global,Red neuronal,9.0,2026-06-01,5,49,103,3.17
+SKU,6,Panel global,Red neuronal,9.0,2026-07-01,6,49,103,3.28
+Marca,1,Agregado,SARIMA,,2023-08-01,1,16,247,0.24
+Marca,1,Agregado,SARIMA,,2023-09-01,2,16,247,5.87
+Marca,1,Agregado,SARIMA,,2023-10-01,3,16,247,11.0
+Marca,1,Agregado,SARIMA,,2023-11-01,4,16,247,13.11
+Marca,1,Agregado,SARIMA,,2023-12-01,5,16,247,14.34
+Marca,1,Agregado,SARIMA,,2024-01-01,6,16,247,11.18
+Marca,1,Bottom-up,SARIMA,,2023-08-01,1,16,247,1.02
+Marca,1,Bottom-up,SARIMA,,2023-09-01,2,16,247,7.27
+Marca,1,Bottom-up,SARIMA,,2023-10-01,3,16,247,11.12
+Marca,1,Bottom-up,SARIMA,,2023-11-01,4,16,247,12.16
+Marca,1,Bottom-up,SARIMA,,2023-12-01,5,16,247,10.6
+Marca,1,Bottom-up,SARIMA,,2024-01-01,6,16,247,5.1
+Marca,1,Agregado,Prophet,,2023-08-01,1,16,247,0.05
+Marca,1,Agregado,Prophet,,2023-09-01,2,16,247,6.81
+Marca,1,Agregado,Prophet,,2023-10-01,3,16,247,10.15
+Marca,1,Agregado,Prophet,,2023-11-01,4,16,247,10.13
+Marca,1,Agregado,Prophet,,2023-12-01,5,16,247,6.47
+Marca,1,Agregado,Prophet,,2024-01-01,6,16,247,-2.93
+Marca,1,Bottom-up,Prophet,,2023-08-01,1,16,247,1.47
+Marca,1,Bottom-up,Prophet,,2023-09-01,2,16,247,7.68
+Marca,1,Bottom-up,Prophet,,2023-10-01,3,16,247,12.12
+Marca,1,Bottom-up,Prophet,,2023-11-01,4,16,247,13.48
+Marca,1,Bottom-up,Prophet,,2023-12-01,5,16,247,13.26
+Marca,1,Bottom-up,Prophet,,2024-01-01,6,16,247,1.93
+Marca,1,Agregado,Holt-Winters,,2023-08-01,1,16,247,-1.06
+Marca,1,Agregado,Holt-Winters,,2023-09-01,2,16,247,6.13
+Marca,1,Agregado,Holt-Winters,,2023-10-01,3,16,247,9.82
+Marca,1,Agregado,Holt-Winters,,2023-11-01,4,16,247,10.22
+Marca,1,Agregado,Holt-Winters,,2023-12-01,5,16,247,6.97
+Marca,1,Agregado,Holt-Winters,,2024-01-01,6,16,247,-2.26
+Marca,1,Bottom-up,Holt-Winters,,2023-08-01,1,16,247,-0.45
+Marca,1,Bottom-up,Holt-Winters,,2023-09-01,2,16,247,6.76
+Marca,1,Bottom-up,Holt-Winters,,2023-10-01,3,16,247,9.86
+Marca,1,Bottom-up,Holt-Winters,,2023-11-01,4,16,247,9.54
+Marca,1,Bottom-up,Holt-Winters,,2023-12-01,5,16,247,5.64
+Marca,1,Bottom-up,Holt-Winters,,2024-01-01,6,16,247,-4.43
+Marca,1,Agregado,XGBoost,,2023-08-01,1,16,247,-3.19
+Marca,1,Agregado,XGBoost,,2023-09-01,2,16,247,8.77
+Marca,1,Agregado,XGBoost,,2023-10-01,3,16,247,14.35
+Marca,1,Agregado,XGBoost,,2023-11-01,4,16,247,12.9
+Marca,1,Agregado,XGBoost,,2023-12-01,5,16,247,3.81
+Marca,1,Agregado,XGBoost,,2024-01-01,6,16,247,-10.82
+Marca,1,Bottom-up,XGBoost,,2023-08-01,1,16,247,0.4
+Marca,1,Bottom-up,XGBoost,,2023-09-01,2,16,247,9.43
+Marca,1,Bottom-up,XGBoost,,2023-10-01,3,16,247,13.7
+Marca,1,Bottom-up,XGBoost,,2023-11-01,4,16,247,14.45
+Marca,1,Bottom-up,XGBoost,,2023-12-01,5,16,247,7.16
+Marca,1,Bottom-up,XGBoost,,2024-01-01,6,16,247,-8.04
+Marca,1,Panel global,XGBoost,,2023-08-01,1,16,247,-2.88
+Marca,1,Panel global,XGBoost,,2023-09-01,2,16,247,6.24
+Marca,1,Panel global,XGBoost,,2023-10-01,3,16,247,9.28
+Marca,1,Panel global,XGBoost,,2023-11-01,4,16,247,11.64
+Marca,1,Panel global,XGBoost,,2023-12-01,5,16,247,4.81
+Marca,1,Panel global,XGBoost,,2024-01-01,6,16,247,-11.85
+Marca,1,Agregado,Random Forest,,2023-08-01,1,16,247,-0.47
+Marca,1,Agregado,Random Forest,,2023-09-01,2,16,247,10.21
+Marca,1,Agregado,Random Forest,,2023-10-01,3,16,247,10.42
+Marca,1,Agregado,Random Forest,,2023-11-01,4,16,247,12.51
+Marca,1,Agregado,Random Forest,,2023-12-01,5,16,247,5.9
+Marca,1,Agregado,Random Forest,,2024-01-01,6,16,247,-9.32
+Marca,1,Bottom-up,Random Forest,,2023-08-01,1,16,247,-0.44
+Marca,1,Bottom-up,Random Forest,,2023-09-01,2,16,247,8.71
+Marca,1,Bottom-up,Random Forest,,2023-10-01,3,16,247,10.23
+Marca,1,Bottom-up,Random Forest,,2023-11-01,4,16,247,12.0
+Marca,1,Bottom-up,Random Forest,,2023-12-01,5,16,247,4.42
+Marca,1,Bottom-up,Random Forest,,2024-01-01,6,16,247,-10.61
+Marca,1,Panel global,Random Forest,,2023-08-01,1,16,247,-2.4
+Marca,1,Panel global,Random Forest,,2023-09-01,2,16,247,7.14
+Marca,1,Panel global,Random Forest,,2023-10-01,3,16,247,7.61
+Marca,1,Panel global,Random Forest,,2023-11-01,4,16,247,8.61
+Marca,1,Panel global,Random Forest,,2023-12-01,5,16,247,2.11
+Marca,1,Panel global,Random Forest,,2024-01-01,6,16,247,-12.47
+Marca,1,Agregado,Red neuronal,0.0,2023-08-01,1,16,247,-18.05
+Marca,1,Agregado,Red neuronal,0.0,2023-09-01,2,16,247,-20.84
+Marca,1,Agregado,Red neuronal,0.0,2023-10-01,3,16,247,-17.78
+Marca,1,Agregado,Red neuronal,0.0,2023-11-01,4,16,247,-16.37
+Marca,1,Agregado,Red neuronal,0.0,2023-12-01,5,16,247,15.82
+Marca,1,Agregado,Red neuronal,0.0,2024-01-01,6,16,247,-10.82
+Marca,1,Agregado,Red neuronal,1.0,2023-08-01,1,16,247,6.25
+Marca,1,Agregado,Red neuronal,1.0,2023-09-01,2,16,247,-9.36
+Marca,1,Agregado,Red neuronal,1.0,2023-10-01,3,16,247,-14.45
+Marca,1,Agregado,Red neuronal,1.0,2023-11-01,4,16,247,8.47
+Marca,1,Agregado,Red neuronal,1.0,2023-12-01,5,16,247,19.34
+Marca,1,Agregado,Red neuronal,1.0,2024-01-01,6,16,247,-2.19
+Marca,1,Agregado,Red neuronal,2.0,2023-08-01,1,16,247,-27.12
+Marca,1,Agregado,Red neuronal,2.0,2023-09-01,2,16,247,-8.14
+Marca,1,Agregado,Red neuronal,2.0,2023-10-01,3,16,247,-14.81
+Marca,1,Agregado,Red neuronal,2.0,2023-11-01,4,16,247,0.15
+Marca,1,Agregado,Red neuronal,2.0,2023-12-01,5,16,247,5.53
+Marca,1,Agregado,Red neuronal,2.0,2024-01-01,6,16,247,-16.85
+Marca,1,Agregado,Red neuronal,3.0,2023-08-01,1,16,247,11.42
+Marca,1,Agregado,Red neuronal,3.0,2023-09-01,2,16,247,18.11
+Marca,1,Agregado,Red neuronal,3.0,2023-10-01,3,16,247,-15.46
+Marca,1,Agregado,Red neuronal,3.0,2023-11-01,4,16,247,13.44
+Marca,1,Agregado,Red neuronal,3.0,2023-12-01,5,16,247,8.85
+Marca,1,Agregado,Red neuronal,3.0,2024-01-01,6,16,247,-7.68
+Marca,1,Agregado,Red neuronal,4.0,2023-08-01,1,16,247,16.21
+Marca,1,Agregado,Red neuronal,4.0,2023-09-01,2,16,247,21.76
+Marca,1,Agregado,Red neuronal,4.0,2023-10-01,3,16,247,41.83
+Marca,1,Agregado,Red neuronal,4.0,2023-11-01,4,16,247,26.06
+Marca,1,Agregado,Red neuronal,4.0,2023-12-01,5,16,247,5.08
+Marca,1,Agregado,Red neuronal,4.0,2024-01-01,6,16,247,-43.2
+Marca,1,Agregado,Red neuronal,5.0,2023-08-01,1,16,247,28.37
+Marca,1,Agregado,Red neuronal,5.0,2023-09-01,2,16,247,5.71
+Marca,1,Agregado,Red neuronal,5.0,2023-10-01,3,16,247,14.9
+Marca,1,Agregado,Red neuronal,5.0,2023-11-01,4,16,247,-13.15
+Marca,1,Agregado,Red neuronal,5.0,2023-12-01,5,16,247,35.51
+Marca,1,Agregado,Red neuronal,5.0,2024-01-01,6,16,247,0.77
+Marca,1,Agregado,Red neuronal,6.0,2023-08-01,1,16,247,-10.0
+Marca,1,Agregado,Red neuronal,6.0,2023-09-01,2,16,247,-13.69
+Marca,1,Agregado,Red neuronal,6.0,2023-10-01,3,16,247,-0.98
+Marca,1,Agregado,Red neuronal,6.0,2023-11-01,4,16,247,-3.53
+Marca,1,Agregado,Red neuronal,6.0,2023-12-01,5,16,247,-2.99
+Marca,1,Agregado,Red neuronal,6.0,2024-01-01,6,16,247,-9.71
+Marca,1,Agregado,Red neuronal,7.0,2023-08-01,1,16,247,-11.78
+Marca,1,Agregado,Red neuronal,7.0,2023-09-01,2,16,247,8.02
+Marca,1,Agregado,Red neuronal,7.0,2023-10-01,3,16,247,6.98
+Marca,1,Agregado,Red neuronal,7.0,2023-11-01,4,16,247,10.73
+Marca,1,Agregado,Red neuronal,7.0,2023-12-01,5,16,247,3.45
+Marca,1,Agregado,Red neuronal,7.0,2024-01-01,6,16,247,-19.24
+Marca,1,Agregado,Red neuronal,8.0,2023-08-01,1,16,247,5.47
+Marca,1,Agregado,Red neuronal,8.0,2023-09-01,2,16,247,-9.44
+Marca,1,Agregado,Red neuronal,8.0,2023-10-01,3,16,247,18.31
+Marca,1,Agregado,Red neuronal,8.0,2023-11-01,4,16,247,-16.92
+Marca,1,Agregado,Red neuronal,8.0,2023-12-01,5,16,247,64.73
+Marca,1,Agregado,Red neuronal,8.0,2024-01-01,6,16,247,-7.19
+Marca,1,Agregado,Red neuronal,9.0,2023-08-01,1,16,247,4.79
+Marca,1,Agregado,Red neuronal,9.0,2023-09-01,2,16,247,-1.55
+Marca,1,Agregado,Red neuronal,9.0,2023-10-01,3,16,247,-1.67
+Marca,1,Agregado,Red neuronal,9.0,2023-11-01,4,16,247,-1.82
+Marca,1,Agregado,Red neuronal,9.0,2023-12-01,5,16,247,-2.05
+Marca,1,Agregado,Red neuronal,9.0,2024-01-01,6,16,247,-34.89
+Marca,1,Bottom-up,Red neuronal,0.0,2023-08-01,1,16,247,-3.07
+Marca,1,Bottom-up,Red neuronal,0.0,2023-09-01,2,16,247,5.82
+Marca,1,Bottom-up,Red neuronal,0.0,2023-10-01,3,16,247,9.81
+Marca,1,Bottom-up,Red neuronal,0.0,2023-11-01,4,16,247,20.37
+Marca,1,Bottom-up,Red neuronal,0.0,2023-12-01,5,16,247,24.4
+Marca,1,Bottom-up,Red neuronal,0.0,2024-01-01,6,16,247,-4.24
+Marca,1,Bottom-up,Red neuronal,1.0,2023-08-01,1,16,247,1.24
+Marca,1,Bottom-up,Red neuronal,1.0,2023-09-01,2,16,247,2.58
+Marca,1,Bottom-up,Red neuronal,1.0,2023-10-01,3,16,247,3.89
+Marca,1,Bottom-up,Red neuronal,1.0,2023-11-01,4,16,247,6.84
+Marca,1,Bottom-up,Red neuronal,1.0,2023-12-01,5,16,247,13.29
+Marca,1,Bottom-up,Red neuronal,1.0,2024-01-01,6,16,247,-10.33
+Marca,1,Bottom-up,Red neuronal,2.0,2023-08-01,1,16,247,-13.84
+Marca,1,Bottom-up,Red neuronal,2.0,2023-09-01,2,16,247,5.88
+Marca,1,Bottom-up,Red neuronal,2.0,2023-10-01,3,16,247,8.23
+Marca,1,Bottom-up,Red neuronal,2.0,2023-11-01,4,16,247,17.41
+Marca,1,Bottom-up,Red neuronal,2.0,2023-12-01,5,16,247,14.17
+Marca,1,Bottom-up,Red neuronal,2.0,2024-01-01,6,16,247,-10.65
+Marca,1,Bottom-up,Red neuronal,3.0,2023-08-01,1,16,247,3.35
+Marca,1,Bottom-up,Red neuronal,3.0,2023-09-01,2,16,247,0.5
+Marca,1,Bottom-up,Red neuronal,3.0,2023-10-01,3,16,247,5.45
+Marca,1,Bottom-up,Red neuronal,3.0,2023-11-01,4,16,247,13.98
+Marca,1,Bottom-up,Red neuronal,3.0,2023-12-01,5,16,247,2.02
+Marca,1,Bottom-up,Red neuronal,3.0,2024-01-01,6,16,247,-7.08
+Marca,1,Bottom-up,Red neuronal,4.0,2023-08-01,1,16,247,12.51
+Marca,1,Bottom-up,Red neuronal,4.0,2023-09-01,2,16,247,16.3
+Marca,1,Bottom-up,Red neuronal,4.0,2023-10-01,3,16,247,15.44
+Marca,1,Bottom-up,Red neuronal,4.0,2023-11-01,4,16,247,9.93
+Marca,1,Bottom-up,Red neuronal,4.0,2023-12-01,5,16,247,13.02
+Marca,1,Bottom-up,Red neuronal,4.0,2024-01-01,6,16,247,-13.42
+Marca,1,Bottom-up,Red neuronal,5.0,2023-08-01,1,16,247,7.64
+Marca,1,Bottom-up,Red neuronal,5.0,2023-09-01,2,16,247,16.03
+Marca,1,Bottom-up,Red neuronal,5.0,2023-10-01,3,16,247,18.23
+Marca,1,Bottom-up,Red neuronal,5.0,2023-11-01,4,16,247,26.57
+Marca,1,Bottom-up,Red neuronal,5.0,2023-12-01,5,16,247,24.3
+Marca,1,Bottom-up,Red neuronal,5.0,2024-01-01,6,16,247,7.2
+Marca,1,Bottom-up,Red neuronal,6.0,2023-08-01,1,16,247,0.36
+Marca,1,Bottom-up,Red neuronal,6.0,2023-09-01,2,16,247,-6.06
+Marca,1,Bottom-up,Red neuronal,6.0,2023-10-01,3,16,247,1.25
+Marca,1,Bottom-up,Red neuronal,6.0,2023-11-01,4,16,247,-4.59
+Marca,1,Bottom-up,Red neuronal,6.0,2023-12-01,5,16,247,-0.97
+Marca,1,Bottom-up,Red neuronal,6.0,2024-01-01,6,16,247,-14.66
+Marca,1,Bottom-up,Red neuronal,7.0,2023-08-01,1,16,247,-10.22
+Marca,1,Bottom-up,Red neuronal,7.0,2023-09-01,2,16,247,5.1
+Marca,1,Bottom-up,Red neuronal,7.0,2023-10-01,3,16,247,13.2
+Marca,1,Bottom-up,Red neuronal,7.0,2023-11-01,4,16,247,27.58
+Marca,1,Bottom-up,Red neuronal,7.0,2023-12-01,5,16,247,19.98
+Marca,1,Bottom-up,Red neuronal,7.0,2024-01-01,6,16,247,-9.95
+Marca,1,Bottom-up,Red neuronal,8.0,2023-08-01,1,16,247,4.23
+Marca,1,Bottom-up,Red neuronal,8.0,2023-09-01,2,16,247,5.41
+Marca,1,Bottom-up,Red neuronal,8.0,2023-10-01,3,16,247,9.39
+Marca,1,Bottom-up,Red neuronal,8.0,2023-11-01,4,16,247,5.98
+Marca,1,Bottom-up,Red neuronal,8.0,2023-12-01,5,16,247,23.19
+Marca,1,Bottom-up,Red neuronal,8.0,2024-01-01,6,16,247,-10.43
+Marca,1,Bottom-up,Red neuronal,9.0,2023-08-01,1,16,247,-5.1
+Marca,1,Bottom-up,Red neuronal,9.0,2023-09-01,2,16,247,-0.54
+Marca,1,Bottom-up,Red neuronal,9.0,2023-10-01,3,16,247,3.14
+Marca,1,Bottom-up,Red neuronal,9.0,2023-11-01,4,16,247,0.3
+Marca,1,Bottom-up,Red neuronal,9.0,2023-12-01,5,16,247,-1.93
+Marca,1,Bottom-up,Red neuronal,9.0,2024-01-01,6,16,247,-17.2
+Marca,1,Panel global,Red neuronal,0.0,2023-08-01,1,16,247,-2.82
+Marca,1,Panel global,Red neuronal,0.0,2023-09-01,2,16,247,6.99
+Marca,1,Panel global,Red neuronal,0.0,2023-10-01,3,16,247,10.72
+Marca,1,Panel global,Red neuronal,0.0,2023-11-01,4,16,247,10.23
+Marca,1,Panel global,Red neuronal,0.0,2023-12-01,5,16,247,7.04
+Marca,1,Panel global,Red neuronal,0.0,2024-01-01,6,16,247,-8.43
+Marca,1,Panel global,Red neuronal,1.0,2023-08-01,1,16,247,-3.05
+Marca,1,Panel global,Red neuronal,1.0,2023-09-01,2,16,247,4.08
+Marca,1,Panel global,Red neuronal,1.0,2023-10-01,3,16,247,4.95
+Marca,1,Panel global,Red neuronal,1.0,2023-11-01,4,16,247,4.73
+Marca,1,Panel global,Red neuronal,1.0,2023-12-01,5,16,247,1.42
+Marca,1,Panel global,Red neuronal,1.0,2024-01-01,6,16,247,-12.07
+Marca,1,Panel global,Red neuronal,2.0,2023-08-01,1,16,247,-3.94
+Marca,1,Panel global,Red neuronal,2.0,2023-09-01,2,16,247,1.9
+Marca,1,Panel global,Red neuronal,2.0,2023-10-01,3,16,247,3.78
+Marca,1,Panel global,Red neuronal,2.0,2023-11-01,4,16,247,1.71
+Marca,1,Panel global,Red neuronal,2.0,2023-12-01,5,16,247,-6.94
+Marca,1,Panel global,Red neuronal,2.0,2024-01-01,6,16,247,-20.93
+Marca,1,Panel global,Red neuronal,3.0,2023-08-01,1,16,247,-0.79
+Marca,1,Panel global,Red neuronal,3.0,2023-09-01,2,16,247,7.73
+Marca,1,Panel global,Red neuronal,3.0,2023-10-01,3,16,247,11.58
+Marca,1,Panel global,Red neuronal,3.0,2023-11-01,4,16,247,10.25
+Marca,1,Panel global,Red neuronal,3.0,2023-12-01,5,16,247,3.49
+Marca,1,Panel global,Red neuronal,3.0,2024-01-01,6,16,247,-10.87
+Marca,1,Panel global,Red neuronal,4.0,2023-08-01,1,16,247,-2.35
+Marca,1,Panel global,Red neuronal,4.0,2023-09-01,2,16,247,4.74
+Marca,1,Panel global,Red neuronal,4.0,2023-10-01,3,16,247,5.99
+Marca,1,Panel global,Red neuronal,4.0,2023-11-01,4,16,247,3.24
+Marca,1,Panel global,Red neuronal,4.0,2023-12-01,5,16,247,0.45
+Marca,1,Panel global,Red neuronal,4.0,2024-01-01,6,16,247,-13.02
+Marca,1,Panel global,Red neuronal,5.0,2023-08-01,1,16,247,-4.42
+Marca,1,Panel global,Red neuronal,5.0,2023-09-01,2,16,247,4.94
+Marca,1,Panel global,Red neuronal,5.0,2023-10-01,3,16,247,7.32
+Marca,1,Panel global,Red neuronal,5.0,2023-11-01,4,16,247,6.15
+Marca,1,Panel global,Red neuronal,5.0,2023-12-01,5,16,247,3.06
+Marca,1,Panel global,Red neuronal,5.0,2024-01-01,6,16,247,-11.51
+Marca,1,Panel global,Red neuronal,6.0,2023-08-01,1,16,247,-0.54
+Marca,1,Panel global,Red neuronal,6.0,2023-09-01,2,16,247,8.9
+Marca,1,Panel global,Red neuronal,6.0,2023-10-01,3,16,247,12.92
+Marca,1,Panel global,Red neuronal,6.0,2023-11-01,4,16,247,14.15
+Marca,1,Panel global,Red neuronal,6.0,2023-12-01,5,16,247,5.9
+Marca,1,Panel global,Red neuronal,6.0,2024-01-01,6,16,247,-7.4
+Marca,1,Panel global,Red neuronal,7.0,2023-08-01,1,16,247,-0.98
+Marca,1,Panel global,Red neuronal,7.0,2023-09-01,2,16,247,5.61
+Marca,1,Panel global,Red neuronal,7.0,2023-10-01,3,16,247,8.5
+Marca,1,Panel global,Red neuronal,7.0,2023-11-01,4,16,247,8.3
+Marca,1,Panel global,Red neuronal,7.0,2023-12-01,5,16,247,5.03
+Marca,1,Panel global,Red neuronal,7.0,2024-01-01,6,16,247,-9.05
+Marca,1,Panel global,Red neuronal,8.0,2023-08-01,1,16,247,-3.03
+Marca,1,Panel global,Red neuronal,8.0,2023-09-01,2,16,247,6.02
+Marca,1,Panel global,Red neuronal,8.0,2023-10-01,3,16,247,9.46
+Marca,1,Panel global,Red neuronal,8.0,2023-11-01,4,16,247,9.54
+Marca,1,Panel global,Red neuronal,8.0,2023-12-01,5,16,247,1.93
+Marca,1,Panel global,Red neuronal,8.0,2024-01-01,6,16,247,-12.0
+Marca,1,Panel global,Red neuronal,9.0,2023-08-01,1,16,247,-2.89
+Marca,1,Panel global,Red neuronal,9.0,2023-09-01,2,16,247,4.29
+Marca,1,Panel global,Red neuronal,9.0,2023-10-01,3,16,247,6.21
+Marca,1,Panel global,Red neuronal,9.0,2023-11-01,4,16,247,3.81
+Marca,1,Panel global,Red neuronal,9.0,2023-12-01,5,16,247,-3.07
+Marca,1,Panel global,Red neuronal,9.0,2024-01-01,6,16,247,-16.26
+Marca,2,Agregado,SARIMA,,2024-02-01,1,16,247,9.57
+Marca,2,Agregado,SARIMA,,2024-03-01,2,16,247,12.01
+Marca,2,Agregado,SARIMA,,2024-04-01,3,16,247,20.94
+Marca,2,Agregado,SARIMA,,2024-05-01,4,16,247,3.63
+Marca,2,Agregado,SARIMA,,2024-06-01,5,16,247,-6.92
+Marca,2,Agregado,SARIMA,,2024-07-01,6,16,247,-10.25
+Marca,2,Bottom-up,SARIMA,,2024-02-01,1,16,247,12.02
+Marca,2,Bottom-up,SARIMA,,2024-03-01,2,16,247,13.83
+Marca,2,Bottom-up,SARIMA,,2024-04-01,3,16,247,22.09
+Marca,2,Bottom-up,SARIMA,,2024-05-01,4,16,247,4.4
+Marca,2,Bottom-up,SARIMA,,2024-06-01,5,16,247,-9.2
+Marca,2,Bottom-up,SARIMA,,2024-07-01,6,16,247,-13.12
+Marca,2,Agregado,Prophet,,2024-02-01,1,16,247,12.48
+Marca,2,Agregado,Prophet,,2024-03-01,2,16,247,18.31
+Marca,2,Agregado,Prophet,,2024-04-01,3,16,247,28.22
+Marca,2,Agregado,Prophet,,2024-05-01,4,16,247,9.38
+Marca,2,Agregado,Prophet,,2024-06-01,5,16,247,-9.6
+Marca,2,Agregado,Prophet,,2024-07-01,6,16,247,-14.74
+Marca,2,Bottom-up,Prophet,,2024-02-01,1,16,247,15.2
+Marca,2,Bottom-up,Prophet,,2024-03-01,2,16,247,19.66
+Marca,2,Bottom-up,Prophet,,2024-04-01,3,16,247,30.22
+Marca,2,Bottom-up,Prophet,,2024-05-01,4,16,247,11.44
+Marca,2,Bottom-up,Prophet,,2024-06-01,5,16,247,-6.54
+Marca,2,Bottom-up,Prophet,,2024-07-01,6,16,247,-10.87
+Marca,2,Agregado,Holt-Winters,,2024-02-01,1,16,247,15.35
+Marca,2,Agregado,Holt-Winters,,2024-03-01,2,16,247,20.19
+Marca,2,Agregado,Holt-Winters,,2024-04-01,3,16,247,30.62
+Marca,2,Agregado,Holt-Winters,,2024-05-01,4,16,247,12.73
+Marca,2,Agregado,Holt-Winters,,2024-06-01,5,16,247,-6.44
+Marca,2,Agregado,Holt-Winters,,2024-07-01,6,16,247,-13.0
+Marca,2,Bottom-up,Holt-Winters,,2024-02-01,1,16,247,18.44
+Marca,2,Bottom-up,Holt-Winters,,2024-03-01,2,16,247,22.89
+Marca,2,Bottom-up,Holt-Winters,,2024-04-01,3,16,247,33.56
+Marca,2,Bottom-up,Holt-Winters,,2024-05-01,4,16,247,14.6
+Marca,2,Bottom-up,Holt-Winters,,2024-06-01,5,16,247,-4.59
+Marca,2,Bottom-up,Holt-Winters,,2024-07-01,6,16,247,-11.71
+Marca,2,Agregado,XGBoost,,2024-02-01,1,16,247,35.49
+Marca,2,Agregado,XGBoost,,2024-03-01,2,16,247,9.36
+Marca,2,Agregado,XGBoost,,2024-04-01,3,16,247,17.32
+Marca,2,Agregado,XGBoost,,2024-05-01,4,16,247,2.87
+Marca,2,Agregado,XGBoost,,2024-06-01,5,16,247,-10.3
+Marca,2,Agregado,XGBoost,,2024-07-01,6,16,247,-6.22
+Marca,2,Bottom-up,XGBoost,,2024-02-01,1,16,247,14.96
+Marca,2,Bottom-up,XGBoost,,2024-03-01,2,16,247,11.81
+Marca,2,Bottom-up,XGBoost,,2024-04-01,3,16,247,23.91
+Marca,2,Bottom-up,XGBoost,,2024-05-01,4,16,247,8.01
+Marca,2,Bottom-up,XGBoost,,2024-06-01,5,16,247,-11.93
+Marca,2,Bottom-up,XGBoost,,2024-07-01,6,16,247,-17.64
+Marca,2,Panel global,XGBoost,,2024-02-01,1,16,247,14.6
+Marca,2,Panel global,XGBoost,,2024-03-01,2,16,247,16.92
+Marca,2,Panel global,XGBoost,,2024-04-01,3,16,247,28.77
+Marca,2,Panel global,XGBoost,,2024-05-01,4,16,247,13.3
+Marca,2,Panel global,XGBoost,,2024-06-01,5,16,247,-7.64
+Marca,2,Panel global,XGBoost,,2024-07-01,6,16,247,-16.07
+Marca,2,Agregado,Random Forest,,2024-02-01,1,16,247,25.5
+Marca,2,Agregado,Random Forest,,2024-03-01,2,16,247,13.77
+Marca,2,Agregado,Random Forest,,2024-04-01,3,16,247,24.6
+Marca,2,Agregado,Random Forest,,2024-05-01,4,16,247,6.46
+Marca,2,Agregado,Random Forest,,2024-06-01,5,16,247,-7.47
+Marca,2,Agregado,Random Forest,,2024-07-01,6,16,247,-11.63
+Marca,2,Bottom-up,Random Forest,,2024-02-01,1,16,247,17.88
+Marca,2,Bottom-up,Random Forest,,2024-03-01,2,16,247,15.74
+Marca,2,Bottom-up,Random Forest,,2024-04-01,3,16,247,24.61
+Marca,2,Bottom-up,Random Forest,,2024-05-01,4,16,247,7.62
+Marca,2,Bottom-up,Random Forest,,2024-06-01,5,16,247,-9.39
+Marca,2,Bottom-up,Random Forest,,2024-07-01,6,16,247,-16.51
+Marca,2,Panel global,Random Forest,,2024-02-01,1,16,247,19.91
+Marca,2,Panel global,Random Forest,,2024-03-01,2,16,247,17.48
+Marca,2,Panel global,Random Forest,,2024-04-01,3,16,247,28.07
+Marca,2,Panel global,Random Forest,,2024-05-01,4,16,247,10.28
+Marca,2,Panel global,Random Forest,,2024-06-01,5,16,247,-7.79
+Marca,2,Panel global,Random Forest,,2024-07-01,6,16,247,-14.99
+Marca,2,Agregado,Red neuronal,0.0,2024-02-01,1,16,247,9.03
+Marca,2,Agregado,Red neuronal,0.0,2024-03-01,2,16,247,18.44
+Marca,2,Agregado,Red neuronal,0.0,2024-04-01,3,16,247,-5.39
+Marca,2,Agregado,Red neuronal,0.0,2024-05-01,4,16,247,25.86
+Marca,2,Agregado,Red neuronal,0.0,2024-06-01,5,16,247,-29.99
+Marca,2,Agregado,Red neuronal,0.0,2024-07-01,6,16,247,-36.97
+Marca,2,Agregado,Red neuronal,1.0,2024-02-01,1,16,247,-0.03
+Marca,2,Agregado,Red neuronal,1.0,2024-03-01,2,16,247,-4.44
+Marca,2,Agregado,Red neuronal,1.0,2024-04-01,3,16,247,33.79
+Marca,2,Agregado,Red neuronal,1.0,2024-05-01,4,16,247,0.58
+Marca,2,Agregado,Red neuronal,1.0,2024-06-01,5,16,247,-29.22
+Marca,2,Agregado,Red neuronal,1.0,2024-07-01,6,16,247,-12.76
+Marca,2,Agregado,Red neuronal,2.0,2024-02-01,1,16,247,2.42
+Marca,2,Agregado,Red neuronal,2.0,2024-03-01,2,16,247,4.22
+Marca,2,Agregado,Red neuronal,2.0,2024-04-01,3,16,247,28.67
+Marca,2,Agregado,Red neuronal,2.0,2024-05-01,4,16,247,2.14
+Marca,2,Agregado,Red neuronal,2.0,2024-06-01,5,16,247,-11.68
+Marca,2,Agregado,Red neuronal,2.0,2024-07-01,6,16,247,-25.78
+Marca,2,Agregado,Red neuronal,3.0,2024-02-01,1,16,247,19.42
+Marca,2,Agregado,Red neuronal,3.0,2024-03-01,2,16,247,-2.62
+Marca,2,Agregado,Red neuronal,3.0,2024-04-01,3,16,247,17.85
+Marca,2,Agregado,Red neuronal,3.0,2024-05-01,4,16,247,2.07
+Marca,2,Agregado,Red neuronal,3.0,2024-06-01,5,16,247,-7.53
+Marca,2,Agregado,Red neuronal,3.0,2024-07-01,6,16,247,-30.4
+Marca,2,Agregado,Red neuronal,4.0,2024-02-01,1,16,247,0.05
+Marca,2,Agregado,Red neuronal,4.0,2024-03-01,2,16,247,7.84
+Marca,2,Agregado,Red neuronal,4.0,2024-04-01,3,16,247,34.14
+Marca,2,Agregado,Red neuronal,4.0,2024-05-01,4,16,247,25.16
+Marca,2,Agregado,Red neuronal,4.0,2024-06-01,5,16,247,-12.66
+Marca,2,Agregado,Red neuronal,4.0,2024-07-01,6,16,247,-53.79
+Marca,2,Agregado,Red neuronal,5.0,2024-02-01,1,16,247,11.92
+Marca,2,Agregado,Red neuronal,5.0,2024-03-01,2,16,247,20.96
+Marca,2,Agregado,Red neuronal,5.0,2024-04-01,3,16,247,34.34
+Marca,2,Agregado,Red neuronal,5.0,2024-05-01,4,16,247,12.2
+Marca,2,Agregado,Red neuronal,5.0,2024-06-01,5,16,247,-9.71
+Marca,2,Agregado,Red neuronal,5.0,2024-07-01,6,16,247,-10.43
+Marca,2,Agregado,Red neuronal,6.0,2024-02-01,1,16,247,0.81
+Marca,2,Agregado,Red neuronal,6.0,2024-03-01,2,16,247,2.38
+Marca,2,Agregado,Red neuronal,6.0,2024-04-01,3,16,247,-3.15
+Marca,2,Agregado,Red neuronal,6.0,2024-05-01,4,16,247,-6.24
+Marca,2,Agregado,Red neuronal,6.0,2024-06-01,5,16,247,-27.11
+Marca,2,Agregado,Red neuronal,6.0,2024-07-01,6,16,247,-26.7
+Marca,2,Agregado,Red neuronal,7.0,2024-02-01,1,16,247,25.77
+Marca,2,Agregado,Red neuronal,7.0,2024-03-01,2,16,247,13.61
+Marca,2,Agregado,Red neuronal,7.0,2024-04-01,3,16,247,23.94
+Marca,2,Agregado,Red neuronal,7.0,2024-05-01,4,16,247,-9.61
+Marca,2,Agregado,Red neuronal,7.0,2024-06-01,5,16,247,-39.29
+Marca,2,Agregado,Red neuronal,7.0,2024-07-01,6,16,247,-35.31
+Marca,2,Agregado,Red neuronal,8.0,2024-02-01,1,16,247,26.65
+Marca,2,Agregado,Red neuronal,8.0,2024-03-01,2,16,247,9.97
+Marca,2,Agregado,Red neuronal,8.0,2024-04-01,3,16,247,28.61
+Marca,2,Agregado,Red neuronal,8.0,2024-05-01,4,16,247,5.03
+Marca,2,Agregado,Red neuronal,8.0,2024-06-01,5,16,247,-5.92
+Marca,2,Agregado,Red neuronal,8.0,2024-07-01,6,16,247,-14.3
+Marca,2,Agregado,Red neuronal,9.0,2024-02-01,1,16,247,0.33
+Marca,2,Agregado,Red neuronal,9.0,2024-03-01,2,16,247,8.01
+Marca,2,Agregado,Red neuronal,9.0,2024-04-01,3,16,247,19.19
+Marca,2,Agregado,Red neuronal,9.0,2024-05-01,4,16,247,-5.84
+Marca,2,Agregado,Red neuronal,9.0,2024-06-01,5,16,247,-22.16
+Marca,2,Agregado,Red neuronal,9.0,2024-07-01,6,16,247,-30.89
+Marca,2,Bottom-up,Red neuronal,0.0,2024-02-01,1,16,247,9.67
+Marca,2,Bottom-up,Red neuronal,0.0,2024-03-01,2,16,247,14.91
+Marca,2,Bottom-up,Red neuronal,0.0,2024-04-01,3,16,247,18.49
+Marca,2,Bottom-up,Red neuronal,0.0,2024-05-01,4,16,247,8.23
+Marca,2,Bottom-up,Red neuronal,0.0,2024-06-01,5,16,247,-20.81
+Marca,2,Bottom-up,Red neuronal,0.0,2024-07-01,6,16,247,-22.76
+Marca,2,Bottom-up,Red neuronal,1.0,2024-02-01,1,16,247,2.38
+Marca,2,Bottom-up,Red neuronal,1.0,2024-03-01,2,16,247,7.27
+Marca,2,Bottom-up,Red neuronal,1.0,2024-04-01,3,16,247,29.87
+Marca,2,Bottom-up,Red neuronal,1.0,2024-05-01,4,16,247,3.69
+Marca,2,Bottom-up,Red neuronal,1.0,2024-06-01,5,16,247,-18.73
+Marca,2,Bottom-up,Red neuronal,1.0,2024-07-01,6,16,247,-18.48
+Marca,2,Bottom-up,Red neuronal,2.0,2024-02-01,1,16,247,-0.15
+Marca,2,Bottom-up,Red neuronal,2.0,2024-03-01,2,16,247,15.49
+Marca,2,Bottom-up,Red neuronal,2.0,2024-04-01,3,16,247,31.01
+Marca,2,Bottom-up,Red neuronal,2.0,2024-05-01,4,16,247,17.28
+Marca,2,Bottom-up,Red neuronal,2.0,2024-06-01,5,16,247,-6.93
+Marca,2,Bottom-up,Red neuronal,2.0,2024-07-01,6,16,247,-17.52
+Marca,2,Bottom-up,Red neuronal,3.0,2024-02-01,1,16,247,18.75
+Marca,2,Bottom-up,Red neuronal,3.0,2024-03-01,2,16,247,13.76
+Marca,2,Bottom-up,Red neuronal,3.0,2024-04-01,3,16,247,28.84
+Marca,2,Bottom-up,Red neuronal,3.0,2024-05-01,4,16,247,21.69
+Marca,2,Bottom-up,Red neuronal,3.0,2024-06-01,5,16,247,5.04
+Marca,2,Bottom-up,Red neuronal,3.0,2024-07-01,6,16,247,-7.47
+Marca,2,Bottom-up,Red neuronal,4.0,2024-02-01,1,16,247,6.62
+Marca,2,Bottom-up,Red neuronal,4.0,2024-03-01,2,16,247,9.07
+Marca,2,Bottom-up,Red neuronal,4.0,2024-04-01,3,16,247,25.88
+Marca,2,Bottom-up,Red neuronal,4.0,2024-05-01,4,16,247,12.94
+Marca,2,Bottom-up,Red neuronal,4.0,2024-06-01,5,16,247,-13.77
+Marca,2,Bottom-up,Red neuronal,4.0,2024-07-01,6,16,247,-19.32
+Marca,2,Bottom-up,Red neuronal,5.0,2024-02-01,1,16,247,23.34
+Marca,2,Bottom-up,Red neuronal,5.0,2024-03-01,2,16,247,22.33
+Marca,2,Bottom-up,Red neuronal,5.0,2024-04-01,3,16,247,25.3
+Marca,2,Bottom-up,Red neuronal,5.0,2024-05-01,4,16,247,2.0
+Marca,2,Bottom-up,Red neuronal,5.0,2024-06-01,5,16,247,-10.61
+Marca,2,Bottom-up,Red neuronal,5.0,2024-07-01,6,16,247,-7.4
+Marca,2,Bottom-up,Red neuronal,6.0,2024-02-01,1,16,247,10.5
+Marca,2,Bottom-up,Red neuronal,6.0,2024-03-01,2,16,247,14.11
+Marca,2,Bottom-up,Red neuronal,6.0,2024-04-01,3,16,247,13.49
+Marca,2,Bottom-up,Red neuronal,6.0,2024-05-01,4,16,247,-0.31
+Marca,2,Bottom-up,Red neuronal,6.0,2024-06-01,5,16,247,-17.45
+Marca,2,Bottom-up,Red neuronal,6.0,2024-07-01,6,16,247,-21.38
+Marca,2,Bottom-up,Red neuronal,7.0,2024-02-01,1,16,247,12.44
+Marca,2,Bottom-up,Red neuronal,7.0,2024-03-01,2,16,247,18.79
+Marca,2,Bottom-up,Red neuronal,7.0,2024-04-01,3,16,247,40.21
+Marca,2,Bottom-up,Red neuronal,7.0,2024-05-01,4,16,247,13.12
+Marca,2,Bottom-up,Red neuronal,7.0,2024-06-01,5,16,247,1.22
+Marca,2,Bottom-up,Red neuronal,7.0,2024-07-01,6,16,247,11.37
+Marca,2,Bottom-up,Red neuronal,8.0,2024-02-01,1,16,247,5.06
+Marca,2,Bottom-up,Red neuronal,8.0,2024-03-01,2,16,247,10.01
+Marca,2,Bottom-up,Red neuronal,8.0,2024-04-01,3,16,247,22.71
+Marca,2,Bottom-up,Red neuronal,8.0,2024-05-01,4,16,247,7.35
+Marca,2,Bottom-up,Red neuronal,8.0,2024-06-01,5,16,247,-12.54
+Marca,2,Bottom-up,Red neuronal,8.0,2024-07-01,6,16,247,-12.78
+Marca,2,Bottom-up,Red neuronal,9.0,2024-02-01,1,16,247,7.45
+Marca,2,Bottom-up,Red neuronal,9.0,2024-03-01,2,16,247,11.53
+Marca,2,Bottom-up,Red neuronal,9.0,2024-04-01,3,16,247,25.69
+Marca,2,Bottom-up,Red neuronal,9.0,2024-05-01,4,16,247,5.61
+Marca,2,Bottom-up,Red neuronal,9.0,2024-06-01,5,16,247,-11.31
+Marca,2,Bottom-up,Red neuronal,9.0,2024-07-01,6,16,247,-19.45
+Marca,2,Panel global,Red neuronal,0.0,2024-02-01,1,16,247,16.21
+Marca,2,Panel global,Red neuronal,0.0,2024-03-01,2,16,247,28.58
+Marca,2,Panel global,Red neuronal,0.0,2024-04-01,3,16,247,42.95
+Marca,2,Panel global,Red neuronal,0.0,2024-05-01,4,16,247,22.24
+Marca,2,Panel global,Red neuronal,0.0,2024-06-01,5,16,247,-5.6
+Marca,2,Panel global,Red neuronal,0.0,2024-07-01,6,16,247,-14.39
+Marca,2,Panel global,Red neuronal,1.0,2024-02-01,1,16,247,16.66
+Marca,2,Panel global,Red neuronal,1.0,2024-03-01,2,16,247,22.37
+Marca,2,Panel global,Red neuronal,1.0,2024-04-01,3,16,247,29.85
+Marca,2,Panel global,Red neuronal,1.0,2024-05-01,4,16,247,12.55
+Marca,2,Panel global,Red neuronal,1.0,2024-06-01,5,16,247,-9.73
+Marca,2,Panel global,Red neuronal,1.0,2024-07-01,6,16,247,-18.86
+Marca,2,Panel global,Red neuronal,2.0,2024-02-01,1,16,247,13.27
+Marca,2,Panel global,Red neuronal,2.0,2024-03-01,2,16,247,16.9
+Marca,2,Panel global,Red neuronal,2.0,2024-04-01,3,16,247,29.45
+Marca,2,Panel global,Red neuronal,2.0,2024-05-01,4,16,247,12.22
+Marca,2,Panel global,Red neuronal,2.0,2024-06-01,5,16,247,-10.04
+Marca,2,Panel global,Red neuronal,2.0,2024-07-01,6,16,247,-19.57
+Marca,2,Panel global,Red neuronal,3.0,2024-02-01,1,16,247,17.84
+Marca,2,Panel global,Red neuronal,3.0,2024-03-01,2,16,247,19.48
+Marca,2,Panel global,Red neuronal,3.0,2024-04-01,3,16,247,32.98
+Marca,2,Panel global,Red neuronal,3.0,2024-05-01,4,16,247,16.4
+Marca,2,Panel global,Red neuronal,3.0,2024-06-01,5,16,247,-6.41
+Marca,2,Panel global,Red neuronal,3.0,2024-07-01,6,16,247,-17.68
+Marca,2,Panel global,Red neuronal,4.0,2024-02-01,1,16,247,14.91
+Marca,2,Panel global,Red neuronal,4.0,2024-03-01,2,16,247,18.25
+Marca,2,Panel global,Red neuronal,4.0,2024-04-01,3,16,247,31.06
+Marca,2,Panel global,Red neuronal,4.0,2024-05-01,4,16,247,12.21
+Marca,2,Panel global,Red neuronal,4.0,2024-06-01,5,16,247,-10.9
+Marca,2,Panel global,Red neuronal,4.0,2024-07-01,6,16,247,-18.87
+Marca,2,Panel global,Red neuronal,5.0,2024-02-01,1,16,247,17.81
+Marca,2,Panel global,Red neuronal,5.0,2024-03-01,2,16,247,24.66
+Marca,2,Panel global,Red neuronal,5.0,2024-04-01,3,16,247,32.06
+Marca,2,Panel global,Red neuronal,5.0,2024-05-01,4,16,247,13.33
+Marca,2,Panel global,Red neuronal,5.0,2024-06-01,5,16,247,-8.04
+Marca,2,Panel global,Red neuronal,5.0,2024-07-01,6,16,247,-15.31
+Marca,2,Panel global,Red neuronal,6.0,2024-02-01,1,16,247,12.49
+Marca,2,Panel global,Red neuronal,6.0,2024-03-01,2,16,247,16.73
+Marca,2,Panel global,Red neuronal,6.0,2024-04-01,3,16,247,27.67
+Marca,2,Panel global,Red neuronal,6.0,2024-05-01,4,16,247,11.61
+Marca,2,Panel global,Red neuronal,6.0,2024-06-01,5,16,247,-9.22
+Marca,2,Panel global,Red neuronal,6.0,2024-07-01,6,16,247,-19.03
+Marca,2,Panel global,Red neuronal,7.0,2024-02-01,1,16,247,17.1
+Marca,2,Panel global,Red neuronal,7.0,2024-03-01,2,16,247,23.5
+Marca,2,Panel global,Red neuronal,7.0,2024-04-01,3,16,247,34.81
+Marca,2,Panel global,Red neuronal,7.0,2024-05-01,4,16,247,16.16
+Marca,2,Panel global,Red neuronal,7.0,2024-06-01,5,16,247,-6.81
+Marca,2,Panel global,Red neuronal,7.0,2024-07-01,6,16,247,-13.71
+Marca,2,Panel global,Red neuronal,8.0,2024-02-01,1,16,247,18.14
+Marca,2,Panel global,Red neuronal,8.0,2024-03-01,2,16,247,25.83
+Marca,2,Panel global,Red neuronal,8.0,2024-04-01,3,16,247,41.15
+Marca,2,Panel global,Red neuronal,8.0,2024-05-01,4,16,247,21.44
+Marca,2,Panel global,Red neuronal,8.0,2024-06-01,5,16,247,-3.82
+Marca,2,Panel global,Red neuronal,8.0,2024-07-01,6,16,247,-10.83
+Marca,2,Panel global,Red neuronal,9.0,2024-02-01,1,16,247,15.95
+Marca,2,Panel global,Red neuronal,9.0,2024-03-01,2,16,247,20.95
+Marca,2,Panel global,Red neuronal,9.0,2024-04-01,3,16,247,31.49
+Marca,2,Panel global,Red neuronal,9.0,2024-05-01,4,16,247,12.83
+Marca,2,Panel global,Red neuronal,9.0,2024-06-01,5,16,247,-10.51
+Marca,2,Panel global,Red neuronal,9.0,2024-07-01,6,16,247,-20.12
+Marca,3,Agregado,SARIMA,,2024-08-01,1,16,247,7.49
+Marca,3,Agregado,SARIMA,,2024-09-01,2,16,247,15.2
+Marca,3,Agregado,SARIMA,,2024-10-01,3,16,247,12.16
+Marca,3,Agregado,SARIMA,,2024-11-01,4,16,247,11.68
+Marca,3,Agregado,SARIMA,,2024-12-01,5,16,247,4.42
+Marca,3,Agregado,SARIMA,,2025-01-01,6,16,247,10.24
+Marca,3,Bottom-up,SARIMA,,2024-08-01,1,16,247,8.35
+Marca,3,Bottom-up,SARIMA,,2024-09-01,2,16,247,18.04
+Marca,3,Bottom-up,SARIMA,,2024-10-01,3,16,247,14.97
+Marca,3,Bottom-up,SARIMA,,2024-11-01,4,16,247,14.16
+Marca,3,Bottom-up,SARIMA,,2024-12-01,5,16,247,5.22
+Marca,3,Bottom-up,SARIMA,,2025-01-01,6,16,247,9.44
+Marca,3,Agregado,Prophet,,2024-08-01,1,16,247,0.55
+Marca,3,Agregado,Prophet,,2024-09-01,2,16,247,14.73
+Marca,3,Agregado,Prophet,,2024-10-01,3,16,247,12.29
+Marca,3,Agregado,Prophet,,2024-11-01,4,16,247,10.47
+Marca,3,Agregado,Prophet,,2024-12-01,5,16,247,-1.65
+Marca,3,Agregado,Prophet,,2025-01-01,6,16,247,1.96
+Marca,3,Bottom-up,Prophet,,2024-08-01,1,16,247,2.39
+Marca,3,Bottom-up,Prophet,,2024-09-01,2,16,247,15.63
+Marca,3,Bottom-up,Prophet,,2024-10-01,3,16,247,12.39
+Marca,3,Bottom-up,Prophet,,2024-11-01,4,16,247,11.54
+Marca,3,Bottom-up,Prophet,,2024-12-01,5,16,247,1.57
+Marca,3,Bottom-up,Prophet,,2025-01-01,6,16,247,7.03
+Marca,3,Agregado,Holt-Winters,,2024-08-01,1,16,247,16.81
+Marca,3,Agregado,Holt-Winters,,2024-09-01,2,16,247,34.12
+Marca,3,Agregado,Holt-Winters,,2024-10-01,3,16,247,32.43
+Marca,3,Agregado,Holt-Winters,,2024-11-01,4,16,247,30.8
+Marca,3,Agregado,Holt-Winters,,2024-12-01,5,16,247,16.66
+Marca,3,Agregado,Holt-Winters,,2025-01-01,6,16,247,20.2
+Marca,3,Bottom-up,Holt-Winters,,2024-08-01,1,16,247,13.4
+Marca,3,Bottom-up,Holt-Winters,,2024-09-01,2,16,247,29.91
+Marca,3,Bottom-up,Holt-Winters,,2024-10-01,3,16,247,28.65
+Marca,3,Bottom-up,Holt-Winters,,2024-11-01,4,16,247,27.68
+Marca,3,Bottom-up,Holt-Winters,,2024-12-01,5,16,247,14.16
+Marca,3,Bottom-up,Holt-Winters,,2025-01-01,6,16,247,15.45
+Marca,3,Agregado,XGBoost,,2024-08-01,1,16,247,0.93
+Marca,3,Agregado,XGBoost,,2024-09-01,2,16,247,7.38
+Marca,3,Agregado,XGBoost,,2024-10-01,3,16,247,3.59
+Marca,3,Agregado,XGBoost,,2024-11-01,4,16,247,-1.26
+Marca,3,Agregado,XGBoost,,2024-12-01,5,16,247,-6.67
+Marca,3,Agregado,XGBoost,,2025-01-01,6,16,247,10.31
+Marca,3,Bottom-up,XGBoost,,2024-08-01,1,16,247,1.66
+Marca,3,Bottom-up,XGBoost,,2024-09-01,2,16,247,10.52
+Marca,3,Bottom-up,XGBoost,,2024-10-01,3,16,247,3.39
+Marca,3,Bottom-up,XGBoost,,2024-11-01,4,16,247,5.61
+Marca,3,Bottom-up,XGBoost,,2024-12-01,5,16,247,-3.8
+Marca,3,Bottom-up,XGBoost,,2025-01-01,6,16,247,-1.31
+Marca,3,Panel global,XGBoost,,2024-08-01,1,16,247,3.24
+Marca,3,Panel global,XGBoost,,2024-09-01,2,16,247,13.84
+Marca,3,Panel global,XGBoost,,2024-10-01,3,16,247,12.0
+Marca,3,Panel global,XGBoost,,2024-11-01,4,16,247,9.88
+Marca,3,Panel global,XGBoost,,2024-12-01,5,16,247,-2.29
+Marca,3,Panel global,XGBoost,,2025-01-01,6,16,247,-6.67
+Marca,3,Agregado,Random Forest,,2024-08-01,1,16,247,-1.74
+Marca,3,Agregado,Random Forest,,2024-09-01,2,16,247,5.2
+Marca,3,Agregado,Random Forest,,2024-10-01,3,16,247,-0.02
+Marca,3,Agregado,Random Forest,,2024-11-01,4,16,247,-1.76
+Marca,3,Agregado,Random Forest,,2024-12-01,5,16,247,-5.24
+Marca,3,Agregado,Random Forest,,2025-01-01,6,16,247,0.69
+Marca,3,Bottom-up,Random Forest,,2024-08-01,1,16,247,-0.6
+Marca,3,Bottom-up,Random Forest,,2024-09-01,2,16,247,10.09
+Marca,3,Bottom-up,Random Forest,,2024-10-01,3,16,247,4.34
+Marca,3,Bottom-up,Random Forest,,2024-11-01,4,16,247,5.02
+Marca,3,Bottom-up,Random Forest,,2024-12-01,5,16,247,-3.82
+Marca,3,Bottom-up,Random Forest,,2025-01-01,6,16,247,-5.61
+Marca,3,Panel global,Random Forest,,2024-08-01,1,16,247,2.54
+Marca,3,Panel global,Random Forest,,2024-09-01,2,16,247,13.79
+Marca,3,Panel global,Random Forest,,2024-10-01,3,16,247,9.53
+Marca,3,Panel global,Random Forest,,2024-11-01,4,16,247,8.47
+Marca,3,Panel global,Random Forest,,2024-12-01,5,16,247,-3.88
+Marca,3,Panel global,Random Forest,,2025-01-01,6,16,247,-4.58
+Marca,3,Agregado,Red neuronal,0.0,2024-08-01,1,16,247,-18.85
+Marca,3,Agregado,Red neuronal,0.0,2024-09-01,2,16,247,-19.86
+Marca,3,Agregado,Red neuronal,0.0,2024-10-01,3,16,247,-6.31
+Marca,3,Agregado,Red neuronal,0.0,2024-11-01,4,16,247,-4.43
+Marca,3,Agregado,Red neuronal,0.0,2024-12-01,5,16,247,-13.94
+Marca,3,Agregado,Red neuronal,0.0,2025-01-01,6,16,247,-25.5
+Marca,3,Agregado,Red neuronal,1.0,2024-08-01,1,16,247,6.4
+Marca,3,Agregado,Red neuronal,1.0,2024-09-01,2,16,247,6.49
+Marca,3,Agregado,Red neuronal,1.0,2024-10-01,3,16,247,21.02
+Marca,3,Agregado,Red neuronal,1.0,2024-11-01,4,16,247,12.33
+Marca,3,Agregado,Red neuronal,1.0,2024-12-01,5,16,247,-31.78
+Marca,3,Agregado,Red neuronal,1.0,2025-01-01,6,16,247,-2.24
+Marca,3,Agregado,Red neuronal,2.0,2024-08-01,1,16,247,-7.72
+Marca,3,Agregado,Red neuronal,2.0,2024-09-01,2,16,247,-1.61
+Marca,3,Agregado,Red neuronal,2.0,2024-10-01,3,16,247,-3.92
+Marca,3,Agregado,Red neuronal,2.0,2024-11-01,4,16,247,7.3
+Marca,3,Agregado,Red neuronal,2.0,2024-12-01,5,16,247,-11.57
+Marca,3,Agregado,Red neuronal,2.0,2025-01-01,6,16,247,-4.25
+Marca,3,Agregado,Red neuronal,3.0,2024-08-01,1,16,247,-3.86
+Marca,3,Agregado,Red neuronal,3.0,2024-09-01,2,16,247,-7.93
+Marca,3,Agregado,Red neuronal,3.0,2024-10-01,3,16,247,5.58
+Marca,3,Agregado,Red neuronal,3.0,2024-11-01,4,16,247,10.15
+Marca,3,Agregado,Red neuronal,3.0,2024-12-01,5,16,247,-10.19
+Marca,3,Agregado,Red neuronal,3.0,2025-01-01,6,16,247,-9.67
+Marca,3,Agregado,Red neuronal,4.0,2024-08-01,1,16,247,-8.66
+Marca,3,Agregado,Red neuronal,4.0,2024-09-01,2,16,247,-6.65
+Marca,3,Agregado,Red neuronal,4.0,2024-10-01,3,16,247,-29.79
+Marca,3,Agregado,Red neuronal,4.0,2024-11-01,4,16,247,-22.63
+Marca,3,Agregado,Red neuronal,4.0,2024-12-01,5,16,247,-10.04
+Marca,3,Agregado,Red neuronal,4.0,2025-01-01,6,16,247,-18.54
+Marca,3,Agregado,Red neuronal,5.0,2024-08-01,1,16,247,-4.44
+Marca,3,Agregado,Red neuronal,5.0,2024-09-01,2,16,247,26.5
+Marca,3,Agregado,Red neuronal,5.0,2024-10-01,3,16,247,-22.45
+Marca,3,Agregado,Red neuronal,5.0,2024-11-01,4,16,247,45.55
+Marca,3,Agregado,Red neuronal,5.0,2024-12-01,5,16,247,-16.5
+Marca,3,Agregado,Red neuronal,5.0,2025-01-01,6,16,247,29.82
+Marca,3,Agregado,Red neuronal,6.0,2024-08-01,1,16,247,-0.23
+Marca,3,Agregado,Red neuronal,6.0,2024-09-01,2,16,247,-0.44
+Marca,3,Agregado,Red neuronal,6.0,2024-10-01,3,16,247,-0.66
+Marca,3,Agregado,Red neuronal,6.0,2024-11-01,4,16,247,-0.37
+Marca,3,Agregado,Red neuronal,6.0,2024-12-01,5,16,247,-9.09
+Marca,3,Agregado,Red neuronal,6.0,2025-01-01,6,16,247,-3.0
+Marca,3,Agregado,Red neuronal,7.0,2024-08-01,1,16,247,-20.98
+Marca,3,Agregado,Red neuronal,7.0,2024-09-01,2,16,247,-15.58
+Marca,3,Agregado,Red neuronal,7.0,2024-10-01,3,16,247,-16.81
+Marca,3,Agregado,Red neuronal,7.0,2024-11-01,4,16,247,-20.13
+Marca,3,Agregado,Red neuronal,7.0,2024-12-01,5,16,247,3.35
+Marca,3,Agregado,Red neuronal,7.0,2025-01-01,6,16,247,-10.22
+Marca,3,Agregado,Red neuronal,8.0,2024-08-01,1,16,247,10.36
+Marca,3,Agregado,Red neuronal,8.0,2024-09-01,2,16,247,2.91
+Marca,3,Agregado,Red neuronal,8.0,2024-10-01,3,16,247,10.97
+Marca,3,Agregado,Red neuronal,8.0,2024-11-01,4,16,247,-14.84
+Marca,3,Agregado,Red neuronal,8.0,2024-12-01,5,16,247,10.3
+Marca,3,Agregado,Red neuronal,8.0,2025-01-01,6,16,247,-2.58
+Marca,3,Agregado,Red neuronal,9.0,2024-08-01,1,16,247,-4.69
+Marca,3,Agregado,Red neuronal,9.0,2024-09-01,2,16,247,-15.09
+Marca,3,Agregado,Red neuronal,9.0,2024-10-01,3,16,247,-17.04
+Marca,3,Agregado,Red neuronal,9.0,2024-11-01,4,16,247,-1.64
+Marca,3,Agregado,Red neuronal,9.0,2024-12-01,5,16,247,15.41
+Marca,3,Agregado,Red neuronal,9.0,2025-01-01,6,16,247,-6.12
+Marca,3,Bottom-up,Red neuronal,0.0,2024-08-01,1,16,247,-3.38
+Marca,3,Bottom-up,Red neuronal,0.0,2024-09-01,2,16,247,7.14
+Marca,3,Bottom-up,Red neuronal,0.0,2024-10-01,3,16,247,8.11
+Marca,3,Bottom-up,Red neuronal,0.0,2024-11-01,4,16,247,5.26
+Marca,3,Bottom-up,Red neuronal,0.0,2024-12-01,5,16,247,-8.73
+Marca,3,Bottom-up,Red neuronal,0.0,2025-01-01,6,16,247,-17.68
+Marca,3,Bottom-up,Red neuronal,1.0,2024-08-01,1,16,247,-0.83
+Marca,3,Bottom-up,Red neuronal,1.0,2024-09-01,2,16,247,13.58
+Marca,3,Bottom-up,Red neuronal,1.0,2024-10-01,3,16,247,22.22
+Marca,3,Bottom-up,Red neuronal,1.0,2024-11-01,4,16,247,18.75
+Marca,3,Bottom-up,Red neuronal,1.0,2024-12-01,5,16,247,-11.63
+Marca,3,Bottom-up,Red neuronal,1.0,2025-01-01,6,16,247,5.79
+Marca,3,Bottom-up,Red neuronal,2.0,2024-08-01,1,16,247,-11.83
+Marca,3,Bottom-up,Red neuronal,2.0,2024-09-01,2,16,247,9.99
+Marca,3,Bottom-up,Red neuronal,2.0,2024-10-01,3,16,247,3.5
+Marca,3,Bottom-up,Red neuronal,2.0,2024-11-01,4,16,247,10.38
+Marca,3,Bottom-up,Red neuronal,2.0,2024-12-01,5,16,247,-9.49
+Marca,3,Bottom-up,Red neuronal,2.0,2025-01-01,6,16,247,-6.98
+Marca,3,Bottom-up,Red neuronal,3.0,2024-08-01,1,16,247,1.58
+Marca,3,Bottom-up,Red neuronal,3.0,2024-09-01,2,16,247,2.51
+Marca,3,Bottom-up,Red neuronal,3.0,2024-10-01,3,16,247,8.43
+Marca,3,Bottom-up,Red neuronal,3.0,2024-11-01,4,16,247,16.11
+Marca,3,Bottom-up,Red neuronal,3.0,2024-12-01,5,16,247,3.14
+Marca,3,Bottom-up,Red neuronal,3.0,2025-01-01,6,16,247,3.84
+Marca,3,Bottom-up,Red neuronal,4.0,2024-08-01,1,16,247,-3.73
+Marca,3,Bottom-up,Red neuronal,4.0,2024-09-01,2,16,247,3.58
+Marca,3,Bottom-up,Red neuronal,4.0,2024-10-01,3,16,247,-4.53
+Marca,3,Bottom-up,Red neuronal,4.0,2024-11-01,4,16,247,0.74
+Marca,3,Bottom-up,Red neuronal,4.0,2024-12-01,5,16,247,-5.08
+Marca,3,Bottom-up,Red neuronal,4.0,2025-01-01,6,16,247,-12.77
+Marca,3,Bottom-up,Red neuronal,5.0,2024-08-01,1,16,247,3.08
+Marca,3,Bottom-up,Red neuronal,5.0,2024-09-01,2,16,247,20.76
+Marca,3,Bottom-up,Red neuronal,5.0,2024-10-01,3,16,247,11.49
+Marca,3,Bottom-up,Red neuronal,5.0,2024-11-01,4,16,247,16.18
+Marca,3,Bottom-up,Red neuronal,5.0,2024-12-01,5,16,247,2.27
+Marca,3,Bottom-up,Red neuronal,5.0,2025-01-01,6,16,247,12.1
+Marca,3,Bottom-up,Red neuronal,6.0,2024-08-01,1,16,247,2.0
+Marca,3,Bottom-up,Red neuronal,6.0,2024-09-01,2,16,247,11.73
+Marca,3,Bottom-up,Red neuronal,6.0,2024-10-01,3,16,247,3.86
+Marca,3,Bottom-up,Red neuronal,6.0,2024-11-01,4,16,247,6.85
+Marca,3,Bottom-up,Red neuronal,6.0,2024-12-01,5,16,247,-6.13
+Marca,3,Bottom-up,Red neuronal,6.0,2025-01-01,6,16,247,-4.79
+Marca,3,Bottom-up,Red neuronal,7.0,2024-08-01,1,16,247,-2.71
+Marca,3,Bottom-up,Red neuronal,7.0,2024-09-01,2,16,247,9.46
+Marca,3,Bottom-up,Red neuronal,7.0,2024-10-01,3,16,247,11.01
+Marca,3,Bottom-up,Red neuronal,7.0,2024-11-01,4,16,247,16.89
+Marca,3,Bottom-up,Red neuronal,7.0,2024-12-01,5,16,247,13.53
+Marca,3,Bottom-up,Red neuronal,7.0,2025-01-01,6,16,247,18.42
+Marca,3,Bottom-up,Red neuronal,8.0,2024-08-01,1,16,247,-0.38
+Marca,3,Bottom-up,Red neuronal,8.0,2024-09-01,2,16,247,6.91
+Marca,3,Bottom-up,Red neuronal,8.0,2024-10-01,3,16,247,1.89
+Marca,3,Bottom-up,Red neuronal,8.0,2024-11-01,4,16,247,6.28
+Marca,3,Bottom-up,Red neuronal,8.0,2024-12-01,5,16,247,-1.39
+Marca,3,Bottom-up,Red neuronal,8.0,2025-01-01,6,16,247,-6.07
+Marca,3,Bottom-up,Red neuronal,9.0,2024-08-01,1,16,247,3.83
+Marca,3,Bottom-up,Red neuronal,9.0,2024-09-01,2,16,247,6.29
+Marca,3,Bottom-up,Red neuronal,9.0,2024-10-01,3,16,247,1.02
+Marca,3,Bottom-up,Red neuronal,9.0,2024-11-01,4,16,247,0.16
+Marca,3,Bottom-up,Red neuronal,9.0,2024-12-01,5,16,247,0.46
+Marca,3,Bottom-up,Red neuronal,9.0,2025-01-01,6,16,247,-5.62
+Marca,3,Panel global,Red neuronal,0.0,2024-08-01,1,16,247,12.26
+Marca,3,Panel global,Red neuronal,0.0,2024-09-01,2,16,247,24.49
+Marca,3,Panel global,Red neuronal,0.0,2024-10-01,3,16,247,20.71
+Marca,3,Panel global,Red neuronal,0.0,2024-11-01,4,16,247,19.4
+Marca,3,Panel global,Red neuronal,0.0,2024-12-01,5,16,247,7.55
+Marca,3,Panel global,Red neuronal,0.0,2025-01-01,6,16,247,4.2
+Marca,3,Panel global,Red neuronal,1.0,2024-08-01,1,16,247,2.31
+Marca,3,Panel global,Red neuronal,1.0,2024-09-01,2,16,247,12.16
+Marca,3,Panel global,Red neuronal,1.0,2024-10-01,3,16,247,12.2
+Marca,3,Panel global,Red neuronal,1.0,2024-11-01,4,16,247,14.52
+Marca,3,Panel global,Red neuronal,1.0,2024-12-01,5,16,247,5.77
+Marca,3,Panel global,Red neuronal,1.0,2025-01-01,6,16,247,-4.39
+Marca,3,Panel global,Red neuronal,2.0,2024-08-01,1,16,247,8.43
+Marca,3,Panel global,Red neuronal,2.0,2024-09-01,2,16,247,21.83
+Marca,3,Panel global,Red neuronal,2.0,2024-10-01,3,16,247,20.82
+Marca,3,Panel global,Red neuronal,2.0,2024-11-01,4,16,247,19.97
+Marca,3,Panel global,Red neuronal,2.0,2024-12-01,5,16,247,8.15
+Marca,3,Panel global,Red neuronal,2.0,2025-01-01,6,16,247,6.26
+Marca,3,Panel global,Red neuronal,3.0,2024-08-01,1,16,247,5.76
+Marca,3,Panel global,Red neuronal,3.0,2024-09-01,2,16,247,13.61
+Marca,3,Panel global,Red neuronal,3.0,2024-10-01,3,16,247,13.9
+Marca,3,Panel global,Red neuronal,3.0,2024-11-01,4,16,247,14.76
+Marca,3,Panel global,Red neuronal,3.0,2024-12-01,5,16,247,3.18
+Marca,3,Panel global,Red neuronal,3.0,2025-01-01,6,16,247,-1.96
+Marca,3,Panel global,Red neuronal,4.0,2024-08-01,1,16,247,8.86
+Marca,3,Panel global,Red neuronal,4.0,2024-09-01,2,16,247,18.52
+Marca,3,Panel global,Red neuronal,4.0,2024-10-01,3,16,247,19.05
+Marca,3,Panel global,Red neuronal,4.0,2024-11-01,4,16,247,18.79
+Marca,3,Panel global,Red neuronal,4.0,2024-12-01,5,16,247,8.14
+Marca,3,Panel global,Red neuronal,4.0,2025-01-01,6,16,247,1.64
+Marca,3,Panel global,Red neuronal,5.0,2024-08-01,1,16,247,14.58
+Marca,3,Panel global,Red neuronal,5.0,2024-09-01,2,16,247,25.14
+Marca,3,Panel global,Red neuronal,5.0,2024-10-01,3,16,247,20.77
+Marca,3,Panel global,Red neuronal,5.0,2024-11-01,4,16,247,24.2
+Marca,3,Panel global,Red neuronal,5.0,2024-12-01,5,16,247,10.57
+Marca,3,Panel global,Red neuronal,5.0,2025-01-01,6,16,247,7.72
+Marca,3,Panel global,Red neuronal,6.0,2024-08-01,1,16,247,8.15
+Marca,3,Panel global,Red neuronal,6.0,2024-09-01,2,16,247,17.64
+Marca,3,Panel global,Red neuronal,6.0,2024-10-01,3,16,247,17.04
+Marca,3,Panel global,Red neuronal,6.0,2024-11-01,4,16,247,18.65
+Marca,3,Panel global,Red neuronal,6.0,2024-12-01,5,16,247,7.51
+Marca,3,Panel global,Red neuronal,6.0,2025-01-01,6,16,247,0.86
+Marca,3,Panel global,Red neuronal,7.0,2024-08-01,1,16,247,5.74
+Marca,3,Panel global,Red neuronal,7.0,2024-09-01,2,16,247,17.71
+Marca,3,Panel global,Red neuronal,7.0,2024-10-01,3,16,247,13.93
+Marca,3,Panel global,Red neuronal,7.0,2024-11-01,4,16,247,12.25
+Marca,3,Panel global,Red neuronal,7.0,2024-12-01,5,16,247,2.78
+Marca,3,Panel global,Red neuronal,7.0,2025-01-01,6,16,247,-1.16
+Marca,3,Panel global,Red neuronal,8.0,2024-08-01,1,16,247,5.91
+Marca,3,Panel global,Red neuronal,8.0,2024-09-01,2,16,247,16.31
+Marca,3,Panel global,Red neuronal,8.0,2024-10-01,3,16,247,12.93
+Marca,3,Panel global,Red neuronal,8.0,2024-11-01,4,16,247,11.49
+Marca,3,Panel global,Red neuronal,8.0,2024-12-01,5,16,247,2.23
+Marca,3,Panel global,Red neuronal,8.0,2025-01-01,6,16,247,-4.01
+Marca,3,Panel global,Red neuronal,9.0,2024-08-01,1,16,247,12.8
+Marca,3,Panel global,Red neuronal,9.0,2024-09-01,2,16,247,24.01
+Marca,3,Panel global,Red neuronal,9.0,2024-10-01,3,16,247,18.77
+Marca,3,Panel global,Red neuronal,9.0,2024-11-01,4,16,247,19.44
+Marca,3,Panel global,Red neuronal,9.0,2024-12-01,5,16,247,6.87
+Marca,3,Panel global,Red neuronal,9.0,2025-01-01,6,16,247,0.72
+Marca,4,Agregado,SARIMA,,2025-02-01,1,16,247,1.19
+Marca,4,Agregado,SARIMA,,2025-03-01,2,16,247,-20.78
+Marca,4,Agregado,SARIMA,,2025-04-01,3,16,247,-13.71
+Marca,4,Agregado,SARIMA,,2025-05-01,4,16,247,-5.27
+Marca,4,Agregado,SARIMA,,2025-06-01,5,16,247,-0.82
+Marca,4,Agregado,SARIMA,,2025-07-01,6,16,247,7.55
+Marca,4,Bottom-up,SARIMA,,2025-02-01,1,16,247,2.86
+Marca,4,Bottom-up,SARIMA,,2025-03-01,2,16,247,-19.37
+Marca,4,Bottom-up,SARIMA,,2025-04-01,3,16,247,-12.04
+Marca,4,Bottom-up,SARIMA,,2025-05-01,4,16,247,-4.22
+Marca,4,Bottom-up,SARIMA,,2025-06-01,5,16,247,-2.67
+Marca,4,Bottom-up,SARIMA,,2025-07-01,6,16,247,5.1
+Marca,4,Agregado,Prophet,,2025-02-01,1,16,247,10.17
+Marca,4,Agregado,Prophet,,2025-03-01,2,16,247,-13.09
+Marca,4,Agregado,Prophet,,2025-04-01,3,16,247,-4.11
+Marca,4,Agregado,Prophet,,2025-05-01,4,16,247,2.4
+Marca,4,Agregado,Prophet,,2025-06-01,5,16,247,-2.17
+Marca,4,Agregado,Prophet,,2025-07-01,6,16,247,4.25
+Marca,4,Bottom-up,Prophet,,2025-02-01,1,16,247,14.45
+Marca,4,Bottom-up,Prophet,,2025-03-01,2,16,247,-12.82
+Marca,4,Bottom-up,Prophet,,2025-04-01,3,16,247,-4.28
+Marca,4,Bottom-up,Prophet,,2025-05-01,4,16,247,3.4
+Marca,4,Bottom-up,Prophet,,2025-06-01,5,16,247,0.97
+Marca,4,Bottom-up,Prophet,,2025-07-01,6,16,247,8.91
+Marca,4,Agregado,Holt-Winters,,2025-02-01,1,16,247,7.57
+Marca,4,Agregado,Holt-Winters,,2025-03-01,2,16,247,-15.28
+Marca,4,Agregado,Holt-Winters,,2025-04-01,3,16,247,-6.51
+Marca,4,Agregado,Holt-Winters,,2025-05-01,4,16,247,2.06
+Marca,4,Agregado,Holt-Winters,,2025-06-01,5,16,247,-1.63
+Marca,4,Agregado,Holt-Winters,,2025-07-01,6,16,247,3.24
+Marca,4,Bottom-up,Holt-Winters,,2025-02-01,1,16,247,6.99
+Marca,4,Bottom-up,Holt-Winters,,2025-03-01,2,16,247,-15.47
+Marca,4,Bottom-up,Holt-Winters,,2025-04-01,3,16,247,-5.97
+Marca,4,Bottom-up,Holt-Winters,,2025-05-01,4,16,247,2.16
+Marca,4,Bottom-up,Holt-Winters,,2025-06-01,5,16,247,-1.27
+Marca,4,Bottom-up,Holt-Winters,,2025-07-01,6,16,247,4.15
+Marca,4,Agregado,XGBoost,,2025-02-01,1,16,247,-4.32
+Marca,4,Agregado,XGBoost,,2025-03-01,2,16,247,-26.19
+Marca,4,Agregado,XGBoost,,2025-04-01,3,16,247,-20.84
+Marca,4,Agregado,XGBoost,,2025-05-01,4,16,247,-7.82
+Marca,4,Agregado,XGBoost,,2025-06-01,5,16,247,1.02
+Marca,4,Agregado,XGBoost,,2025-07-01,6,16,247,17.14
+Marca,4,Bottom-up,XGBoost,,2025-02-01,1,16,247,5.07
+Marca,4,Bottom-up,XGBoost,,2025-03-01,2,16,247,-22.89
+Marca,4,Bottom-up,XGBoost,,2025-04-01,3,16,247,-15.51
+Marca,4,Bottom-up,XGBoost,,2025-05-01,4,16,247,-7.54
+Marca,4,Bottom-up,XGBoost,,2025-06-01,5,16,247,-2.93
+Marca,4,Bottom-up,XGBoost,,2025-07-01,6,16,247,4.55
+Marca,4,Panel global,XGBoost,,2025-02-01,1,16,247,8.34
+Marca,4,Panel global,XGBoost,,2025-03-01,2,16,247,-17.82
+Marca,4,Panel global,XGBoost,,2025-04-01,3,16,247,-7.98
+Marca,4,Panel global,XGBoost,,2025-05-01,4,16,247,-0.21
+Marca,4,Panel global,XGBoost,,2025-06-01,5,16,247,-2.53
+Marca,4,Panel global,XGBoost,,2025-07-01,6,16,247,2.72
+Marca,4,Agregado,Random Forest,,2025-02-01,1,16,247,9.9
+Marca,4,Agregado,Random Forest,,2025-03-01,2,16,247,-23.71
+Marca,4,Agregado,Random Forest,,2025-04-01,3,16,247,-16.18
+Marca,4,Agregado,Random Forest,,2025-05-01,4,16,247,-6.72
+Marca,4,Agregado,Random Forest,,2025-06-01,5,16,247,0.62
+Marca,4,Agregado,Random Forest,,2025-07-01,6,16,247,13.37
+Marca,4,Bottom-up,Random Forest,,2025-02-01,1,16,247,9.13
+Marca,4,Bottom-up,Random Forest,,2025-03-01,2,16,247,-19.93
+Marca,4,Bottom-up,Random Forest,,2025-04-01,3,16,247,-10.81
+Marca,4,Bottom-up,Random Forest,,2025-05-01,4,16,247,-3.44
+Marca,4,Bottom-up,Random Forest,,2025-06-01,5,16,247,0.49
+Marca,4,Bottom-up,Random Forest,,2025-07-01,6,16,247,4.1
+Marca,4,Panel global,Random Forest,,2025-02-01,1,16,247,11.18
+Marca,4,Panel global,Random Forest,,2025-03-01,2,16,247,-17.19
+Marca,4,Panel global,Random Forest,,2025-04-01,3,16,247,-8.36
+Marca,4,Panel global,Random Forest,,2025-05-01,4,16,247,-3.14
+Marca,4,Panel global,Random Forest,,2025-06-01,5,16,247,-3.31
+Marca,4,Panel global,Random Forest,,2025-07-01,6,16,247,1.95
+Marca,4,Agregado,Red neuronal,0.0,2025-02-01,1,16,247,6.86
+Marca,4,Agregado,Red neuronal,0.0,2025-03-01,2,16,247,-27.36
+Marca,4,Agregado,Red neuronal,0.0,2025-04-01,3,16,247,-26.93
+Marca,4,Agregado,Red neuronal,0.0,2025-05-01,4,16,247,-13.37
+Marca,4,Agregado,Red neuronal,0.0,2025-06-01,5,16,247,-4.49
+Marca,4,Agregado,Red neuronal,0.0,2025-07-01,6,16,247,10.64
+Marca,4,Agregado,Red neuronal,1.0,2025-02-01,1,16,247,-7.71
+Marca,4,Agregado,Red neuronal,1.0,2025-03-01,2,16,247,-19.55
+Marca,4,Agregado,Red neuronal,1.0,2025-04-01,3,16,247,-4.74
+Marca,4,Agregado,Red neuronal,1.0,2025-05-01,4,16,247,-26.07
+Marca,4,Agregado,Red neuronal,1.0,2025-06-01,5,16,247,-4.64
+Marca,4,Agregado,Red neuronal,1.0,2025-07-01,6,16,247,-33.11
+Marca,4,Agregado,Red neuronal,2.0,2025-02-01,1,16,247,5.41
+Marca,4,Agregado,Red neuronal,2.0,2025-03-01,2,16,247,-13.08
+Marca,4,Agregado,Red neuronal,2.0,2025-04-01,3,16,247,-1.75
+Marca,4,Agregado,Red neuronal,2.0,2025-05-01,4,16,247,-10.25
+Marca,4,Agregado,Red neuronal,2.0,2025-06-01,5,16,247,-8.04
+Marca,4,Agregado,Red neuronal,2.0,2025-07-01,6,16,247,-16.34
+Marca,4,Agregado,Red neuronal,3.0,2025-02-01,1,16,247,-5.24
+Marca,4,Agregado,Red neuronal,3.0,2025-03-01,2,16,247,-17.7
+Marca,4,Agregado,Red neuronal,3.0,2025-04-01,3,16,247,-18.64
+Marca,4,Agregado,Red neuronal,3.0,2025-05-01,4,16,247,0.14
+Marca,4,Agregado,Red neuronal,3.0,2025-06-01,5,16,247,-5.66
+Marca,4,Agregado,Red neuronal,3.0,2025-07-01,6,16,247,-6.67
+Marca,4,Agregado,Red neuronal,4.0,2025-02-01,1,16,247,2.69
+Marca,4,Agregado,Red neuronal,4.0,2025-03-01,2,16,247,-16.04
+Marca,4,Agregado,Red neuronal,4.0,2025-04-01,3,16,247,-14.61
+Marca,4,Agregado,Red neuronal,4.0,2025-05-01,4,16,247,1.69
+Marca,4,Agregado,Red neuronal,4.0,2025-06-01,5,16,247,-8.63
+Marca,4,Agregado,Red neuronal,4.0,2025-07-01,6,16,247,3.52
+Marca,4,Agregado,Red neuronal,5.0,2025-02-01,1,16,247,11.23
+Marca,4,Agregado,Red neuronal,5.0,2025-03-01,2,16,247,-22.58
+Marca,4,Agregado,Red neuronal,5.0,2025-04-01,3,16,247,-19.86
+Marca,4,Agregado,Red neuronal,5.0,2025-05-01,4,16,247,-8.03
+Marca,4,Agregado,Red neuronal,5.0,2025-06-01,5,16,247,11.96
+Marca,4,Agregado,Red neuronal,5.0,2025-07-01,6,16,247,4.02
+Marca,4,Agregado,Red neuronal,6.0,2025-02-01,1,16,247,-11.73
+Marca,4,Agregado,Red neuronal,6.0,2025-03-01,2,16,247,-22.43
+Marca,4,Agregado,Red neuronal,6.0,2025-04-01,3,16,247,-14.47
+Marca,4,Agregado,Red neuronal,6.0,2025-05-01,4,16,247,2.04
+Marca,4,Agregado,Red neuronal,6.0,2025-06-01,5,16,247,4.44
+Marca,4,Agregado,Red neuronal,6.0,2025-07-01,6,16,247,5.33
+Marca,4,Agregado,Red neuronal,7.0,2025-02-01,1,16,247,-1.75
+Marca,4,Agregado,Red neuronal,7.0,2025-03-01,2,16,247,-28.28
+Marca,4,Agregado,Red neuronal,7.0,2025-04-01,3,16,247,-23.82
+Marca,4,Agregado,Red neuronal,7.0,2025-05-01,4,16,247,-10.85
+Marca,4,Agregado,Red neuronal,7.0,2025-06-01,5,16,247,-6.07
+Marca,4,Agregado,Red neuronal,7.0,2025-07-01,6,16,247,1.53
+Marca,4,Agregado,Red neuronal,8.0,2025-02-01,1,16,247,3.15
+Marca,4,Agregado,Red neuronal,8.0,2025-03-01,2,16,247,-18.52
+Marca,4,Agregado,Red neuronal,8.0,2025-04-01,3,16,247,-17.37
+Marca,4,Agregado,Red neuronal,8.0,2025-05-01,4,16,247,-6.79
+Marca,4,Agregado,Red neuronal,8.0,2025-06-01,5,16,247,-3.04
+Marca,4,Agregado,Red neuronal,8.0,2025-07-01,6,16,247,12.11
+Marca,4,Agregado,Red neuronal,9.0,2025-02-01,1,16,247,-15.27
+Marca,4,Agregado,Red neuronal,9.0,2025-03-01,2,16,247,-22.22
+Marca,4,Agregado,Red neuronal,9.0,2025-04-01,3,16,247,-14.26
+Marca,4,Agregado,Red neuronal,9.0,2025-05-01,4,16,247,9.98
+Marca,4,Agregado,Red neuronal,9.0,2025-06-01,5,16,247,-0.59
+Marca,4,Agregado,Red neuronal,9.0,2025-07-01,6,16,247,5.53
+Marca,4,Bottom-up,Red neuronal,0.0,2025-02-01,1,16,247,-7.46
+Marca,4,Bottom-up,Red neuronal,0.0,2025-03-01,2,16,247,-23.35
+Marca,4,Bottom-up,Red neuronal,0.0,2025-04-01,3,16,247,-5.73
+Marca,4,Bottom-up,Red neuronal,0.0,2025-05-01,4,16,247,-0.51
+Marca,4,Bottom-up,Red neuronal,0.0,2025-06-01,5,16,247,-9.11
+Marca,4,Bottom-up,Red neuronal,0.0,2025-07-01,6,16,247,-1.64
+Marca,4,Bottom-up,Red neuronal,1.0,2025-02-01,1,16,247,-3.54
+Marca,4,Bottom-up,Red neuronal,1.0,2025-03-01,2,16,247,-18.22
+Marca,4,Bottom-up,Red neuronal,1.0,2025-04-01,3,16,247,-5.28
+Marca,4,Bottom-up,Red neuronal,1.0,2025-05-01,4,16,247,-8.37
+Marca,4,Bottom-up,Red neuronal,1.0,2025-06-01,5,16,247,-6.16
+Marca,4,Bottom-up,Red neuronal,1.0,2025-07-01,6,16,247,-5.48
+Marca,4,Bottom-up,Red neuronal,2.0,2025-02-01,1,16,247,0.96
+Marca,4,Bottom-up,Red neuronal,2.0,2025-03-01,2,16,247,-21.52
+Marca,4,Bottom-up,Red neuronal,2.0,2025-04-01,3,16,247,-13.52
+Marca,4,Bottom-up,Red neuronal,2.0,2025-05-01,4,16,247,-6.3
+Marca,4,Bottom-up,Red neuronal,2.0,2025-06-01,5,16,247,1.77
+Marca,4,Bottom-up,Red neuronal,2.0,2025-07-01,6,16,247,2.27
+Marca,4,Bottom-up,Red neuronal,3.0,2025-02-01,1,16,247,0.36
+Marca,4,Bottom-up,Red neuronal,3.0,2025-03-01,2,16,247,-20.59
+Marca,4,Bottom-up,Red neuronal,3.0,2025-04-01,3,16,247,-12.45
+Marca,4,Bottom-up,Red neuronal,3.0,2025-05-01,4,16,247,5.79
+Marca,4,Bottom-up,Red neuronal,3.0,2025-06-01,5,16,247,4.0
+Marca,4,Bottom-up,Red neuronal,3.0,2025-07-01,6,16,247,0.36
+Marca,4,Bottom-up,Red neuronal,4.0,2025-02-01,1,16,247,1.25
+Marca,4,Bottom-up,Red neuronal,4.0,2025-03-01,2,16,247,-19.34
+Marca,4,Bottom-up,Red neuronal,4.0,2025-04-01,3,16,247,-13.31
+Marca,4,Bottom-up,Red neuronal,4.0,2025-05-01,4,16,247,1.97
+Marca,4,Bottom-up,Red neuronal,4.0,2025-06-01,5,16,247,-7.96
+Marca,4,Bottom-up,Red neuronal,4.0,2025-07-01,6,16,247,0.68
+Marca,4,Bottom-up,Red neuronal,5.0,2025-02-01,1,16,247,14.24
+Marca,4,Bottom-up,Red neuronal,5.0,2025-03-01,2,16,247,-15.18
+Marca,4,Bottom-up,Red neuronal,5.0,2025-04-01,3,16,247,-3.54
+Marca,4,Bottom-up,Red neuronal,5.0,2025-05-01,4,16,247,-3.58
+Marca,4,Bottom-up,Red neuronal,5.0,2025-06-01,5,16,247,0.47
+Marca,4,Bottom-up,Red neuronal,5.0,2025-07-01,6,16,247,7.3
+Marca,4,Bottom-up,Red neuronal,6.0,2025-02-01,1,16,247,5.31
+Marca,4,Bottom-up,Red neuronal,6.0,2025-03-01,2,16,247,-16.5
+Marca,4,Bottom-up,Red neuronal,6.0,2025-04-01,3,16,247,-10.14
+Marca,4,Bottom-up,Red neuronal,6.0,2025-05-01,4,16,247,-0.19
+Marca,4,Bottom-up,Red neuronal,6.0,2025-06-01,5,16,247,0.1
+Marca,4,Bottom-up,Red neuronal,6.0,2025-07-01,6,16,247,6.93
+Marca,4,Bottom-up,Red neuronal,7.0,2025-02-01,1,16,247,-0.69
+Marca,4,Bottom-up,Red neuronal,7.0,2025-03-01,2,16,247,-23.37
+Marca,4,Bottom-up,Red neuronal,7.0,2025-04-01,3,16,247,-13.97
+Marca,4,Bottom-up,Red neuronal,7.0,2025-05-01,4,16,247,-1.97
+Marca,4,Bottom-up,Red neuronal,7.0,2025-06-01,5,16,247,-1.57
+Marca,4,Bottom-up,Red neuronal,7.0,2025-07-01,6,16,247,7.4
+Marca,4,Bottom-up,Red neuronal,8.0,2025-02-01,1,16,247,2.08
+Marca,4,Bottom-up,Red neuronal,8.0,2025-03-01,2,16,247,-17.87
+Marca,4,Bottom-up,Red neuronal,8.0,2025-04-01,3,16,247,-10.85
+Marca,4,Bottom-up,Red neuronal,8.0,2025-05-01,4,16,247,-0.47
+Marca,4,Bottom-up,Red neuronal,8.0,2025-06-01,5,16,247,-0.63
+Marca,4,Bottom-up,Red neuronal,8.0,2025-07-01,6,16,247,9.46
+Marca,4,Bottom-up,Red neuronal,9.0,2025-02-01,1,16,247,0.47
+Marca,4,Bottom-up,Red neuronal,9.0,2025-03-01,2,16,247,-20.28
+Marca,4,Bottom-up,Red neuronal,9.0,2025-04-01,3,16,247,-5.17
+Marca,4,Bottom-up,Red neuronal,9.0,2025-05-01,4,16,247,4.76
+Marca,4,Bottom-up,Red neuronal,9.0,2025-06-01,5,16,247,4.51
+Marca,4,Bottom-up,Red neuronal,9.0,2025-07-01,6,16,247,11.8
+Marca,4,Panel global,Red neuronal,0.0,2025-02-01,1,16,247,4.85
+Marca,4,Panel global,Red neuronal,0.0,2025-03-01,2,16,247,-11.81
+Marca,4,Panel global,Red neuronal,0.0,2025-04-01,3,16,247,0.85
+Marca,4,Panel global,Red neuronal,0.0,2025-05-01,4,16,247,8.78
+Marca,4,Panel global,Red neuronal,0.0,2025-06-01,5,16,247,1.37
+Marca,4,Panel global,Red neuronal,0.0,2025-07-01,6,16,247,4.28
+Marca,4,Panel global,Red neuronal,1.0,2025-02-01,1,16,247,4.81
+Marca,4,Panel global,Red neuronal,1.0,2025-03-01,2,16,247,-14.27
+Marca,4,Panel global,Red neuronal,1.0,2025-04-01,3,16,247,-4.82
+Marca,4,Panel global,Red neuronal,1.0,2025-05-01,4,16,247,3.57
+Marca,4,Panel global,Red neuronal,1.0,2025-06-01,5,16,247,-1.3
+Marca,4,Panel global,Red neuronal,1.0,2025-07-01,6,16,247,-0.05
+Marca,4,Panel global,Red neuronal,2.0,2025-02-01,1,16,247,5.78
+Marca,4,Panel global,Red neuronal,2.0,2025-03-01,2,16,247,-15.44
+Marca,4,Panel global,Red neuronal,2.0,2025-04-01,3,16,247,-2.58
+Marca,4,Panel global,Red neuronal,2.0,2025-05-01,4,16,247,7.05
+Marca,4,Panel global,Red neuronal,2.0,2025-06-01,5,16,247,1.13
+Marca,4,Panel global,Red neuronal,2.0,2025-07-01,6,16,247,6.26
+Marca,4,Panel global,Red neuronal,3.0,2025-02-01,1,16,247,5.3
+Marca,4,Panel global,Red neuronal,3.0,2025-03-01,2,16,247,-17.12
+Marca,4,Panel global,Red neuronal,3.0,2025-04-01,3,16,247,-7.44
+Marca,4,Panel global,Red neuronal,3.0,2025-05-01,4,16,247,2.58
+Marca,4,Panel global,Red neuronal,3.0,2025-06-01,5,16,247,-0.18
+Marca,4,Panel global,Red neuronal,3.0,2025-07-01,6,16,247,1.84
+Marca,4,Panel global,Red neuronal,4.0,2025-02-01,1,16,247,3.17
+Marca,4,Panel global,Red neuronal,4.0,2025-03-01,2,16,247,-18.69
+Marca,4,Panel global,Red neuronal,4.0,2025-04-01,3,16,247,-9.9
+Marca,4,Panel global,Red neuronal,4.0,2025-05-01,4,16,247,-1.63
+Marca,4,Panel global,Red neuronal,4.0,2025-06-01,5,16,247,-6.06
+Marca,4,Panel global,Red neuronal,4.0,2025-07-01,6,16,247,-4.17
+Marca,4,Panel global,Red neuronal,5.0,2025-02-01,1,16,247,8.93
+Marca,4,Panel global,Red neuronal,5.0,2025-03-01,2,16,247,-10.66
+Marca,4,Panel global,Red neuronal,5.0,2025-04-01,3,16,247,-1.02
+Marca,4,Panel global,Red neuronal,5.0,2025-05-01,4,16,247,7.48
+Marca,4,Panel global,Red neuronal,5.0,2025-06-01,5,16,247,2.05
+Marca,4,Panel global,Red neuronal,5.0,2025-07-01,6,16,247,5.96
+Marca,4,Panel global,Red neuronal,6.0,2025-02-01,1,16,247,5.15
+Marca,4,Panel global,Red neuronal,6.0,2025-03-01,2,16,247,-16.85
+Marca,4,Panel global,Red neuronal,6.0,2025-04-01,3,16,247,-5.33
+Marca,4,Panel global,Red neuronal,6.0,2025-05-01,4,16,247,4.13
+Marca,4,Panel global,Red neuronal,6.0,2025-06-01,5,16,247,-0.31
+Marca,4,Panel global,Red neuronal,6.0,2025-07-01,6,16,247,3.89
+Marca,4,Panel global,Red neuronal,7.0,2025-02-01,1,16,247,1.62
+Marca,4,Panel global,Red neuronal,7.0,2025-03-01,2,16,247,-17.22
+Marca,4,Panel global,Red neuronal,7.0,2025-04-01,3,16,247,-6.69
+Marca,4,Panel global,Red neuronal,7.0,2025-05-01,4,16,247,1.2
+Marca,4,Panel global,Red neuronal,7.0,2025-06-01,5,16,247,-0.82
+Marca,4,Panel global,Red neuronal,7.0,2025-07-01,6,16,247,6.85
+Marca,4,Panel global,Red neuronal,8.0,2025-02-01,1,16,247,6.06
+Marca,4,Panel global,Red neuronal,8.0,2025-03-01,2,16,247,-13.59
+Marca,4,Panel global,Red neuronal,8.0,2025-04-01,3,16,247,-2.18
+Marca,4,Panel global,Red neuronal,8.0,2025-05-01,4,16,247,7.95
+Marca,4,Panel global,Red neuronal,8.0,2025-06-01,5,16,247,3.36
+Marca,4,Panel global,Red neuronal,8.0,2025-07-01,6,16,247,6.53
+Marca,4,Panel global,Red neuronal,9.0,2025-02-01,1,16,247,3.22
+Marca,4,Panel global,Red neuronal,9.0,2025-03-01,2,16,247,-14.56
+Marca,4,Panel global,Red neuronal,9.0,2025-04-01,3,16,247,-5.19
+Marca,4,Panel global,Red neuronal,9.0,2025-05-01,4,16,247,3.0
+Marca,4,Panel global,Red neuronal,9.0,2025-06-01,5,16,247,-1.24
+Marca,4,Panel global,Red neuronal,9.0,2025-07-01,6,16,247,4.2
+Marca,5,Agregado,SARIMA,,2025-08-01,1,16,247,-3.25
+Marca,5,Agregado,SARIMA,,2025-09-01,2,16,247,-7.35
+Marca,5,Agregado,SARIMA,,2025-10-01,3,16,247,-3.5
+Marca,5,Agregado,SARIMA,,2025-11-01,4,16,247,1.96
+Marca,5,Agregado,SARIMA,,2025-12-01,5,16,247,2.71
+Marca,5,Agregado,SARIMA,,2026-01-01,6,16,247,8.94
+Marca,5,Bottom-up,SARIMA,,2025-08-01,1,16,247,-2.71
+Marca,5,Bottom-up,SARIMA,,2025-09-01,2,16,247,-6.26
+Marca,5,Bottom-up,SARIMA,,2025-10-01,3,16,247,-3.05
+Marca,5,Bottom-up,SARIMA,,2025-11-01,4,16,247,2.06
+Marca,5,Bottom-up,SARIMA,,2025-12-01,5,16,247,1.78
+Marca,5,Bottom-up,SARIMA,,2026-01-01,6,16,247,7.34
+Marca,5,Agregado,Prophet,,2025-08-01,1,16,247,2.92
+Marca,5,Agregado,Prophet,,2025-09-01,2,16,247,1.45
+Marca,5,Agregado,Prophet,,2025-10-01,3,16,247,3.91
+Marca,5,Agregado,Prophet,,2025-11-01,4,16,247,7.34
+Marca,5,Agregado,Prophet,,2025-12-01,5,16,247,2.22
+Marca,5,Agregado,Prophet,,2026-01-01,6,16,247,5.68
+Marca,5,Bottom-up,Prophet,,2025-08-01,1,16,247,4.75
+Marca,5,Bottom-up,Prophet,,2025-09-01,2,16,247,1.65
+Marca,5,Bottom-up,Prophet,,2025-10-01,3,16,247,3.79
+Marca,5,Bottom-up,Prophet,,2025-11-01,4,16,247,8.09
+Marca,5,Bottom-up,Prophet,,2025-12-01,5,16,247,5.98
+Marca,5,Bottom-up,Prophet,,2026-01-01,6,16,247,9.95
+Marca,5,Agregado,Holt-Winters,,2025-08-01,1,16,247,-2.0
+Marca,5,Agregado,Holt-Winters,,2025-09-01,2,16,247,-2.62
+Marca,5,Agregado,Holt-Winters,,2025-10-01,3,16,247,0.58
+Marca,5,Agregado,Holt-Winters,,2025-11-01,4,16,247,4.49
+Marca,5,Agregado,Holt-Winters,,2025-12-01,5,16,247,-0.2
+Marca,5,Agregado,Holt-Winters,,2026-01-01,6,16,247,3.11
+Marca,5,Bottom-up,Holt-Winters,,2025-08-01,1,16,247,-3.84
+Marca,5,Bottom-up,Holt-Winters,,2025-09-01,2,16,247,-4.99
+Marca,5,Bottom-up,Holt-Winters,,2025-10-01,3,16,247,-1.62
+Marca,5,Bottom-up,Holt-Winters,,2025-11-01,4,16,247,2.28
+Marca,5,Bottom-up,Holt-Winters,,2025-12-01,5,16,247,-1.44
+Marca,5,Bottom-up,Holt-Winters,,2026-01-01,6,16,247,0.62
+Marca,5,Agregado,XGBoost,,2025-08-01,1,16,247,-6.9
+Marca,5,Agregado,XGBoost,,2025-09-01,2,16,247,1.06
+Marca,5,Agregado,XGBoost,,2025-10-01,3,16,247,-3.86
+Marca,5,Agregado,XGBoost,,2025-11-01,4,16,247,1.71
+Marca,5,Agregado,XGBoost,,2025-12-01,5,16,247,-3.44
+Marca,5,Agregado,XGBoost,,2026-01-01,6,16,247,-7.01
+Marca,5,Bottom-up,XGBoost,,2025-08-01,1,16,247,-0.84
+Marca,5,Bottom-up,XGBoost,,2025-09-01,2,16,247,3.69
+Marca,5,Bottom-up,XGBoost,,2025-10-01,3,16,247,2.16
+Marca,5,Bottom-up,XGBoost,,2025-11-01,4,16,247,3.97
+Marca,5,Bottom-up,XGBoost,,2025-12-01,5,16,247,-1.32
+Marca,5,Bottom-up,XGBoost,,2026-01-01,6,16,247,-0.23
+Marca,5,Panel global,XGBoost,,2025-08-01,1,16,247,-0.61
+Marca,5,Panel global,XGBoost,,2025-09-01,2,16,247,2.67
+Marca,5,Panel global,XGBoost,,2025-10-01,3,16,247,3.01
+Marca,5,Panel global,XGBoost,,2025-11-01,4,16,247,6.5
+Marca,5,Panel global,XGBoost,,2025-12-01,5,16,247,-0.01
+Marca,5,Panel global,XGBoost,,2026-01-01,6,16,247,-1.9
+Marca,5,Agregado,Random Forest,,2025-08-01,1,16,247,-3.32
+Marca,5,Agregado,Random Forest,,2025-09-01,2,16,247,4.19
+Marca,5,Agregado,Random Forest,,2025-10-01,3,16,247,-2.94
+Marca,5,Agregado,Random Forest,,2025-11-01,4,16,247,0.5
+Marca,5,Agregado,Random Forest,,2025-12-01,5,16,247,-5.76
+Marca,5,Agregado,Random Forest,,2026-01-01,6,16,247,-7.47
+Marca,5,Bottom-up,Random Forest,,2025-08-01,1,16,247,-1.9
+Marca,5,Bottom-up,Random Forest,,2025-09-01,2,16,247,3.96
+Marca,5,Bottom-up,Random Forest,,2025-10-01,3,16,247,1.04
+Marca,5,Bottom-up,Random Forest,,2025-11-01,4,16,247,3.36
+Marca,5,Bottom-up,Random Forest,,2025-12-01,5,16,247,-4.49
+Marca,5,Bottom-up,Random Forest,,2026-01-01,6,16,247,-5.08
+Marca,5,Panel global,Random Forest,,2025-08-01,1,16,247,-0.68
+Marca,5,Panel global,Random Forest,,2025-09-01,2,16,247,3.65
+Marca,5,Panel global,Random Forest,,2025-10-01,3,16,247,2.42
+Marca,5,Panel global,Random Forest,,2025-11-01,4,16,247,4.86
+Marca,5,Panel global,Random Forest,,2025-12-01,5,16,247,-3.52
+Marca,5,Panel global,Random Forest,,2026-01-01,6,16,247,-3.56
+Marca,5,Agregado,Red neuronal,0.0,2025-08-01,1,16,247,-7.29
+Marca,5,Agregado,Red neuronal,0.0,2025-09-01,2,16,247,-10.71
+Marca,5,Agregado,Red neuronal,0.0,2025-10-01,3,16,247,-20.55
+Marca,5,Agregado,Red neuronal,0.0,2025-11-01,4,16,247,-15.21
+Marca,5,Agregado,Red neuronal,0.0,2025-12-01,5,16,247,-6.62
+Marca,5,Agregado,Red neuronal,0.0,2026-01-01,6,16,247,-3.05
+Marca,5,Agregado,Red neuronal,1.0,2025-08-01,1,16,247,-2.39
+Marca,5,Agregado,Red neuronal,1.0,2025-09-01,2,16,247,-11.2
+Marca,5,Agregado,Red neuronal,1.0,2025-10-01,3,16,247,-12.7
+Marca,5,Agregado,Red neuronal,1.0,2025-11-01,4,16,247,-4.55
+Marca,5,Agregado,Red neuronal,1.0,2025-12-01,5,16,247,5.08
+Marca,5,Agregado,Red neuronal,1.0,2026-01-01,6,16,247,5.18
+Marca,5,Agregado,Red neuronal,2.0,2025-08-01,1,16,247,1.45
+Marca,5,Agregado,Red neuronal,2.0,2025-09-01,2,16,247,-16.18
+Marca,5,Agregado,Red neuronal,2.0,2025-10-01,3,16,247,-20.11
+Marca,5,Agregado,Red neuronal,2.0,2025-11-01,4,16,247,-14.92
+Marca,5,Agregado,Red neuronal,2.0,2025-12-01,5,16,247,-6.84
+Marca,5,Agregado,Red neuronal,2.0,2026-01-01,6,16,247,9.04
+Marca,5,Agregado,Red neuronal,3.0,2025-08-01,1,16,247,10.02
+Marca,5,Agregado,Red neuronal,3.0,2025-09-01,2,16,247,6.22
+Marca,5,Agregado,Red neuronal,3.0,2025-10-01,3,16,247,-36.23
+Marca,5,Agregado,Red neuronal,3.0,2025-11-01,4,16,247,-1.86
+Marca,5,Agregado,Red neuronal,3.0,2025-12-01,5,16,247,17.75
+Marca,5,Agregado,Red neuronal,3.0,2026-01-01,6,16,247,26.99
+Marca,5,Agregado,Red neuronal,4.0,2025-08-01,1,16,247,0.29
+Marca,5,Agregado,Red neuronal,4.0,2025-09-01,2,16,247,9.47
+Marca,5,Agregado,Red neuronal,4.0,2025-10-01,3,16,247,18.25
+Marca,5,Agregado,Red neuronal,4.0,2025-11-01,4,16,247,43.33
+Marca,5,Agregado,Red neuronal,4.0,2025-12-01,5,16,247,31.48
+Marca,5,Agregado,Red neuronal,4.0,2026-01-01,6,16,247,-18.89
+Marca,5,Agregado,Red neuronal,5.0,2025-08-01,1,16,247,0.41
+Marca,5,Agregado,Red neuronal,5.0,2025-09-01,2,16,247,-9.29
+Marca,5,Agregado,Red neuronal,5.0,2025-10-01,3,16,247,-3.98
+Marca,5,Agregado,Red neuronal,5.0,2025-11-01,4,16,247,-17.82
+Marca,5,Agregado,Red neuronal,5.0,2025-12-01,5,16,247,-6.68
+Marca,5,Agregado,Red neuronal,5.0,2026-01-01,6,16,247,-10.75
+Marca,5,Agregado,Red neuronal,6.0,2025-08-01,1,16,247,-4.81
+Marca,5,Agregado,Red neuronal,6.0,2025-09-01,2,16,247,0.88
+Marca,5,Agregado,Red neuronal,6.0,2025-10-01,3,16,247,-4.22
+Marca,5,Agregado,Red neuronal,6.0,2025-11-01,4,16,247,-2.55
+Marca,5,Agregado,Red neuronal,6.0,2025-12-01,5,16,247,-7.38
+Marca,5,Agregado,Red neuronal,6.0,2026-01-01,6,16,247,6.63
+Marca,5,Agregado,Red neuronal,7.0,2025-08-01,1,16,247,-46.76
+Marca,5,Agregado,Red neuronal,7.0,2025-09-01,2,16,247,16.97
+Marca,5,Agregado,Red neuronal,7.0,2025-10-01,3,16,247,7.77
+Marca,5,Agregado,Red neuronal,7.0,2025-11-01,4,16,247,10.64
+Marca,5,Agregado,Red neuronal,7.0,2025-12-01,5,16,247,-0.36
+Marca,5,Agregado,Red neuronal,7.0,2026-01-01,6,16,247,0.39
+Marca,5,Agregado,Red neuronal,8.0,2025-08-01,1,16,247,-3.82
+Marca,5,Agregado,Red neuronal,8.0,2025-09-01,2,16,247,-13.99
+Marca,5,Agregado,Red neuronal,8.0,2025-10-01,3,16,247,-16.7
+Marca,5,Agregado,Red neuronal,8.0,2025-11-01,4,16,247,3.36
+Marca,5,Agregado,Red neuronal,8.0,2025-12-01,5,16,247,-10.73
+Marca,5,Agregado,Red neuronal,8.0,2026-01-01,6,16,247,2.83
+Marca,5,Agregado,Red neuronal,9.0,2025-08-01,1,16,247,-9.83
+Marca,5,Agregado,Red neuronal,9.0,2025-09-01,2,16,247,-0.86
+Marca,5,Agregado,Red neuronal,9.0,2025-10-01,3,16,247,3.73
+Marca,5,Agregado,Red neuronal,9.0,2025-11-01,4,16,247,-4.72
+Marca,5,Agregado,Red neuronal,9.0,2025-12-01,5,16,247,-14.3
+Marca,5,Agregado,Red neuronal,9.0,2026-01-01,6,16,247,-15.38
+Marca,5,Bottom-up,Red neuronal,0.0,2025-08-01,1,16,247,-3.45
+Marca,5,Bottom-up,Red neuronal,0.0,2025-09-01,2,16,247,-5.05
+Marca,5,Bottom-up,Red neuronal,0.0,2025-10-01,3,16,247,-4.12
+Marca,5,Bottom-up,Red neuronal,0.0,2025-11-01,4,16,247,1.51
+Marca,5,Bottom-up,Red neuronal,0.0,2025-12-01,5,16,247,7.46
+Marca,5,Bottom-up,Red neuronal,0.0,2026-01-01,6,16,247,8.16
+Marca,5,Bottom-up,Red neuronal,1.0,2025-08-01,1,16,247,-3.64
+Marca,5,Bottom-up,Red neuronal,1.0,2025-09-01,2,16,247,-4.46
+Marca,5,Bottom-up,Red neuronal,1.0,2025-10-01,3,16,247,-4.87
+Marca,5,Bottom-up,Red neuronal,1.0,2025-11-01,4,16,247,-0.38
+Marca,5,Bottom-up,Red neuronal,1.0,2025-12-01,5,16,247,-3.85
+Marca,5,Bottom-up,Red neuronal,1.0,2026-01-01,6,16,247,-4.85
+Marca,5,Bottom-up,Red neuronal,2.0,2025-08-01,1,16,247,-2.82
+Marca,5,Bottom-up,Red neuronal,2.0,2025-09-01,2,16,247,-5.99
+Marca,5,Bottom-up,Red neuronal,2.0,2025-10-01,3,16,247,-7.19
+Marca,5,Bottom-up,Red neuronal,2.0,2025-11-01,4,16,247,1.02
+Marca,5,Bottom-up,Red neuronal,2.0,2025-12-01,5,16,247,-4.94
+Marca,5,Bottom-up,Red neuronal,2.0,2026-01-01,6,16,247,-5.52
+Marca,5,Bottom-up,Red neuronal,3.0,2025-08-01,1,16,247,2.72
+Marca,5,Bottom-up,Red neuronal,3.0,2025-09-01,2,16,247,-6.76
+Marca,5,Bottom-up,Red neuronal,3.0,2025-10-01,3,16,247,-14.67
+Marca,5,Bottom-up,Red neuronal,3.0,2025-11-01,4,16,247,4.02
+Marca,5,Bottom-up,Red neuronal,3.0,2025-12-01,5,16,247,-1.76
+Marca,5,Bottom-up,Red neuronal,3.0,2026-01-01,6,16,247,3.06
+Marca,5,Bottom-up,Red neuronal,4.0,2025-08-01,1,16,247,3.35
+Marca,5,Bottom-up,Red neuronal,4.0,2025-09-01,2,16,247,9.65
+Marca,5,Bottom-up,Red neuronal,4.0,2025-10-01,3,16,247,13.74
+Marca,5,Bottom-up,Red neuronal,4.0,2025-11-01,4,16,247,20.86
+Marca,5,Bottom-up,Red neuronal,4.0,2025-12-01,5,16,247,10.53
+Marca,5,Bottom-up,Red neuronal,4.0,2026-01-01,6,16,247,-3.28
+Marca,5,Bottom-up,Red neuronal,5.0,2025-08-01,1,16,247,-1.87
+Marca,5,Bottom-up,Red neuronal,5.0,2025-09-01,2,16,247,-5.36
+Marca,5,Bottom-up,Red neuronal,5.0,2025-10-01,3,16,247,-4.37
+Marca,5,Bottom-up,Red neuronal,5.0,2025-11-01,4,16,247,-8.72
+Marca,5,Bottom-up,Red neuronal,5.0,2025-12-01,5,16,247,-9.34
+Marca,5,Bottom-up,Red neuronal,5.0,2026-01-01,6,16,247,-7.36
+Marca,5,Bottom-up,Red neuronal,6.0,2025-08-01,1,16,247,-3.04
+Marca,5,Bottom-up,Red neuronal,6.0,2025-09-01,2,16,247,-2.36
+Marca,5,Bottom-up,Red neuronal,6.0,2025-10-01,3,16,247,-3.53
+Marca,5,Bottom-up,Red neuronal,6.0,2025-11-01,4,16,247,3.07
+Marca,5,Bottom-up,Red neuronal,6.0,2025-12-01,5,16,247,-2.52
+Marca,5,Bottom-up,Red neuronal,6.0,2026-01-01,6,16,247,-0.05
+Marca,5,Bottom-up,Red neuronal,7.0,2025-08-01,1,16,247,-9.84
+Marca,5,Bottom-up,Red neuronal,7.0,2025-09-01,2,16,247,-0.56
+Marca,5,Bottom-up,Red neuronal,7.0,2025-10-01,3,16,247,-2.02
+Marca,5,Bottom-up,Red neuronal,7.0,2025-11-01,4,16,247,0.83
+Marca,5,Bottom-up,Red neuronal,7.0,2025-12-01,5,16,247,-0.31
+Marca,5,Bottom-up,Red neuronal,7.0,2026-01-01,6,16,247,-1.51
+Marca,5,Bottom-up,Red neuronal,8.0,2025-08-01,1,16,247,-1.73
+Marca,5,Bottom-up,Red neuronal,8.0,2025-09-01,2,16,247,-3.57
+Marca,5,Bottom-up,Red neuronal,8.0,2025-10-01,3,16,247,-2.21
+Marca,5,Bottom-up,Red neuronal,8.0,2025-11-01,4,16,247,2.44
+Marca,5,Bottom-up,Red neuronal,8.0,2025-12-01,5,16,247,2.27
+Marca,5,Bottom-up,Red neuronal,8.0,2026-01-01,6,16,247,-3.25
+Marca,5,Bottom-up,Red neuronal,9.0,2025-08-01,1,16,247,-0.63
+Marca,5,Bottom-up,Red neuronal,9.0,2025-09-01,2,16,247,1.35
+Marca,5,Bottom-up,Red neuronal,9.0,2025-10-01,3,16,247,1.7
+Marca,5,Bottom-up,Red neuronal,9.0,2025-11-01,4,16,247,0.04
+Marca,5,Bottom-up,Red neuronal,9.0,2025-12-01,5,16,247,0.44
+Marca,5,Bottom-up,Red neuronal,9.0,2026-01-01,6,16,247,1.46
+Marca,5,Panel global,Red neuronal,0.0,2025-08-01,1,16,247,-2.85
+Marca,5,Panel global,Red neuronal,0.0,2025-09-01,2,16,247,-1.3
+Marca,5,Panel global,Red neuronal,0.0,2025-10-01,3,16,247,-3.09
+Marca,5,Panel global,Red neuronal,0.0,2025-11-01,4,16,247,-1.12
+Marca,5,Panel global,Red neuronal,0.0,2025-12-01,5,16,247,-7.01
+Marca,5,Panel global,Red neuronal,0.0,2026-01-01,6,16,247,-10.35
+Marca,5,Panel global,Red neuronal,1.0,2025-08-01,1,16,247,-0.87
+Marca,5,Panel global,Red neuronal,1.0,2025-09-01,2,16,247,2.33
+Marca,5,Panel global,Red neuronal,1.0,2025-10-01,3,16,247,1.72
+Marca,5,Panel global,Red neuronal,1.0,2025-11-01,4,16,247,4.21
+Marca,5,Panel global,Red neuronal,1.0,2025-12-01,5,16,247,-2.18
+Marca,5,Panel global,Red neuronal,1.0,2026-01-01,6,16,247,-4.01
+Marca,5,Panel global,Red neuronal,2.0,2025-08-01,1,16,247,-2.17
+Marca,5,Panel global,Red neuronal,2.0,2025-09-01,2,16,247,-2.76
+Marca,5,Panel global,Red neuronal,2.0,2025-10-01,3,16,247,-1.66
+Marca,5,Panel global,Red neuronal,2.0,2025-11-01,4,16,247,1.36
+Marca,5,Panel global,Red neuronal,2.0,2025-12-01,5,16,247,-1.21
+Marca,5,Panel global,Red neuronal,2.0,2026-01-01,6,16,247,-4.53
+Marca,5,Panel global,Red neuronal,3.0,2025-08-01,1,16,247,0.49
+Marca,5,Panel global,Red neuronal,3.0,2025-09-01,2,16,247,-0.37
+Marca,5,Panel global,Red neuronal,3.0,2025-10-01,3,16,247,2.04
+Marca,5,Panel global,Red neuronal,3.0,2025-11-01,4,16,247,5.76
+Marca,5,Panel global,Red neuronal,3.0,2025-12-01,5,16,247,1.08
+Marca,5,Panel global,Red neuronal,3.0,2026-01-01,6,16,247,-0.85
+Marca,5,Panel global,Red neuronal,4.0,2025-08-01,1,16,247,-2.98
+Marca,5,Panel global,Red neuronal,4.0,2025-09-01,2,16,247,-2.02
+Marca,5,Panel global,Red neuronal,4.0,2025-10-01,3,16,247,-1.84
+Marca,5,Panel global,Red neuronal,4.0,2025-11-01,4,16,247,2.51
+Marca,5,Panel global,Red neuronal,4.0,2025-12-01,5,16,247,-2.73
+Marca,5,Panel global,Red neuronal,4.0,2026-01-01,6,16,247,-6.33
+Marca,5,Panel global,Red neuronal,5.0,2025-08-01,1,16,247,-3.97
+Marca,5,Panel global,Red neuronal,5.0,2025-09-01,2,16,247,-3.52
+Marca,5,Panel global,Red neuronal,5.0,2025-10-01,3,16,247,-1.85
+Marca,5,Panel global,Red neuronal,5.0,2025-11-01,4,16,247,-1.27
+Marca,5,Panel global,Red neuronal,5.0,2025-12-01,5,16,247,-6.0
+Marca,5,Panel global,Red neuronal,5.0,2026-01-01,6,16,247,-8.28
+Marca,5,Panel global,Red neuronal,6.0,2025-08-01,1,16,247,-1.86
+Marca,5,Panel global,Red neuronal,6.0,2025-09-01,2,16,247,-2.32
+Marca,5,Panel global,Red neuronal,6.0,2025-10-01,3,16,247,-1.42
+Marca,5,Panel global,Red neuronal,6.0,2025-11-01,4,16,247,1.41
+Marca,5,Panel global,Red neuronal,6.0,2025-12-01,5,16,247,-3.15
+Marca,5,Panel global,Red neuronal,6.0,2026-01-01,6,16,247,-5.44
+Marca,5,Panel global,Red neuronal,7.0,2025-08-01,1,16,247,-1.06
+Marca,5,Panel global,Red neuronal,7.0,2025-09-01,2,16,247,-1.69
+Marca,5,Panel global,Red neuronal,7.0,2025-10-01,3,16,247,-2.73
+Marca,5,Panel global,Red neuronal,7.0,2025-11-01,4,16,247,-1.35
+Marca,5,Panel global,Red neuronal,7.0,2025-12-01,5,16,247,-5.89
+Marca,5,Panel global,Red neuronal,7.0,2026-01-01,6,16,247,-7.69
+Marca,5,Panel global,Red neuronal,8.0,2025-08-01,1,16,247,-2.15
+Marca,5,Panel global,Red neuronal,8.0,2025-09-01,2,16,247,0.43
+Marca,5,Panel global,Red neuronal,8.0,2025-10-01,3,16,247,1.13
+Marca,5,Panel global,Red neuronal,8.0,2025-11-01,4,16,247,6.06
+Marca,5,Panel global,Red neuronal,8.0,2025-12-01,5,16,247,1.2
+Marca,5,Panel global,Red neuronal,8.0,2026-01-01,6,16,247,-0.7
+Marca,5,Panel global,Red neuronal,9.0,2025-08-01,1,16,247,-3.81
+Marca,5,Panel global,Red neuronal,9.0,2025-09-01,2,16,247,-7.13
+Marca,5,Panel global,Red neuronal,9.0,2025-10-01,3,16,247,-7.09
+Marca,5,Panel global,Red neuronal,9.0,2025-11-01,4,16,247,-7.54
+Marca,5,Panel global,Red neuronal,9.0,2025-12-01,5,16,247,-8.21
+Marca,5,Panel global,Red neuronal,9.0,2026-01-01,6,16,247,-9.08
+Marca,6,Agregado,SARIMA,,2026-02-01,1,16,247,-3.46
+Marca,6,Agregado,SARIMA,,2026-03-01,2,16,247,-8.36
+Marca,6,Agregado,SARIMA,,2026-04-01,3,16,247,4.11
+Marca,6,Agregado,SARIMA,,2026-05-01,4,16,247,0.99
+Marca,6,Agregado,SARIMA,,2026-06-01,5,16,247,10.4
+Marca,6,Agregado,SARIMA,,2026-07-01,6,16,247,16.83
+Marca,6,Bottom-up,SARIMA,,2026-02-01,1,16,247,-2.27
+Marca,6,Bottom-up,SARIMA,,2026-03-01,2,16,247,-7.99
+Marca,6,Bottom-up,SARIMA,,2026-04-01,3,16,247,5.18
+Marca,6,Bottom-up,SARIMA,,2026-05-01,4,16,247,1.57
+Marca,6,Bottom-up,SARIMA,,2026-06-01,5,16,247,8.41
+Marca,6,Bottom-up,SARIMA,,2026-07-01,6,16,247,14.66
+Marca,6,Agregado,Prophet,,2026-02-01,1,16,247,7.34
+Marca,6,Agregado,Prophet,,2026-03-01,2,16,247,-0.84
+Marca,6,Agregado,Prophet,,2026-04-01,3,16,247,15.23
+Marca,6,Agregado,Prophet,,2026-05-01,4,16,247,8.75
+Marca,6,Agregado,Prophet,,2026-06-01,5,16,247,9.14
+Marca,6,Agregado,Prophet,,2026-07-01,6,16,247,13.02
+Marca,6,Bottom-up,Prophet,,2026-02-01,1,16,247,8.49
+Marca,6,Bottom-up,Prophet,,2026-03-01,2,16,247,0.38
+Marca,6,Bottom-up,Prophet,,2026-04-01,3,16,247,15.92
+Marca,6,Bottom-up,Prophet,,2026-05-01,4,16,247,10.48
+Marca,6,Bottom-up,Prophet,,2026-06-01,5,16,247,12.55
+Marca,6,Bottom-up,Prophet,,2026-07-01,6,16,247,17.09
+Marca,6,Agregado,Holt-Winters,,2026-02-01,1,16,247,1.68
+Marca,6,Agregado,Holt-Winters,,2026-03-01,2,16,247,-6.55
+Marca,6,Agregado,Holt-Winters,,2026-04-01,3,16,247,8.97
+Marca,6,Agregado,Holt-Winters,,2026-05-01,4,16,247,3.48
+Marca,6,Agregado,Holt-Winters,,2026-06-01,5,16,247,3.72
+Marca,6,Agregado,Holt-Winters,,2026-07-01,6,16,247,7.59
+Marca,6,Bottom-up,Holt-Winters,,2026-02-01,1,16,247,2.12
+Marca,6,Bottom-up,Holt-Winters,,2026-03-01,2,16,247,-5.47
+Marca,6,Bottom-up,Holt-Winters,,2026-04-01,3,16,247,9.67
+Marca,6,Bottom-up,Holt-Winters,,2026-05-01,4,16,247,4.25
+Marca,6,Bottom-up,Holt-Winters,,2026-06-01,5,16,247,5.29
+Marca,6,Bottom-up,Holt-Winters,,2026-07-01,6,16,247,8.86
+Marca,6,Agregado,XGBoost,,2026-02-01,1,16,247,-0.01
+Marca,6,Agregado,XGBoost,,2026-03-01,2,16,247,-6.48
+Marca,6,Agregado,XGBoost,,2026-04-01,3,16,247,6.7
+Marca,6,Agregado,XGBoost,,2026-05-01,4,16,247,-0.05
+Marca,6,Agregado,XGBoost,,2026-06-01,5,16,247,8.89
+Marca,6,Agregado,XGBoost,,2026-07-01,6,16,247,20.71
+Marca,6,Bottom-up,XGBoost,,2026-02-01,1,16,247,5.19
+Marca,6,Bottom-up,XGBoost,,2026-03-01,2,16,247,-2.81
+Marca,6,Bottom-up,XGBoost,,2026-04-01,3,16,247,12.21
+Marca,6,Bottom-up,XGBoost,,2026-05-01,4,16,247,6.16
+Marca,6,Bottom-up,XGBoost,,2026-06-01,5,16,247,8.39
+Marca,6,Bottom-up,XGBoost,,2026-07-01,6,16,247,12.36
+Marca,6,Panel global,XGBoost,,2026-02-01,1,16,247,4.26
+Marca,6,Panel global,XGBoost,,2026-03-01,2,16,247,-2.44
+Marca,6,Panel global,XGBoost,,2026-04-01,3,16,247,15.43
+Marca,6,Panel global,XGBoost,,2026-05-01,4,16,247,11.93
+Marca,6,Panel global,XGBoost,,2026-06-01,5,16,247,9.45
+Marca,6,Panel global,XGBoost,,2026-07-01,6,16,247,12.67
+Marca,6,Agregado,Random Forest,,2026-02-01,1,16,247,5.29
+Marca,6,Agregado,Random Forest,,2026-03-01,2,16,247,-4.7
+Marca,6,Agregado,Random Forest,,2026-04-01,3,16,247,13.74
+Marca,6,Agregado,Random Forest,,2026-05-01,4,16,247,6.13
+Marca,6,Agregado,Random Forest,,2026-06-01,5,16,247,11.64
+Marca,6,Agregado,Random Forest,,2026-07-01,6,16,247,10.66
+Marca,6,Bottom-up,Random Forest,,2026-02-01,1,16,247,11.17
+Marca,6,Bottom-up,Random Forest,,2026-03-01,2,16,247,0.93
+Marca,6,Bottom-up,Random Forest,,2026-04-01,3,16,247,18.3
+Marca,6,Bottom-up,Random Forest,,2026-05-01,4,16,247,8.6
+Marca,6,Bottom-up,Random Forest,,2026-06-01,5,16,247,8.93
+Marca,6,Bottom-up,Random Forest,,2026-07-01,6,16,247,11.2
+Marca,6,Panel global,Random Forest,,2026-02-01,1,16,247,8.63
+Marca,6,Panel global,Random Forest,,2026-03-01,2,16,247,-1.34
+Marca,6,Panel global,Random Forest,,2026-04-01,3,16,247,15.76
+Marca,6,Panel global,Random Forest,,2026-05-01,4,16,247,7.63
+Marca,6,Panel global,Random Forest,,2026-06-01,5,16,247,6.93
+Marca,6,Panel global,Random Forest,,2026-07-01,6,16,247,8.95
+Marca,6,Agregado,Red neuronal,0.0,2026-02-01,1,16,247,-3.07
+Marca,6,Agregado,Red neuronal,0.0,2026-03-01,2,16,247,-20.31
+Marca,6,Agregado,Red neuronal,0.0,2026-04-01,3,16,247,-20.96
+Marca,6,Agregado,Red neuronal,0.0,2026-05-01,4,16,247,1.2
+Marca,6,Agregado,Red neuronal,0.0,2026-06-01,5,16,247,16.69
+Marca,6,Agregado,Red neuronal,0.0,2026-07-01,6,16,247,21.19
+Marca,6,Agregado,Red neuronal,1.0,2026-02-01,1,16,247,7.58
+Marca,6,Agregado,Red neuronal,1.0,2026-03-01,2,16,247,-0.49
+Marca,6,Agregado,Red neuronal,1.0,2026-04-01,3,16,247,10.22
+Marca,6,Agregado,Red neuronal,1.0,2026-05-01,4,16,247,-6.98
+Marca,6,Agregado,Red neuronal,1.0,2026-06-01,5,16,247,-5.58
+Marca,6,Agregado,Red neuronal,1.0,2026-07-01,6,16,247,-4.07
+Marca,6,Agregado,Red neuronal,2.0,2026-02-01,1,16,247,-5.27
+Marca,6,Agregado,Red neuronal,2.0,2026-03-01,2,16,247,36.44
+Marca,6,Agregado,Red neuronal,2.0,2026-04-01,3,16,247,31.38
+Marca,6,Agregado,Red neuronal,2.0,2026-05-01,4,16,247,33.26
+Marca,6,Agregado,Red neuronal,2.0,2026-06-01,5,16,247,-10.48
+Marca,6,Agregado,Red neuronal,2.0,2026-07-01,6,16,247,-22.58
+Marca,6,Agregado,Red neuronal,3.0,2026-02-01,1,16,247,2.62
+Marca,6,Agregado,Red neuronal,3.0,2026-03-01,2,16,247,-14.08
+Marca,6,Agregado,Red neuronal,3.0,2026-04-01,3,16,247,-4.33
+Marca,6,Agregado,Red neuronal,3.0,2026-05-01,4,16,247,-15.8
+Marca,6,Agregado,Red neuronal,3.0,2026-06-01,5,16,247,12.09
+Marca,6,Agregado,Red neuronal,3.0,2026-07-01,6,16,247,4.59
+Marca,6,Agregado,Red neuronal,4.0,2026-02-01,1,16,247,-6.38
+Marca,6,Agregado,Red neuronal,4.0,2026-03-01,2,16,247,-3.24
+Marca,6,Agregado,Red neuronal,4.0,2026-04-01,3,16,247,33.0
+Marca,6,Agregado,Red neuronal,4.0,2026-05-01,4,16,247,8.28
+Marca,6,Agregado,Red neuronal,4.0,2026-06-01,5,16,247,-28.15
+Marca,6,Agregado,Red neuronal,4.0,2026-07-01,6,16,247,-40.21
+Marca,6,Agregado,Red neuronal,5.0,2026-02-01,1,16,247,-5.74
+Marca,6,Agregado,Red neuronal,5.0,2026-03-01,2,16,247,-18.18
+Marca,6,Agregado,Red neuronal,5.0,2026-04-01,3,16,247,-4.89
+Marca,6,Agregado,Red neuronal,5.0,2026-05-01,4,16,247,-7.32
+Marca,6,Agregado,Red neuronal,5.0,2026-06-01,5,16,247,15.49
+Marca,6,Agregado,Red neuronal,5.0,2026-07-01,6,16,247,15.18
+Marca,6,Agregado,Red neuronal,6.0,2026-02-01,1,16,247,1.18
+Marca,6,Agregado,Red neuronal,6.0,2026-03-01,2,16,247,-12.29
+Marca,6,Agregado,Red neuronal,6.0,2026-04-01,3,16,247,3.83
+Marca,6,Agregado,Red neuronal,6.0,2026-05-01,4,16,247,-4.2
+Marca,6,Agregado,Red neuronal,6.0,2026-06-01,5,16,247,8.3
+Marca,6,Agregado,Red neuronal,6.0,2026-07-01,6,16,247,9.1
+Marca,6,Agregado,Red neuronal,7.0,2026-02-01,1,16,247,5.62
+Marca,6,Agregado,Red neuronal,7.0,2026-03-01,2,16,247,-17.72
+Marca,6,Agregado,Red neuronal,7.0,2026-04-01,3,16,247,15.87
+Marca,6,Agregado,Red neuronal,7.0,2026-05-01,4,16,247,-9.05
+Marca,6,Agregado,Red neuronal,7.0,2026-06-01,5,16,247,-11.5
+Marca,6,Agregado,Red neuronal,7.0,2026-07-01,6,16,247,1.46
+Marca,6,Agregado,Red neuronal,8.0,2026-02-01,1,16,247,-5.11
+Marca,6,Agregado,Red neuronal,8.0,2026-03-01,2,16,247,-27.55
+Marca,6,Agregado,Red neuronal,8.0,2026-04-01,3,16,247,-6.51
+Marca,6,Agregado,Red neuronal,8.0,2026-05-01,4,16,247,-19.73
+Marca,6,Agregado,Red neuronal,8.0,2026-06-01,5,16,247,0.71
+Marca,6,Agregado,Red neuronal,8.0,2026-07-01,6,16,247,6.01
+Marca,6,Agregado,Red neuronal,9.0,2026-02-01,1,16,247,-5.51
+Marca,6,Agregado,Red neuronal,9.0,2026-03-01,2,16,247,-15.35
+Marca,6,Agregado,Red neuronal,9.0,2026-04-01,3,16,247,-10.0
+Marca,6,Agregado,Red neuronal,9.0,2026-05-01,4,16,247,-5.53
+Marca,6,Agregado,Red neuronal,9.0,2026-06-01,5,16,247,2.82
+Marca,6,Agregado,Red neuronal,9.0,2026-07-01,6,16,247,17.06
+Marca,6,Bottom-up,Red neuronal,0.0,2026-02-01,1,16,247,-0.74
+Marca,6,Bottom-up,Red neuronal,0.0,2026-03-01,2,16,247,-2.55
+Marca,6,Bottom-up,Red neuronal,0.0,2026-04-01,3,16,247,6.41
+Marca,6,Bottom-up,Red neuronal,0.0,2026-05-01,4,16,247,2.07
+Marca,6,Bottom-up,Red neuronal,0.0,2026-06-01,5,16,247,10.82
+Marca,6,Bottom-up,Red neuronal,0.0,2026-07-01,6,16,247,10.92
+Marca,6,Bottom-up,Red neuronal,1.0,2026-02-01,1,16,247,3.1
+Marca,6,Bottom-up,Red neuronal,1.0,2026-03-01,2,16,247,-6.77
+Marca,6,Bottom-up,Red neuronal,1.0,2026-04-01,3,16,247,10.7
+Marca,6,Bottom-up,Red neuronal,1.0,2026-05-01,4,16,247,-2.61
+Marca,6,Bottom-up,Red neuronal,1.0,2026-06-01,5,16,247,4.27
+Marca,6,Bottom-up,Red neuronal,1.0,2026-07-01,6,16,247,11.24
+Marca,6,Bottom-up,Red neuronal,2.0,2026-02-01,1,16,247,-1.17
+Marca,6,Bottom-up,Red neuronal,2.0,2026-03-01,2,16,247,8.34
+Marca,6,Bottom-up,Red neuronal,2.0,2026-04-01,3,16,247,22.48
+Marca,6,Bottom-up,Red neuronal,2.0,2026-05-01,4,16,247,16.25
+Marca,6,Bottom-up,Red neuronal,2.0,2026-06-01,5,16,247,6.6
+Marca,6,Bottom-up,Red neuronal,2.0,2026-07-01,6,16,247,4.9
+Marca,6,Bottom-up,Red neuronal,3.0,2026-02-01,1,16,247,1.78
+Marca,6,Bottom-up,Red neuronal,3.0,2026-03-01,2,16,247,0.64
+Marca,6,Bottom-up,Red neuronal,3.0,2026-04-01,3,16,247,11.79
+Marca,6,Bottom-up,Red neuronal,3.0,2026-05-01,4,16,247,7.47
+Marca,6,Bottom-up,Red neuronal,3.0,2026-06-01,5,16,247,6.87
+Marca,6,Bottom-up,Red neuronal,3.0,2026-07-01,6,16,247,6.72
+Marca,6,Bottom-up,Red neuronal,4.0,2026-02-01,1,16,247,-2.71
+Marca,6,Bottom-up,Red neuronal,4.0,2026-03-01,2,16,247,-5.32
+Marca,6,Bottom-up,Red neuronal,4.0,2026-04-01,3,16,247,13.96
+Marca,6,Bottom-up,Red neuronal,4.0,2026-05-01,4,16,247,8.43
+Marca,6,Bottom-up,Red neuronal,4.0,2026-06-01,5,16,247,-4.12
+Marca,6,Bottom-up,Red neuronal,4.0,2026-07-01,6,16,247,3.41
+Marca,6,Bottom-up,Red neuronal,5.0,2026-02-01,1,16,247,4.95
+Marca,6,Bottom-up,Red neuronal,5.0,2026-03-01,2,16,247,-13.84
+Marca,6,Bottom-up,Red neuronal,5.0,2026-04-01,3,16,247,8.15
+Marca,6,Bottom-up,Red neuronal,5.0,2026-05-01,4,16,247,-0.09
+Marca,6,Bottom-up,Red neuronal,5.0,2026-06-01,5,16,247,0.88
+Marca,6,Bottom-up,Red neuronal,5.0,2026-07-01,6,16,247,12.42
+Marca,6,Bottom-up,Red neuronal,6.0,2026-02-01,1,16,247,10.77
+Marca,6,Bottom-up,Red neuronal,6.0,2026-03-01,2,16,247,-3.27
+Marca,6,Bottom-up,Red neuronal,6.0,2026-04-01,3,16,247,9.66
+Marca,6,Bottom-up,Red neuronal,6.0,2026-05-01,4,16,247,3.51
+Marca,6,Bottom-up,Red neuronal,6.0,2026-06-01,5,16,247,8.13
+Marca,6,Bottom-up,Red neuronal,6.0,2026-07-01,6,16,247,12.88
+Marca,6,Bottom-up,Red neuronal,7.0,2026-02-01,1,16,247,-0.04
+Marca,6,Bottom-up,Red neuronal,7.0,2026-03-01,2,16,247,-4.99
+Marca,6,Bottom-up,Red neuronal,7.0,2026-04-01,3,16,247,18.35
+Marca,6,Bottom-up,Red neuronal,7.0,2026-05-01,4,16,247,8.0
+Marca,6,Bottom-up,Red neuronal,7.0,2026-06-01,5,16,247,8.32
+Marca,6,Bottom-up,Red neuronal,7.0,2026-07-01,6,16,247,8.59
+Marca,6,Bottom-up,Red neuronal,8.0,2026-02-01,1,16,247,-0.6
+Marca,6,Bottom-up,Red neuronal,8.0,2026-03-01,2,16,247,-11.49
+Marca,6,Bottom-up,Red neuronal,8.0,2026-04-01,3,16,247,5.93
+Marca,6,Bottom-up,Red neuronal,8.0,2026-05-01,4,16,247,3.31
+Marca,6,Bottom-up,Red neuronal,8.0,2026-06-01,5,16,247,14.46
+Marca,6,Bottom-up,Red neuronal,8.0,2026-07-01,6,16,247,18.92
+Marca,6,Bottom-up,Red neuronal,9.0,2026-02-01,1,16,247,1.28
+Marca,6,Bottom-up,Red neuronal,9.0,2026-03-01,2,16,247,-10.03
+Marca,6,Bottom-up,Red neuronal,9.0,2026-04-01,3,16,247,9.53
+Marca,6,Bottom-up,Red neuronal,9.0,2026-05-01,4,16,247,4.38
+Marca,6,Bottom-up,Red neuronal,9.0,2026-06-01,5,16,247,12.87
+Marca,6,Bottom-up,Red neuronal,9.0,2026-07-01,6,16,247,18.79
+Marca,6,Panel global,Red neuronal,0.0,2026-02-01,1,16,247,0.47
+Marca,6,Panel global,Red neuronal,0.0,2026-03-01,2,16,247,-3.21
+Marca,6,Panel global,Red neuronal,0.0,2026-04-01,3,16,247,12.47
+Marca,6,Panel global,Red neuronal,0.0,2026-05-01,4,16,247,8.97
+Marca,6,Panel global,Red neuronal,0.0,2026-06-01,5,16,247,6.57
+Marca,6,Panel global,Red neuronal,0.0,2026-07-01,6,16,247,6.91
+Marca,6,Panel global,Red neuronal,1.0,2026-02-01,1,16,247,3.2
+Marca,6,Panel global,Red neuronal,1.0,2026-03-01,2,16,247,-2.88
+Marca,6,Panel global,Red neuronal,1.0,2026-04-01,3,16,247,12.27
+Marca,6,Panel global,Red neuronal,1.0,2026-05-01,4,16,247,8.24
+Marca,6,Panel global,Red neuronal,1.0,2026-06-01,5,16,247,7.48
+Marca,6,Panel global,Red neuronal,1.0,2026-07-01,6,16,247,9.23
+Marca,6,Panel global,Red neuronal,2.0,2026-02-01,1,16,247,1.47
+Marca,6,Panel global,Red neuronal,2.0,2026-03-01,2,16,247,-5.07
+Marca,6,Panel global,Red neuronal,2.0,2026-04-01,3,16,247,12.84
+Marca,6,Panel global,Red neuronal,2.0,2026-05-01,4,16,247,8.52
+Marca,6,Panel global,Red neuronal,2.0,2026-06-01,5,16,247,8.02
+Marca,6,Panel global,Red neuronal,2.0,2026-07-01,6,16,247,10.35
+Marca,6,Panel global,Red neuronal,3.0,2026-02-01,1,16,247,3.7
+Marca,6,Panel global,Red neuronal,3.0,2026-03-01,2,16,247,-1.33
+Marca,6,Panel global,Red neuronal,3.0,2026-04-01,3,16,247,16.14
+Marca,6,Panel global,Red neuronal,3.0,2026-05-01,4,16,247,12.97
+Marca,6,Panel global,Red neuronal,3.0,2026-06-01,5,16,247,10.95
+Marca,6,Panel global,Red neuronal,3.0,2026-07-01,6,16,247,11.82
+Marca,6,Panel global,Red neuronal,4.0,2026-02-01,1,16,247,3.32
+Marca,6,Panel global,Red neuronal,4.0,2026-03-01,2,16,247,-1.41
+Marca,6,Panel global,Red neuronal,4.0,2026-04-01,3,16,247,14.2
+Marca,6,Panel global,Red neuronal,4.0,2026-05-01,4,16,247,9.91
+Marca,6,Panel global,Red neuronal,4.0,2026-06-01,5,16,247,7.29
+Marca,6,Panel global,Red neuronal,4.0,2026-07-01,6,16,247,8.97
+Marca,6,Panel global,Red neuronal,5.0,2026-02-01,1,16,247,2.43
+Marca,6,Panel global,Red neuronal,5.0,2026-03-01,2,16,247,-5.3
+Marca,6,Panel global,Red neuronal,5.0,2026-04-01,3,16,247,12.11
+Marca,6,Panel global,Red neuronal,5.0,2026-05-01,4,16,247,8.02
+Marca,6,Panel global,Red neuronal,5.0,2026-06-01,5,16,247,8.94
+Marca,6,Panel global,Red neuronal,5.0,2026-07-01,6,16,247,13.53
+Marca,6,Panel global,Red neuronal,6.0,2026-02-01,1,16,247,0.41
+Marca,6,Panel global,Red neuronal,6.0,2026-03-01,2,16,247,-6.22
+Marca,6,Panel global,Red neuronal,6.0,2026-04-01,3,16,247,10.82
+Marca,6,Panel global,Red neuronal,6.0,2026-05-01,4,16,247,6.73
+Marca,6,Panel global,Red neuronal,6.0,2026-06-01,5,16,247,6.35
+Marca,6,Panel global,Red neuronal,6.0,2026-07-01,6,16,247,8.41
+Marca,6,Panel global,Red neuronal,7.0,2026-02-01,1,16,247,0.53
+Marca,6,Panel global,Red neuronal,7.0,2026-03-01,2,16,247,-0.52
+Marca,6,Panel global,Red neuronal,7.0,2026-04-01,3,16,247,16.6
+Marca,6,Panel global,Red neuronal,7.0,2026-05-01,4,16,247,12.42
+Marca,6,Panel global,Red neuronal,7.0,2026-06-01,5,16,247,10.76
+Marca,6,Panel global,Red neuronal,7.0,2026-07-01,6,16,247,12.82
+Marca,6,Panel global,Red neuronal,8.0,2026-02-01,1,16,247,3.86
+Marca,6,Panel global,Red neuronal,8.0,2026-03-01,2,16,247,-1.83
+Marca,6,Panel global,Red neuronal,8.0,2026-04-01,3,16,247,17.0
+Marca,6,Panel global,Red neuronal,8.0,2026-05-01,4,16,247,11.5
+Marca,6,Panel global,Red neuronal,8.0,2026-06-01,5,16,247,12.14
+Marca,6,Panel global,Red neuronal,8.0,2026-07-01,6,16,247,14.77
+Marca,6,Panel global,Red neuronal,9.0,2026-02-01,1,16,247,3.03
+Marca,6,Panel global,Red neuronal,9.0,2026-03-01,2,16,247,-0.26
+Marca,6,Panel global,Red neuronal,9.0,2026-04-01,3,16,247,13.93
+Marca,6,Panel global,Red neuronal,9.0,2026-05-01,4,16,247,8.96
+Marca,6,Panel global,Red neuronal,9.0,2026-06-01,5,16,247,5.62
+Marca,6,Panel global,Red neuronal,9.0,2026-07-01,6,16,247,7.06

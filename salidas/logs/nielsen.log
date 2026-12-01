@@ -1,0 +1,36 @@
+=== Verificacion del sell-out (Nielsen) ===
+Inicio: 2026-11-17 16:04:00
+Comando: C:\1. Proyecto Integrador\Anonimizada_V2\.venv\Scripts\python.exe pipeline_nielsen.py
+
+filas_origen                : 638,830
+archivos                    : 2
+codigos_solapados           : 0
+descartadas_por_level       : 1,850
+descartadas_por_subcanal    : 188,164
+codigos_sin_marca           : 285
+cobertura_maestra_valor_%   : 77.6
+marcas                      : 98
+filas_resultado             : 107,631
+codigos                     : 633
+meses                       : 103
+negativos_pesos             : 0
+
+Corte backtesting: 2025-02
+Entrenamiento: 85 meses | Validacion: 18 meses
+
+Participacion por mercado:
+MERCADO
+Antigripales    71.4
+Buco            28.6
+
+Continuidad a nivel de marca (sobre la serie completa):
+estado
+Solo posterior a la recodificacion    50
+Historia unida                        48
+
+valor por estado (%):
+estado
+Historia unida                        98.1
+Solo posterior a la recodificacion     1.9
+
+Fin: 2026-11-17 16:04:10 | codigo 0

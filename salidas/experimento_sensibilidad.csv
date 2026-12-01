@@ -1,0 +1,76 @@
+Estrategia,Modelo,MAPE,peor_ventana,desv_ventanas,desv_semillas,clave,Configuracion,pregunta,factor,nivel,ventana,variable,series,meses,desde
+Agregado,Holt-Winters,10.2,25.17,8.77,,definitiva,Configuracion definitiva,Configuracion elegida por criterio de negocio,-,Marca,Completa,Unidades,16,247,2006-01
+Agregado,Prophet,7.92,15.46,4.05,,definitiva,Configuracion definitiva,Configuracion elegida por criterio de negocio,-,Marca,Completa,Unidades,16,247,2006-01
+Agregado,Random Forest,8.33,14.9,4.65,,definitiva,Configuracion definitiva,Configuracion elegida por criterio de negocio,-,Marca,Completa,Unidades,16,247,2006-01
+Agregado,Red neuronal,12.71,16.42,2.08,3.25,definitiva,Configuracion definitiva,Configuracion elegida por criterio de negocio,-,Marca,Completa,Unidades,16,247,2006-01
+Agregado,SARIMA,8.37,10.56,2.19,,definitiva,Configuracion definitiva,Configuracion elegida por criterio de negocio,-,Marca,Completa,Unidades,16,247,2006-01
+Agregado,XGBoost,8.6,13.59,3.99,,definitiva,Configuracion definitiva,Configuracion elegida por criterio de negocio,-,Marca,Completa,Unidades,16,247,2006-01
+Bottom-up,Holt-Winters,9.95,21.54,7.69,,definitiva,Configuracion definitiva,Configuracion elegida por criterio de negocio,-,Marca,Completa,Unidades,16,247,2006-01
+Bottom-up,Prophet,9.4,15.65,3.48,,definitiva,Configuracion definitiva,Configuracion elegida por criterio de negocio,-,Marca,Completa,Unidades,16,247,2006-01
+Bottom-up,Random Forest,8.18,15.29,4.2,,definitiva,Configuracion definitiva,Configuracion elegida por criterio de negocio,-,Marca,Completa,Unidades,16,247,2006-01
+Bottom-up,Red neuronal,8.54,14.39,3.36,1.43,definitiva,Configuracion definitiva,Configuracion elegida por criterio de negocio,-,Marca,Completa,Unidades,16,247,2006-01
+Bottom-up,SARIMA,8.38,12.44,3.21,,definitiva,Configuracion definitiva,Configuracion elegida por criterio de negocio,-,Marca,Completa,Unidades,16,247,2006-01
+Bottom-up,XGBoost,7.93,14.71,4.42,,definitiva,Configuracion definitiva,Configuracion elegida por criterio de negocio,-,Marca,Completa,Unidades,16,247,2006-01
+Panel global,Random Forest,8.19,16.42,4.41,,definitiva,Configuracion definitiva,Configuracion elegida por criterio de negocio,-,Marca,Completa,Unidades,16,247,2006-01
+Panel global,Red neuronal,9.02,18.53,5.45,0.72,definitiva,Configuracion definitiva,Configuracion elegida por criterio de negocio,-,Marca,Completa,Unidades,16,247,2006-01
+Panel global,XGBoost,8.4,16.22,4.5,,definitiva,Configuracion definitiva,Configuracion elegida por criterio de negocio,-,Marca,Completa,Unidades,16,247,2006-01
+Agregado,Holt-Winters,17.69,38.26,10.56,,sku,Si fuera por SKU,Que pasaria si se modelara por SKU en lugar de por marca?,Nivel,SKU,Desde 2018,Unidades,49,103,2018-01
+Agregado,Prophet,22.66,43.92,16.76,,sku,Si fuera por SKU,Que pasaria si se modelara por SKU en lugar de por marca?,Nivel,SKU,Desde 2018,Unidades,49,103,2018-01
+Agregado,Random Forest,9.05,15.83,4.21,,sku,Si fuera por SKU,Que pasaria si se modelara por SKU en lugar de por marca?,Nivel,SKU,Desde 2018,Unidades,49,103,2018-01
+Agregado,Red neuronal,13.54,17.64,3.23,4.57,sku,Si fuera por SKU,Que pasaria si se modelara por SKU en lugar de por marca?,Nivel,SKU,Desde 2018,Unidades,49,103,2018-01
+Agregado,SARIMA,13.5,22.75,7.05,,sku,Si fuera por SKU,Que pasaria si se modelara por SKU en lugar de por marca?,Nivel,SKU,Desde 2018,Unidades,49,103,2018-01
+Agregado,XGBoost,8.59,15.27,4.43,,sku,Si fuera por SKU,Que pasaria si se modelara por SKU en lugar de por marca?,Nivel,SKU,Desde 2018,Unidades,49,103,2018-01
+Bottom-up,Holt-Winters,14.41,37.08,11.78,,sku,Si fuera por SKU,Que pasaria si se modelara por SKU en lugar de por marca?,Nivel,SKU,Desde 2018,Unidades,49,103,2018-01
+Bottom-up,Prophet,32.1,44.22,12.29,,sku,Si fuera por SKU,Que pasaria si se modelara por SKU en lugar de por marca?,Nivel,SKU,Desde 2018,Unidades,49,103,2018-01
+Bottom-up,Random Forest,8.55,16.86,4.77,,sku,Si fuera por SKU,Que pasaria si se modelara por SKU en lugar de por marca?,Nivel,SKU,Desde 2018,Unidades,49,103,2018-01
+Bottom-up,Red neuronal,11.83,14.96,2.71,2.86,sku,Si fuera por SKU,Que pasaria si se modelara por SKU en lugar de por marca?,Nivel,SKU,Desde 2018,Unidades,49,103,2018-01
+Bottom-up,SARIMA,9.16,13.79,3.64,,sku,Si fuera por SKU,Que pasaria si se modelara por SKU en lugar de por marca?,Nivel,SKU,Desde 2018,Unidades,49,103,2018-01
+Bottom-up,XGBoost,7.14,13.46,4.05,,sku,Si fuera por SKU,Que pasaria si se modelara por SKU en lugar de por marca?,Nivel,SKU,Desde 2018,Unidades,49,103,2018-01
+Panel global,Random Forest,8.23,13.54,3.38,,sku,Si fuera por SKU,Que pasaria si se modelara por SKU en lugar de por marca?,Nivel,SKU,Desde 2018,Unidades,49,103,2018-01
+Panel global,Red neuronal,7.73,11.05,2.29,0.76,sku,Si fuera por SKU,Que pasaria si se modelara por SKU en lugar de por marca?,Nivel,SKU,Desde 2018,Unidades,49,103,2018-01
+Panel global,XGBoost,7.21,10.06,2.6,,sku,Si fuera por SKU,Que pasaria si se modelara por SKU en lugar de por marca?,Nivel,SKU,Desde 2018,Unidades,49,103,2018-01
+Agregado,Holt-Winters,9.9,17.82,4.97,,corte2018,Si se cortara en 2018,Que pasaria si se usara solo la historia desde 2018?,Ventana,Marca,Desde 2018,Unidades,15,103,2018-01
+Agregado,Prophet,11.61,15.73,3.3,,corte2018,Si se cortara en 2018,Que pasaria si se usara solo la historia desde 2018?,Ventana,Marca,Desde 2018,Unidades,15,103,2018-01
+Agregado,Random Forest,8.29,15.0,4.57,,corte2018,Si se cortara en 2018,Que pasaria si se usara solo la historia desde 2018?,Ventana,Marca,Desde 2018,Unidades,15,103,2018-01
+Agregado,Red neuronal,18.24,23.35,4.67,3.62,corte2018,Si se cortara en 2018,Que pasaria si se usara solo la historia desde 2018?,Ventana,Marca,Desde 2018,Unidades,15,103,2018-01
+Agregado,SARIMA,9.49,12.59,2.6,,corte2018,Si se cortara en 2018,Que pasaria si se usara solo la historia desde 2018?,Ventana,Marca,Desde 2018,Unidades,15,103,2018-01
+Agregado,XGBoost,9.0,15.13,4.37,,corte2018,Si se cortara en 2018,Que pasaria si se usara solo la historia desde 2018?,Ventana,Marca,Desde 2018,Unidades,15,103,2018-01
+Bottom-up,Holt-Winters,8.68,14.96,3.78,,corte2018,Si se cortara en 2018,Que pasaria si se usara solo la historia desde 2018?,Ventana,Marca,Desde 2018,Unidades,15,103,2018-01
+Bottom-up,Prophet,11.42,16.25,3.75,,corte2018,Si se cortara en 2018,Que pasaria si se usara solo la historia desde 2018?,Ventana,Marca,Desde 2018,Unidades,15,103,2018-01
+Bottom-up,Random Forest,7.93,13.8,4.12,,corte2018,Si se cortara en 2018,Que pasaria si se usara solo la historia desde 2018?,Ventana,Marca,Desde 2018,Unidades,15,103,2018-01
+Bottom-up,Red neuronal,13.99,17.58,2.98,2.62,corte2018,Si se cortara en 2018,Que pasaria si se usara solo la historia desde 2018?,Ventana,Marca,Desde 2018,Unidades,15,103,2018-01
+Bottom-up,SARIMA,8.64,11.46,2.65,,corte2018,Si se cortara en 2018,Que pasaria si se usara solo la historia desde 2018?,Ventana,Marca,Desde 2018,Unidades,15,103,2018-01
+Bottom-up,XGBoost,6.88,12.47,4.15,,corte2018,Si se cortara en 2018,Que pasaria si se usara solo la historia desde 2018?,Ventana,Marca,Desde 2018,Unidades,15,103,2018-01
+Panel global,Random Forest,7.04,12.76,3.84,,corte2018,Si se cortara en 2018,Que pasaria si se usara solo la historia desde 2018?,Ventana,Marca,Desde 2018,Unidades,15,103,2018-01
+Panel global,Red neuronal,7.52,9.92,2.17,0.72,corte2018,Si se cortara en 2018,Que pasaria si se usara solo la historia desde 2018?,Ventana,Marca,Desde 2018,Unidades,15,103,2018-01
+Panel global,XGBoost,6.98,10.52,2.51,,corte2018,Si se cortara en 2018,Que pasaria si se usara solo la historia desde 2018?,Ventana,Marca,Desde 2018,Unidades,15,103,2018-01
+Agregado,Holt-Winters,8.98,16.58,4.64,,pesos,Si fuera en pesos,Que pasaria si se modelara el valor en lugar de las unidades?,Variable,Marca,Completa,Pesos,15,247,2006-01
+Agregado,Prophet,7.55,12.94,3.02,,pesos,Si fuera en pesos,Que pasaria si se modelara el valor en lugar de las unidades?,Variable,Marca,Completa,Pesos,15,247,2006-01
+Agregado,Random Forest,8.46,12.95,3.41,,pesos,Si fuera en pesos,Que pasaria si se modelara el valor en lugar de las unidades?,Variable,Marca,Completa,Pesos,15,247,2006-01
+Agregado,Red neuronal,10.13,14.0,3.33,2.27,pesos,Si fuera en pesos,Que pasaria si se modelara el valor en lugar de las unidades?,Variable,Marca,Completa,Pesos,15,247,2006-01
+Agregado,SARIMA,7.04,12.48,3.15,,pesos,Si fuera en pesos,Que pasaria si se modelara el valor en lugar de las unidades?,Variable,Marca,Completa,Pesos,15,247,2006-01
+Agregado,XGBoost,8.32,14.12,3.87,,pesos,Si fuera en pesos,Que pasaria si se modelara el valor en lugar de las unidades?,Variable,Marca,Completa,Pesos,15,247,2006-01
+Bottom-up,Holt-Winters,8.67,15.66,4.93,,pesos,Si fuera en pesos,Que pasaria si se modelara el valor en lugar de las unidades?,Variable,Marca,Completa,Pesos,15,247,2006-01
+Bottom-up,Prophet,7.0,11.48,2.81,,pesos,Si fuera en pesos,Que pasaria si se modelara el valor en lugar de las unidades?,Variable,Marca,Completa,Pesos,15,247,2006-01
+Bottom-up,Random Forest,7.71,13.45,3.29,,pesos,Si fuera en pesos,Que pasaria si se modelara el valor en lugar de las unidades?,Variable,Marca,Completa,Pesos,15,247,2006-01
+Bottom-up,Red neuronal,9.93,14.03,4.14,1.62,pesos,Si fuera en pesos,Que pasaria si se modelara el valor en lugar de las unidades?,Variable,Marca,Completa,Pesos,15,247,2006-01
+Bottom-up,SARIMA,7.09,12.18,3.06,,pesos,Si fuera en pesos,Que pasaria si se modelara el valor en lugar de las unidades?,Variable,Marca,Completa,Pesos,15,247,2006-01
+Bottom-up,XGBoost,7.05,11.04,2.7,,pesos,Si fuera en pesos,Que pasaria si se modelara el valor en lugar de las unidades?,Variable,Marca,Completa,Pesos,15,247,2006-01
+Panel global,Random Forest,7.81,15.91,4.44,,pesos,Si fuera en pesos,Que pasaria si se modelara el valor en lugar de las unidades?,Variable,Marca,Completa,Pesos,15,247,2006-01
+Panel global,Red neuronal,7.99,14.46,3.59,0.75,pesos,Si fuera en pesos,Que pasaria si se modelara el valor en lugar de las unidades?,Variable,Marca,Completa,Pesos,15,247,2006-01
+Panel global,XGBoost,7.07,13.5,3.5,,pesos,Si fuera en pesos,Que pasaria si se modelara el valor en lugar de las unidades?,Variable,Marca,Completa,Pesos,15,247,2006-01
+Agregado,Holt-Winters,13.26,31.77,9.93,,original,Planteamiento original,Que habria concluido el trabajo con el planteamiento inicial?,Todos,SKU,Desde 2018,Pesos,54,103,2018-01
+Agregado,Prophet,10.88,14.45,2.24,,original,Planteamiento original,Que habria concluido el trabajo con el planteamiento inicial?,Todos,SKU,Desde 2018,Pesos,54,103,2018-01
+Agregado,Random Forest,7.81,12.3,3.46,,original,Planteamiento original,Que habria concluido el trabajo con el planteamiento inicial?,Todos,SKU,Desde 2018,Pesos,54,103,2018-01
+Agregado,Red neuronal,24.25,35.94,7.8,7.37,original,Planteamiento original,Que habria concluido el trabajo con el planteamiento inicial?,Todos,SKU,Desde 2018,Pesos,54,103,2018-01
+Agregado,SARIMA,8.32,12.84,3.45,,original,Planteamiento original,Que habria concluido el trabajo con el planteamiento inicial?,Todos,SKU,Desde 2018,Pesos,54,103,2018-01
+Agregado,XGBoost,6.74,10.92,2.87,,original,Planteamiento original,Que habria concluido el trabajo con el planteamiento inicial?,Todos,SKU,Desde 2018,Pesos,54,103,2018-01
+Bottom-up,Holt-Winters,9.7,26.98,9.39,,original,Planteamiento original,Que habria concluido el trabajo con el planteamiento inicial?,Todos,SKU,Desde 2018,Pesos,54,103,2018-01
+Bottom-up,Prophet,9.8,12.61,3.3,,original,Planteamiento original,Que habria concluido el trabajo con el planteamiento inicial?,Todos,SKU,Desde 2018,Pesos,54,103,2018-01
+Bottom-up,Random Forest,7.07,13.41,3.31,,original,Planteamiento original,Que habria concluido el trabajo con el planteamiento inicial?,Todos,SKU,Desde 2018,Pesos,54,103,2018-01
+Bottom-up,Red neuronal,17.38,23.84,4.71,3.99,original,Planteamiento original,Que habria concluido el trabajo con el planteamiento inicial?,Todos,SKU,Desde 2018,Pesos,54,103,2018-01
+Bottom-up,SARIMA,6.57,10.15,2.41,,original,Planteamiento original,Que habria concluido el trabajo con el planteamiento inicial?,Todos,SKU,Desde 2018,Pesos,54,103,2018-01
+Bottom-up,XGBoost,7.59,12.59,3.3,,original,Planteamiento original,Que habria concluido el trabajo con el planteamiento inicial?,Todos,SKU,Desde 2018,Pesos,54,103,2018-01
+Panel global,Random Forest,6.91,14.05,3.84,,original,Planteamiento original,Que habria concluido el trabajo con el planteamiento inicial?,Todos,SKU,Desde 2018,Pesos,54,103,2018-01
+Panel global,Red neuronal,9.03,13.32,2.89,0.79,original,Planteamiento original,Que habria concluido el trabajo con el planteamiento inicial?,Todos,SKU,Desde 2018,Pesos,54,103,2018-01
+Panel global,XGBoost,6.45,10.6,2.51,,original,Planteamiento original,Que habria concluido el trabajo con el planteamiento inicial?,Todos,SKU,Desde 2018,Pesos,54,103,2018-01

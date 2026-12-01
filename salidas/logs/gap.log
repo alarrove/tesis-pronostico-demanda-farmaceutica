@@ -1,0 +1,44 @@
+=== Analisis del desacoplamiento (OE3) ===
+Inicio: 2026-11-17 16:04:21
+Comando: C:\1. Proyecto Integrador\Anonimizada_V2\.venv\Scripts\python.exe analisis_gap.py
+
+Preparando ambas fuentes...
+
+Ventana comun       : 2018-01 a 2026-07
+Universo de canales : Autos Cadena, Autos Indep, Droguerias Cadena, Droguerias Oper Indep, Tradicional
+  El ERP conserva el 95.0% de su valor tras alinear el universo de canales.
+
+Marcas en el panel  : 98 (mercado completo)
+Marcas en el ERP    : 39 (portafolio propio)
+Marcas comparables  : 4 -> ['Marca A', 'Marca B', 'Marca C', 'Marca D']
+  Cubren el 70.4% de la colocacion y el 28.8% del mercado medido.
+
+==============================================================================
+BRECHA ENTRE COLOCACION Y EVACUACION, POR MARCA
+==============================================================================
+  Marca  Meses  Brecha mediana (pp)  Brecha media (pp)  Razon 12m final  Correlacion mensual  Correlacion interanual  Meses con sobrecolocacion (%)  Peso en la colocacion (%)  Principal
+Marca B    103                  7.7               13.9            1.226                0.748                   0.797                           60.2                      56.65       True
+Marca C    103                  2.8                8.5            1.169                0.668                   0.776                           56.3                      31.76       True
+Marca A    103                 -0.0                2.6            1.142                0.605                   0.662                           49.5                      11.43       True
+Marca D    103                 19.4               21.8            0.969                0.518                   0.396                           73.8                       0.15      False
+
+Brecha anual en puntos (positivo = se coloca mas de lo que se evacua):
+MARCA  Marca A  Marca B  Marca C  Marca D
+anio                                     
+2018       0.0     -0.0      0.0     -0.0
+2019       3.3      0.2     -2.7    -17.0
+2020       1.8      2.8      7.3     86.8
+2021      -0.2     20.8     12.5     34.6
+2022      24.3     41.5     27.7     32.0
+2023       1.0      5.9      2.5      8.0
+2024      -8.1     12.7      7.0     14.0
+2025      -7.0     27.3     15.3     26.6
+2026      12.9     14.6      6.2      3.4
+
+Lectura: una brecha positiva sostenida indica acumulacion de inventario en el canal;
+una negativa indica que el canal evacua mas de lo que recibe, lo que puede
+anticipar desabastecimiento.
+
+Resultados exportados a salidas\analisis_gap.xlsx
+
+Fin: 2026-11-17 16:04:37 | codigo 0

@@ -1,0 +1,11 @@
+modelo,estrategia,semilla,MAPE,peor_ventana
+XGBoost,Por marca,0,7.53,13.88
+XGBoost,Por marca,1,7.6,13.55
+XGBoost,Por marca,2,7.97,14.38
+XGBoost,Por marca,3,7.76,14.3
+XGBoost,Por marca,4,7.8,14.01
+Random Forest,Por marca,0,8.15,15.28
+Random Forest,Por marca,1,8.23,15.4
+Random Forest,Por marca,2,8.19,15.13
+Random Forest,Por marca,3,7.98,15.17
+Random Forest,Por marca,4,8.14,15.26

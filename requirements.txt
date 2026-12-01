@@ -1,0 +1,23 @@
+# Dependencias - Trabajo Integrador
+# Instalar con:  py -m pip install -r requirements.txt
+
+# --- Datos ---
+pandas>=2.0
+numpy>=1.24
+pyarrow>=14.0          # lectura de archivos .parquet
+openpyxl>=3.1          # lectura y escritura de .xlsx
+
+# --- Analisis y modelado ---
+statsmodels>=0.14      # Holt-Winters, STL, ADF, KPSS
+scipy>=1.11            # Kolmogorov-Smirnov, Shapiro-Wilk, Levene
+scikit-learn>=1.3      # k-means y silueta
+xgboost>=2.0
+
+# --- Graficas ---
+matplotlib>=3.7
+
+# --- Lineas base ---
+# Prophet es una de las dos lineas base del trabajo y es obligatorio: el proyecto
+# no lo reemplaza por otro modelo si falta. Probado con Python 3.12 y 3.13
+# (pandas 2.x y 3.x dan resultados identicos).
+prophet>=1.1

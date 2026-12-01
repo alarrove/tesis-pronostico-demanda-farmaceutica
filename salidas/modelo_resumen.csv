@@ -1,0 +1,31 @@
+escenario,estrategia,modelo,MAPE,series,meses_historia,MAPE_peor_ventana,desv_semillas,posicion
+Marca,Agregado,Prophet,7.92,16,247,15.46,,1
+Marca,Bottom-up,XGBoost,7.93,16,247,14.71,,2
+Marca,Bottom-up,Random Forest,8.18,16,247,15.29,,3
+Marca,Panel global,Random Forest,8.19,16,247,16.42,,4
+Marca,Agregado,Random Forest,8.33,16,247,14.9,,5
+Marca,Agregado,SARIMA,8.37,16,247,10.56,,6
+Marca,Bottom-up,SARIMA,8.38,16,247,12.44,,7
+Marca,Panel global,XGBoost,8.4,16,247,16.22,,8
+Marca,Bottom-up,Red neuronal,8.54,16,247,14.39,1.43,9
+Marca,Agregado,XGBoost,8.6,16,247,13.59,,10
+Marca,Panel global,Red neuronal,9.02,16,247,18.53,0.72,11
+Marca,Bottom-up,Prophet,9.4,16,247,15.65,,12
+Marca,Bottom-up,Holt-Winters,9.95,16,247,21.54,,13
+Marca,Agregado,Holt-Winters,10.2,16,247,25.17,,14
+Marca,Agregado,Red neuronal,12.71,16,247,16.42,3.25,15
+SKU,Bottom-up,XGBoost,7.14,49,103,13.46,,1
+SKU,Panel global,XGBoost,7.21,49,103,10.06,,2
+SKU,Panel global,Red neuronal,7.73,49,103,11.05,0.76,3
+SKU,Panel global,Random Forest,8.23,49,103,13.54,,4
+SKU,Bottom-up,Random Forest,8.55,49,103,16.86,,5
+SKU,Agregado,XGBoost,8.59,49,103,15.27,,6
+SKU,Agregado,Random Forest,9.05,49,103,15.83,,7
+SKU,Bottom-up,SARIMA,9.16,49,103,13.79,,8
+SKU,Bottom-up,Red neuronal,11.83,49,103,14.96,2.86,9
+SKU,Agregado,SARIMA,13.5,49,103,22.75,,10
+SKU,Agregado,Red neuronal,13.54,49,103,17.64,4.57,11
+SKU,Bottom-up,Holt-Winters,14.41,49,103,37.08,,12
+SKU,Agregado,Holt-Winters,17.69,49,103,38.26,,13
+SKU,Agregado,Prophet,22.66,49,103,43.92,,14
+SKU,Bottom-up,Prophet,32.1,49,103,44.22,,15

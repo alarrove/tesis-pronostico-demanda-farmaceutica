@@ -1,0 +1,24 @@
+=== Robustez frente a la semilla (opcional) ===
+Inicio: 2026-11-17 20:34:32
+Comando: C:\1. Proyecto Integrador\Anonimizada_V2\.venv\Scripts\python.exe robustez_semillas.py
+
+XGBoost       semilla 0: MAPE 7.53 | peor ventana 13.88
+XGBoost       semilla 1: MAPE 7.60 | peor ventana 13.55
+XGBoost       semilla 2: MAPE 7.97 | peor ventana 14.38
+XGBoost       semilla 3: MAPE 7.76 | peor ventana 14.30
+XGBoost       semilla 4: MAPE 7.80 | peor ventana 14.01
+Random Forest semilla 0: MAPE 8.15 | peor ventana 15.28
+Random Forest semilla 1: MAPE 8.23 | peor ventana 15.40
+Random Forest semilla 2: MAPE 8.19 | peor ventana 15.13
+Random Forest semilla 3: MAPE 7.98 | peor ventana 15.17
+Random Forest semilla 4: MAPE 8.14 | peor ventana 15.26
+
+Resumen por modelo:
+               mean   std   min   max
+modelo                               
+Random Forest  8.14  0.10  7.98  8.23
+XGBoost        7.73  0.17  7.53  7.97
+
+Resultados exportados a salidas/robustez_semillas.csv
+
+Fin: 2026-11-17 20:54:39 | codigo 0

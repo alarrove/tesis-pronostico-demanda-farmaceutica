@@ -1,0 +1,21 @@
+# Datos de entrada: informacion corporativa, no se versiona
+entradas/*
+!entradas/LEEME.txt
+
+# Salidas generadas, incluido el mapa privado de anonimizacion
+salidas/
+
+# Archivos de datos sueltos en la raiz (ubicacion anterior)
+*.parquet
+*.xlsx
+!obsoleto/canales_config.xlsx
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Sistema
+.DS_Store
+Thumbs.db
